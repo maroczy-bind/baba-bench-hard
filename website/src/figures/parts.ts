@@ -88,7 +88,7 @@ export const columnsFor = (data: Benchmark) =>
     parameters: { label: "Parameters", align: "right", cell: (r) => capital(sizeOf(r.model)), sort: (r) => r.model.paramsTotalB },
   }) as const satisfies Record<string, Column<Row>>;
 
-/** How many attempts of each run ended one way, most first: "26 for DeepSeek Flash (Sep) and 5 for MiniMax M4". */
+/** How many attempts of each run ended one way, most first: "26 for DeepSeek Flash (0910) and 5 for MiniMax M4". */
 function tally(rows: Row[], ending: Ending, codes: (r: Row) => string = (r) => r.run.outcomes): { runs: number; each: string } {
   const hit = rows.map((r) => ({ name: r.run.highestEffort ? r.model.name : `${r.model.name} (${r.run.effort})`, n: endings(r.run, codes(r))[ending] })).filter((x) => x.n);
   return { runs: hit.length, each: list(hit.sort((a, b) => b.n - a.n).map((x) => `${x.n} for ${x.name}`)) };

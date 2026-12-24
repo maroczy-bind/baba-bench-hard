@@ -31,13 +31,13 @@ export function cases(data: Benchmark): Case[] {
 
 function deepseek(data: Benchmark): Case {
   const versions = versionsOf(data, "deepseek-flash");
-  const [first, last] = [versions[0]!, versions.at(-1)!];
+  const [first, second, last] = versions as [Row, Row, Row];
   const kept = versions.slice(1).every((r, i) => !lost(data, versions[i]!, r).length);
   return {
     id: "deepseek",
     title: `DeepSeek Flash went from solving ${solved(first)} puzzles to ${solved(last)}`,
     text: [
-      `DeepSeek V4.1 Flash was released in September, and since then it has received two post-training updates, in October and December. Most benchmarks focused on how much better it got at agentic tasks, but we also found a remarkable improvement in general problem solving, with the same ${sizeOf(last.model)} parameters.`,
+      `DeepSeek V4.1 Flash was released in September (${first.model.version}), and since then it has received two post-training updates, in October (${second.model.version}) and December (${last.model.version}). Most benchmarks focused on how much better it got at agentic tasks, but we also found a remarkable improvement in general problem solving, with the same ${sizeOf(last.model)} parameters.`,
       `Reliability almost doubled along the way, from ${percent(first.metrics.reliability)} to ${percent(last.metrics.reliability)}. So contrary to popular claims, post-training can improve pass@1 (from ${percent(passAt1(first))} to ${percent(passAt1(last))}) together with pass@${data.tries}.${kept ? " Each version also still solves everything the previous one did." : ""}`,
     ],
     caution: caution(versions),

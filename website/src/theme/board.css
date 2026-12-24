@@ -446,6 +446,15 @@ tr:nth-child(3n + 2) .cast {
     min-width: 0;
   }
 }
+/* Common phones: a long name just fits on one line, and gets some room before the score. */
+@container board (min-width: 321px) and (max-width: 345px) {
+  .scores tr {
+    grid-template-columns: minmax(0, 1fr) 60px 70px;
+  }
+  .who {
+    gap: 7px;
+  }
+}
 /* Narrow phones: a long name may use the free part of the column beside it, or a second line. */
 @container board (max-width: 320px) {
   .board-bar {

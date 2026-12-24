@@ -242,7 +242,7 @@ def display_name(model: dict[str, Any]) -> str:
     """One name for a model on every page.
 
     The full name, unless the short one used in graphs is not part of it: readers could not match
-    "DeepSeek V4.1 Flash (0910)" in a table with "DeepSeek Flash (Sep)" in the graph above it.
+    "DeepSeek V4.1 Flash (0910)" in a table with "DeepSeek Flash (0910)" in the graph above it at a glance.
     """
     return model["name"] if model["short_name"] in model["name"] else model["short_name"]
 

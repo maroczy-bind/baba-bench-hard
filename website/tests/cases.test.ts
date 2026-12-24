@@ -13,7 +13,8 @@ const [deepseek, sol, glm] = cases(data) as [ReturnType<typeof cases>[number], R
 const solves = (r: d.Row) => d.solvedSet(data, r.run);
 
 test("DeepSeek Flash gets better with every update, and loses no puzzle", () => {
-  assert.ok(deepseek.versions.length >= 3);
+  // The text names the month and the number of each version.
+  assert.deepEqual(deepseek.versions.map((r) => [r.model.version, r.model.released.slice(5, 7)]), [["0910", "09"], ["1017", "10"], ["1214", "12"]]);
   deepseek.versions.slice(1).forEach((r, i) => {
     const before = deepseek.versions[i]!;
     assert.ok(r.metrics.solved > before.metrics.solved && passAt1(r) > passAt1(before) && r.metrics.reliability! > before.metrics.reliability!, r.model.name);
