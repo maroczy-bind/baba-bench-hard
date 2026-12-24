@@ -421,7 +421,7 @@ h3 {
 }
 /* The script gives the lower left corner of the button, and the room below it. */
 .dropdown-panel {
-  --w: min(540px, 100vw - 32px);
+  --w: min(566px, 100vw - 32px);
   --edge: 16px;
   position: absolute;
   inset: calc(var(--y) + 6px) auto auto clamp(var(--edge), var(--x), 100vw - var(--w) - var(--edge));

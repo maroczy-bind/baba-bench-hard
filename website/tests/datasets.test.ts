@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import type { Benchmark } from "../src/data/schema.ts";
 import * as d from "../src/datasets/index.ts";
-import { boardRows, fromLink, linkText } from "../src/figures/board.ts";
+import { boardRows, fromLink, linkText, olderVersions, pickModels, switchLatest, type BoardView } from "../src/figures/board.ts";
 
 const data = JSON.parse(readFileSync(new URL("../.generated/benchmark.json", import.meta.url), "utf8")) as Benchmark;
 const all = d.rows(data, "all", "all");
@@ -140,6 +140,50 @@ test("the home table leaves out the models the reader took out, and only those",
   // Taking out the newest version does not bring back the one before it.
   assert.ok(offered.length > list.length && !list.some((r) => r.model.family === "sol"));
   assert.deepEqual(boardRows(data, { ...view, without: data.models.map((m) => m.id) }).list, []);
+});
+
+test("an older version can join the table on its own, and the switch says what is in the table", () => {
+  const start: BoardView = { weights: "all", effort: "highest", latest: true, without: [] };
+  const older = olderVersions(data);
+  const shown = (v: BoardView) => boardRows(data, v).list.map((r) => r.model.id);
+  const pick = (v: BoardView, id: string, on: boolean): BoardView => ({ ...v, ...pickModels(data, v, new Set([id]), on) });
+  const newest = shown(start);
+  assert.ok(older.size > 0 && newest.length + older.size === data.models.length && newest.every((id) => !older.has(id)));
+
+  const one = pick(start, "gpt-6.1-sol", true);
+  assert.equal(one.latest, false);
+  assert.deepEqual(shown(one).filter((id) => !newest.includes(id)), ["gpt-6.1-sol"]);
+  assert.equal(shown(one).length, newest.length + 1);
+  // And back to where it was.
+  assert.deepEqual(pick(one, "gpt-6.1-sol", false), start);
+
+  // What the reader took out before stays out.
+  const less = pick(pick(start, "gpt-6.2-sol", false), "gpt-6.1-sol", true);
+  assert.ok(!shown(less).includes("gpt-6.2-sol") && shown(less).includes("gpt-6.1-sol") && shown(less).length === newest.length);
+
+  // The switch adds or removes all of them, also after single ones were ticked.
+  assert.equal(shown({ ...one, ...switchLatest(data, one, true) }).length, newest.length);
+  const all = { ...start, ...switchLatest(data, start, false) };
+  assert.equal(shown(all).length, data.models.length);
+
+  // "Hide all" and "Show all" do what they say, and an empty table only gets what the reader ticks.
+  const every = new Set(data.models.map((m) => m.id));
+  const none = { ...start, ...pickModels(data, start, every, false) };
+  assert.deepEqual([none.latest, shown(none)], [true, []]);
+  assert.deepEqual(shown({ ...none, ...switchLatest(data, none, false) }), []);
+  const single = pick(none, "gpt-6-sol", true);
+  assert.deepEqual(shown(single), ["gpt-6-sol"]);
+  const emptied = { ...single, ...switchLatest(data, single, true) };
+  assert.deepEqual([shown(emptied), shown({ ...emptied, ...switchLatest(data, emptied, false) })], [[], []]);
+  const full = { ...none, ...pickModels(data, none, every, true) };
+  assert.deepEqual([full.latest, shown(full).length], [false, data.models.length]);
+
+  // With only the open models listed, "Show all" leaves the older closed ones out.
+  const open = { ...start, weights: "open" } as const;
+  const openIds = new Set(boardRows(data, open).every.map((r) => r.model.id));
+  const wide = { ...open, ...pickModels(data, open, openIds, true) };
+  assert.equal(shown(wide).length, openIds.size);
+  assert.ok(!shown({ ...wide, weights: "all" }).some((id) => older.has(id) && !openIds.has(id)));
 });
 
 test("a link keeps the reader's models, and stays short with few of them", () => {
