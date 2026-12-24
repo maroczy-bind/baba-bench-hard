@@ -1,0 +1,667 @@
+{
+  "schema": "biy-hard50-roster/1",
+  "benchmark_id": "baba-hard50-v1",
+  "world": "baba",
+  "level_count": 50,
+  "roster_sha256": "29f85905c79a1f6aecaf728f136670418fb88b0f506fb62b5de0c4daf07814e0",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "observation_schema": "biy-solver-observation/3",
+  "observation_renderer_version": "biy-rows/4",
+  "mechanics_reference_version": "biy-mechanics-reference/2",
+  "action_limit": 1000,
+  "samples_per_level": 3,
+  "reference_game_version": "481d",
+  "reference_game_platform": "Linux x86-64",
+  "levels": [
+    {
+      "index": 0,
+      "world": "baba",
+      "level_id": "n1level",
+      "episode_id": "baba:n1level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:n1level",
+      "name": "baba has keke",
+      "reference_481d": {
+        "initial_state_hash": "f6a1704be6534472535706f82c4035f1a08d3671c7d3a8542f818ae8756afded",
+        "prompt_v5_sha256": "158f9d9b9e0646ddc41908b93e2dcb6b9a09dec5a2130f8246142bcc55df1008",
+        "prompt_v5_chars": 14134
+      }
+    },
+    {
+      "index": 1,
+      "world": "baba",
+      "level_id": "253level",
+      "episode_id": "baba:253level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:253level",
+      "name": "ab",
+      "reference_481d": {
+        "initial_state_hash": "09be47cfb83fb6e417e6c599778ba669cc14d2dd46bd6a7f75b3ce53fa155e25",
+        "prompt_v5_sha256": "28f8915bd268b3cee4fd1df4140eb8dcb1c80a8bf47889de824dde379cf6fe67",
+        "prompt_v5_chars": 21364
+      }
+    },
+    {
+      "index": 2,
+      "world": "baba",
+      "level_id": "255level",
+      "episode_id": "baba:255level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:255level",
+      "name": "lunar gallery",
+      "reference_481d": {
+        "initial_state_hash": "8cf54d0ccb8c73b1bf4613af57d810552f41cdb597ca2f858a7a3905a73647bb",
+        "prompt_v5_sha256": "7b8d560eb009bb9c8c7fb138ff486f91682c96e2cd07f786990236970c7fffa3",
+        "prompt_v5_chars": 20908
+      }
+    },
+    {
+      "index": 3,
+      "world": "baba",
+      "level_id": "259level",
+      "episode_id": "baba:259level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:259level",
+      "name": "double insulation",
+      "reference_481d": {
+        "initial_state_hash": "ded27f277c92cd3e06440c0653e99261c7fecb4b6602509ce209a47803460ca7",
+        "prompt_v5_sha256": "0df7816d75e3ecb2e992a2545a9f08cdecf9e7b742e43c2abe27ac4a3d1f152b",
+        "prompt_v5_chars": 12297
+      }
+    },
+    {
+      "index": 4,
+      "world": "baba",
+      "level_id": "260level",
+      "episode_id": "baba:260level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:260level",
+      "name": "passing through",
+      "reference_481d": {
+        "initial_state_hash": "9461404394cb85e9981fe255131a2f91a826feba408cb706dd9b93fb660989a2",
+        "prompt_v5_sha256": "4633c9f9da378e15078724f775d2bef4d8d39ae9478e9a5363d967a8ddf22df8",
+        "prompt_v5_chars": 12000
+      }
+    },
+    {
+      "index": 5,
+      "world": "baba",
+      "level_id": "261level",
+      "episode_id": "baba:261level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:261level",
+      "name": "cleaning service",
+      "reference_481d": {
+        "initial_state_hash": "9e67d8b8a27a82fb3cf6ffe7756ac5e49190f87bfa0e8bf2aacfdd3033b058e8",
+        "prompt_v5_sha256": "dc37bc2ffc783be18ac4c80e41a00151697306070dbc8b4a7311ac64afb148ae",
+        "prompt_v5_chars": 14015
+      }
+    },
+    {
+      "index": 6,
+      "world": "baba",
+      "level_id": "262level",
+      "episode_id": "baba:262level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:262level",
+      "name": "collaborative effort",
+      "reference_481d": {
+        "initial_state_hash": "f88ae5e59ad59e565843bbac6d41bcb429c7611c991bb942206dee482b40d3ce",
+        "prompt_v5_sha256": "58fefc7f69d794cf9ecb1e739a7e4015ac353f202d70931ba4a617625f3f6f25",
+        "prompt_v5_chars": 12559
+      }
+    },
+    {
+      "index": 7,
+      "world": "baba",
+      "level_id": "266level",
+      "episode_id": "baba:266level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:266level",
+      "name": "pillarwork",
+      "reference_481d": {
+        "initial_state_hash": "6f8d9fc469f0bade2065f3100c3762d344a876ba81e81cd46a09889189d929ca",
+        "prompt_v5_sha256": "c8536522f3d57a7fad593a8b46ec09afff01860b39319e5632b962a730df130f",
+        "prompt_v5_chars": 15022
+      }
+    },
+    {
+      "index": 8,
+      "world": "baba",
+      "level_id": "267level",
+      "episode_id": "baba:267level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:267level",
+      "name": "fortress",
+      "reference_481d": {
+        "initial_state_hash": "4eda65ea5c16df842c841934db6786392ba050f13e9a4b491b04d875725d1644",
+        "prompt_v5_sha256": "ecb222462de1a2b82b14e65e54e2dc4dc561cff60031e64c5c6f97bbbc68a1b4",
+        "prompt_v5_chars": 13752
+      }
+    },
+    {
+      "index": 9,
+      "world": "baba",
+      "level_id": "268level",
+      "episode_id": "baba:268level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:268level",
+      "name": "insulation",
+      "reference_481d": {
+        "initial_state_hash": "a84366c54ffe274d6a2134f199b00184d12c99218a2257096a9c2cebe0560b94",
+        "prompt_v5_sha256": "b714d24fe3ab722a52f0074f2b64d233c6066f8c9bddd2128de1a76e9b2846cb",
+        "prompt_v5_chars": 13327
+      }
+    },
+    {
+      "index": 10,
+      "world": "baba",
+      "level_id": "269level",
+      "episode_id": "baba:269level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:269level",
+      "name": "fetching",
+      "reference_481d": {
+        "initial_state_hash": "338512bbde19df425ecc1df9b4cfcd436973435ad5677000500c479ce3566318",
+        "prompt_v5_sha256": "8c13a6b7ab7360925479d3e7ba61885f4b8261534e1484c9e84c1a167c99052f",
+        "prompt_v5_chars": 12958
+      }
+    },
+    {
+      "index": 11,
+      "world": "baba",
+      "level_id": "270level",
+      "episode_id": "baba:270level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:270level",
+      "name": "backstage",
+      "reference_481d": {
+        "initial_state_hash": "4ae2fc1d46d373d3c66ac1a40de3dd7add7cb70e8c49bcab3b6344ef29ab4b48",
+        "prompt_v5_sha256": "9a4f70e088746dd2f7aa572920aa3107a6dacb519b5b51fbf2976623ce70a61b",
+        "prompt_v5_chars": 13706
+      }
+    },
+    {
+      "index": 12,
+      "world": "baba",
+      "level_id": "271level",
+      "episode_id": "baba:271level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:271level",
+      "name": "salvage",
+      "reference_481d": {
+        "initial_state_hash": "2a13a07108442ce9fdd7a5d95dbc7441c4bc4aba01e24a7dc178888e2f907303",
+        "prompt_v5_sha256": "86631c654c0398ea9322da2c60f1809192f4e4828268377e9c55a39e74d0e3b4",
+        "prompt_v5_chars": 12942
+      }
+    },
+    {
+      "index": 13,
+      "world": "baba",
+      "level_id": "272level",
+      "episode_id": "baba:272level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:272level",
+      "name": "parade",
+      "reference_481d": {
+        "initial_state_hash": "f1d2b5faed4e8bcfde5625b90ca2844a350f96284cd480a48c1f67f458c52a61",
+        "prompt_v5_sha256": "ce772b3f1253d613ad46c548e18e6492b05ffdef3ab086bc76e87f2ee536bdbc",
+        "prompt_v5_chars": 13965
+      }
+    },
+    {
+      "index": 14,
+      "world": "baba",
+      "level_id": "274level",
+      "episode_id": "baba:274level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:274level",
+      "name": "priority lane",
+      "reference_481d": {
+        "initial_state_hash": "36b1e9bcfd5d5896ced4c515f02a3d3c02da9909ed663c0fe8e9b5a1a3a82d79",
+        "prompt_v5_sha256": "1d6728008cdc735316ae391970fec1fe2f57cede06c97405916191208f106aba",
+        "prompt_v5_chars": 13000
+      }
+    },
+    {
+      "index": 15,
+      "world": "baba",
+      "level_id": "275level",
+      "episode_id": "baba:275level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:275level",
+      "name": "security check",
+      "reference_481d": {
+        "initial_state_hash": "cb8ffc824f915a5eb7dd6c710e4f2388c74b01f68496c2d90c4427d491a9557e",
+        "prompt_v5_sha256": "f64a8f4d8b30fc667e7a8f683ccbaf397e30fab5ddc877585129814975debde3",
+        "prompt_v5_chars": 13030
+      }
+    },
+    {
+      "index": 16,
+      "world": "baba",
+      "level_id": "276level",
+      "episode_id": "baba:276level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:276level",
+      "name": "train",
+      "reference_481d": {
+        "initial_state_hash": "6cae30f53e1e79425c17184c0201cdd17734036716289b1977e0d23579729762",
+        "prompt_v5_sha256": "1ca81e6b20440a6bbb186f8fc3de9bd866b6ea3eac20e381f9bfdcfbe936eceb",
+        "prompt_v5_chars": 14868
+      }
+    },
+    {
+      "index": 17,
+      "world": "baba",
+      "level_id": "279level",
+      "episode_id": "baba:279level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:279level",
+      "name": "queue",
+      "reference_481d": {
+        "initial_state_hash": "5b3f02ab80df6ea867dc5e62ccc350d350bc763088968bcf0ccbabe5866f43b1",
+        "prompt_v5_sha256": "62ad13776c65d604049dde7ff4654aa4e52a85c754d5e7f9c3da743caa10c1a5",
+        "prompt_v5_chars": 22091
+      }
+    },
+    {
+      "index": 18,
+      "world": "baba",
+      "level_id": "280level",
+      "episode_id": "baba:280level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:280level",
+      "name": "wall",
+      "reference_481d": {
+        "initial_state_hash": "038ae0d101a6aa4af00c00696cafce88ee389aa477f1c9010810889b9474bdd3",
+        "prompt_v5_sha256": "54ed949807307617e4d0f19789b936cd8aa834a44f2813b541d520527895de5f",
+        "prompt_v5_chars": 21346
+      }
+    },
+    {
+      "index": 19,
+      "world": "baba",
+      "level_id": "281level",
+      "episode_id": "baba:281level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:281level",
+      "name": "meteor strike",
+      "reference_481d": {
+        "initial_state_hash": "889d1b65d79c77417670e87ada00bb8b460bd140fb36b05f0b876fbd8466f8a7",
+        "prompt_v5_sha256": "2214f2e13ec2416c16f138c5ed062fee0538d259377a24e0eaf51843edf8442c",
+        "prompt_v5_chars": 23082
+      }
+    },
+    {
+      "index": 20,
+      "world": "baba",
+      "level_id": "285level",
+      "episode_id": "baba:285level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:285level",
+      "name": "canister",
+      "reference_481d": {
+        "initial_state_hash": "0590bc385e70bf38ecb783aad93379341c5d76cec2f96042420f223985a0b65e",
+        "prompt_v5_sha256": "3badc2ec79062fce4171365a8c7c0c756105b56ba070ef1a6fbf22793d4779bb",
+        "prompt_v5_chars": 12914
+      }
+    },
+    {
+      "index": 21,
+      "world": "baba",
+      "level_id": "286level",
+      "episode_id": "baba:286level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:286level",
+      "name": "getting together",
+      "reference_481d": {
+        "initial_state_hash": "2da729c0be4de84aaae6d292ffb84c7b665d22857c385dd3a013499e65e23819",
+        "prompt_v5_sha256": "9d57581cbc2ad05d3a2cec011f9f8d22a3fd9b85132389222e3c15c3e9179c1e",
+        "prompt_v5_chars": 11824
+      }
+    },
+    {
+      "index": 22,
+      "world": "baba",
+      "level_id": "287level",
+      "episode_id": "baba:287level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:287level",
+      "name": "adventure",
+      "reference_481d": {
+        "initial_state_hash": "3a43c1ec9df3ea24d3c12493dcdeb815b0ca574b91b9a275c35b254d71176ccc",
+        "prompt_v5_sha256": "be683c85a87b783c550f83c14c45cc01e9abe6cfbe18eec6cfb0891f4c568985",
+        "prompt_v5_chars": 12776
+      }
+    },
+    {
+      "index": 23,
+      "world": "baba",
+      "level_id": "288level",
+      "episode_id": "baba:288level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:288level",
+      "name": "hot potato",
+      "reference_481d": {
+        "initial_state_hash": "001c0f9c0f14c21f186e780b58fec64df565190b9cd45c856c8f8c10f6d3d376",
+        "prompt_v5_sha256": "4042f816b66eb4527fb381d92a967489314acaaab32cdde9375572991a206a52",
+        "prompt_v5_chars": 12989
+      }
+    },
+    {
+      "index": 24,
+      "world": "baba",
+      "level_id": "291level",
+      "episode_id": "baba:291level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:291level",
+      "name": "avalanche",
+      "reference_481d": {
+        "initial_state_hash": "d447833c495066a6e20c75f08aa87352c5bbcad87aad3b4833f4813c87e0575b",
+        "prompt_v5_sha256": "182c4f2342d098d0a8bc202880d52e1be11cf9a9ff346d03449987ed123354c1",
+        "prompt_v5_chars": 12264
+      }
+    },
+    {
+      "index": 25,
+      "world": "baba",
+      "level_id": "292level",
+      "episode_id": "baba:292level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:292level",
+      "name": "breaking and entering",
+      "reference_481d": {
+        "initial_state_hash": "6f0a9dac48c9063c9807c9dddc2186da188ce805022d99b31ffe76a84d8eae16",
+        "prompt_v5_sha256": "68518d14914ec674bfef00f87476f6f10df921c86e447f7f36f81d0e9a473cdc",
+        "prompt_v5_chars": 15002
+      }
+    },
+    {
+      "index": 26,
+      "world": "baba",
+      "level_id": "293level",
+      "episode_id": "baba:293level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:293level",
+      "name": "huh?",
+      "reference_481d": {
+        "initial_state_hash": "835d0bd000f2f0bc0484713bad24c185396acc0a302a4e2da165b689ff67a57b",
+        "prompt_v5_sha256": "d5d40fe54569222e9b5ccc62a14d3820d598dd2c0ebe97c956bf278cfb8dacef",
+        "prompt_v5_chars": 10508
+      }
+    },
+    {
+      "index": 27,
+      "world": "baba",
+      "level_id": "295level",
+      "episode_id": "baba:295level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:295level",
+      "name": "bramblevine",
+      "reference_481d": {
+        "initial_state_hash": "d59628a1f64eeef9c8159e7c6400a907c4a6bb7c21317fd533a2f9f72633c945",
+        "prompt_v5_sha256": "a32e9402abd6428e659a0acb1c52ed1faa1bdf8246cc6927b6ed6f2b7415460f",
+        "prompt_v5_chars": 15544
+      }
+    },
+    {
+      "index": 28,
+      "world": "baba",
+      "level_id": "298level",
+      "episode_id": "baba:298level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:298level",
+      "name": "delicate stars",
+      "reference_481d": {
+        "initial_state_hash": "2ed5b69069949b13c2997864c4b801da2d51de9b8c53f7415b3a1e253d43eebf",
+        "prompt_v5_sha256": "255b4e16950f50bda28b76c37b04989219c9a62bbdb85d30ef371375e6892687",
+        "prompt_v5_chars": 15073
+      }
+    },
+    {
+      "index": 29,
+      "world": "baba",
+      "level_id": "299level",
+      "episode_id": "baba:299level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:299level",
+      "name": "hidden path",
+      "reference_481d": {
+        "initial_state_hash": "d71d950b65ca82090b66d3a748f6fe0c011d3c1bd024f1b7d33a2216d51474b1",
+        "prompt_v5_sha256": "3c8ec486ac3fca859a56259fc5d5bb9ab50d4f52f38759288d81cd27cde3cc50",
+        "prompt_v5_chars": 14019
+      }
+    },
+    {
+      "index": 30,
+      "world": "baba",
+      "level_id": "307level",
+      "episode_id": "baba:307level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:307level",
+      "name": "scenic pond",
+      "reference_481d": {
+        "initial_state_hash": "17e0cebcb7c8cd16dc0cdba7b962943ee5bb76854544bc0d0fab8c8fbc57a68c",
+        "prompt_v5_sha256": "9bc962d079395c0edfc9a18ce3c7529f85250ea68d5bbda705b4fe1135d55224",
+        "prompt_v5_chars": 13322
+      }
+    },
+    {
+      "index": 31,
+      "world": "baba",
+      "level_id": "308level",
+      "episode_id": "baba:308level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:308level",
+      "name": "deep pool",
+      "reference_481d": {
+        "initial_state_hash": "f3d7052082f67eec6783570a10ebe5174bdb0bfa96a7162349db3648003d11a2",
+        "prompt_v5_sha256": "8fdd943ec77d941cd1f60a8d8445fae841bc0a0528e9e69f58b8787735cd5083",
+        "prompt_v5_chars": 12876
+      }
+    },
+    {
+      "index": 32,
+      "world": "baba",
+      "level_id": "309level",
+      "episode_id": "baba:309level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:309level",
+      "name": "the return of scenic pond",
+      "reference_481d": {
+        "initial_state_hash": "157f48297525c77a5451aec1507482f8ae4adbaa9a7417892d8fb8b49d9a1c38",
+        "prompt_v5_sha256": "0fab53b0fcb1abc0432f3dce488df0d66837f621f401c5bed4cbbe74d4cfb17c",
+        "prompt_v5_chars": 13318
+      }
+    },
+    {
+      "index": 33,
+      "world": "baba",
+      "level_id": "311level",
+      "episode_id": "baba:311level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:311level",
+      "name": "keychain",
+      "reference_481d": {
+        "initial_state_hash": "62101b6b5990e0f576a9d5d2c0d3120a5f896b64bc253b9e26d1fa54083e7cc4",
+        "prompt_v5_sha256": "085bf9bf1f414562084b6147284af6fac8f48410e0308cf2b0e4c4d3afb7143b",
+        "prompt_v5_chars": 16275
+      }
+    },
+    {
+      "index": 34,
+      "world": "baba",
+      "level_id": "313level",
+      "episode_id": "baba:313level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:313level",
+      "name": "stardrop",
+      "reference_481d": {
+        "initial_state_hash": "234463655f633f13154be0fd8b6928aa90ca12168898b6a61b2c0c5de36671f9",
+        "prompt_v5_sha256": "5b435571cf254d05d18439cc0b29d6cf2ba8217ae799b39909ede9d2467ad823",
+        "prompt_v5_chars": 22509
+      }
+    },
+    {
+      "index": 35,
+      "world": "baba",
+      "level_id": "314level",
+      "episode_id": "baba:314level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:314level",
+      "name": "sunken temple",
+      "reference_481d": {
+        "initial_state_hash": "438e1d4edb562b4af3fae430b1546285046cd859e98e6f843bca8bc72031f9d4",
+        "prompt_v5_sha256": "37ed74cd22b0f6af0a68263f06130294482d49985c98e2f621296f7ae3e8f3f0",
+        "prompt_v5_chars": 10871
+      }
+    },
+    {
+      "index": 36,
+      "world": "baba",
+      "level_id": "315level",
+      "episode_id": "baba:315level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:315level",
+      "name": "lovely house",
+      "reference_481d": {
+        "initial_state_hash": "0e8ea13a319e6e34285813e553046002b0817ca576c6a0020006aae1373ecec7",
+        "prompt_v5_sha256": "9477919c0ea51a8daadc53dbd9e14a06b4ee5534263eafd6fbf43b95a312b745",
+        "prompt_v5_chars": 14151
+      }
+    },
+    {
+      "index": 37,
+      "world": "baba",
+      "level_id": "318level",
+      "episode_id": "baba:318level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:318level",
+      "name": "dungeon",
+      "reference_481d": {
+        "initial_state_hash": "4c847870c6bfb6adb9f6002d98f8921809268e2794cd3b4f42434ede413ca6c0",
+        "prompt_v5_sha256": "64f0824c02700753a631080873e259beb5711909215c671273bd9b213ef1d0dd",
+        "prompt_v5_chars": 11870
+      }
+    },
+    {
+      "index": 38,
+      "world": "baba",
+      "level_id": "319level",
+      "episode_id": "baba:319level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:319level",
+      "name": "research facility",
+      "reference_481d": {
+        "initial_state_hash": "044edddd9a6b72c68a380e8c304abc4e88e88fec440ab0841d2ea37faf0d66a0",
+        "prompt_v5_sha256": "8d4ee03d581c9ea5bb87707c4fb2142b41e13bfefd3dc1cf4390c5466f90eb64",
+        "prompt_v5_chars": 12986
+      }
+    },
+    {
+      "index": 39,
+      "world": "baba",
+      "level_id": "320level",
+      "episode_id": "baba:320level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:320level",
+      "name": "another way",
+      "reference_481d": {
+        "initial_state_hash": "b9a1d6dd730b0d61b4963dd6381abdbc9181ba27858f50698c9a9437d16d86e2",
+        "prompt_v5_sha256": "bf63de5e84df243b405ae84adadda9bd1ea6a0448581b86c11453e2f3ee39ae0",
+        "prompt_v5_chars": 14685
+      }
+    },
+    {
+      "index": 40,
+      "world": "baba",
+      "level_id": "321level",
+      "episode_id": "baba:321level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:321level",
+      "name": "secure cottage",
+      "reference_481d": {
+        "initial_state_hash": "5cdf2388decb463ede17d0e197402e79d075e83c24f4f5a191224309114cf41a",
+        "prompt_v5_sha256": "79c4eb042f18035367853d1d99d583b0dcf8e18e81a6ea57b36af9d1ab7a7be8",
+        "prompt_v5_chars": 15017
+      }
+    },
+    {
+      "index": 41,
+      "world": "baba",
+      "level_id": "322level",
+      "episode_id": "baba:322level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:322level",
+      "name": "majestic columns",
+      "reference_481d": {
+        "initial_state_hash": "ba16cf987d5d4d26a40fe2115fc6ad2f0432f270e8bab06a950d399b1607ea96",
+        "prompt_v5_sha256": "c1a8e48d59edfebdbbe63322b37078e4c8e55031ec5ba19c7ae0ddcbffa22ad5",
+        "prompt_v5_chars": 13772
+      }
+    },
+    {
+      "index": 42,
+      "world": "baba",
+      "level_id": "323level",
+      "episode_id": "baba:323level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:323level",
+      "name": "power generator",
+      "reference_481d": {
+        "initial_state_hash": "6d84189d3d170bcc248d387eeee029834c902801209c846df53052ad332a7333",
+        "prompt_v5_sha256": "44bc94555213b95e9417767f191ebec18e2c898c57154fbfc635c8bc8e9ef0c6",
+        "prompt_v5_chars": 14624
+      }
+    },
+    {
+      "index": 43,
+      "world": "baba",
+      "level_id": "324level",
+      "episode_id": "baba:324level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:324level",
+      "name": "existential crisis",
+      "reference_481d": {
+        "initial_state_hash": "0e07b10aea52378063e857003b8c06cddf590bdd58ad0719bf3e5bfd98914f8d",
+        "prompt_v5_sha256": "efc0df64a6c6ef4d3caacb835636b2c4fe3e4ff9d3d9fd7c97a967da14fba485",
+        "prompt_v5_chars": 13101
+      }
+    },
+    {
+      "index": 44,
+      "world": "baba",
+      "level_id": "325level",
+      "episode_id": "baba:325level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:325level",
+      "name": "friendless",
+      "reference_481d": {
+        "initial_state_hash": "0654beee984d7459e6eb29bb036dca9c2c8281164ba6473aaa70a774f70d89d1",
+        "prompt_v5_sha256": "72aa084e3aa6706bf24132149249b9d4b561124363aa8b2ef95c984917c07a3e",
+        "prompt_v5_chars": 12771
+      }
+    },
+    {
+      "index": 45,
+      "world": "baba",
+      "level_id": "326level",
+      "episode_id": "baba:326level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:326level",
+      "name": "orchestra pit",
+      "reference_481d": {
+        "initial_state_hash": "52474d3b6052f229c1f2369de55781d73727df6cbb5434c9d8a817249cffbcba",
+        "prompt_v5_sha256": "b067bd93161795e05adf278f52a78041fabda74080337c9c7b779c2cf03e6d0b",
+        "prompt_v5_chars": 13746
+      }
+    },
+    {
+      "index": 46,
+      "world": "baba",
+      "level_id": "327level",
+      "episode_id": "baba:327level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:327level",
+      "name": "whoa",
+      "reference_481d": {
+        "initial_state_hash": "930a699a8abf1cd8f8f539c5b8a67b13d2ad3742fb79a69e9ba568548a8d24dc",
+        "prompt_v5_sha256": "4a606d1f7237bf0385f14a61ce9f91bc9e71a42ddc476d5b612593ce5e31ad79",
+        "prompt_v5_chars": 11666
+      }
+    },
+    {
+      "index": 47,
+      "world": "baba",
+      "level_id": "328level",
+      "episode_id": "baba:328level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:328level",
+      "name": "tunnel",
+      "reference_481d": {
+        "initial_state_hash": "0586d8c95985cddbc173a5c9c890411a8d75ebb692b4e7fd22c4eaa1a33e3997",
+        "prompt_v5_sha256": "3f51ca2c02f54fb61431795dfe2d04b6f3ebf03d55a5c68b0d6156857a90942f",
+        "prompt_v5_chars": 16170
+      }
+    },
+    {
+      "index": 48,
+      "world": "baba",
+      "level_id": "337level",
+      "episode_id": "baba:337level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:337level",
+      "name": "Written instructions",
+      "reference_481d": {
+        "initial_state_hash": "f6e782541f259811a2dbdb94b1cf1e413c11e2dc8f2dcd5cbea63a6b4917ad4c",
+        "prompt_v5_sha256": "f2b02cc12bf80b640bc3c0239b567924dbe44d4cb89f5d90adec090dee5a77ba",
+        "prompt_v5_chars": 13478
+      }
+    },
+    {
+      "index": 49,
+      "world": "baba",
+      "level_id": "341level",
+      "episode_id": "baba:341level",
+      "task_id": "official-baba-main-campaign-levels-v3:baba:341level",
+      "name": "Rewrite the rules",
+      "reference_481d": {
+        "initial_state_hash": "003314a71f8e8a12c04b45ff45413fc2e48a4ecfab0d75abda97687b65aea89f",
+        "prompt_v5_sha256": "74b9bb9c823e7a1195f1eb932d517021dedf8308a443e679c2f63478217c3a0a",
+        "prompt_v5_chars": 12908
+      }
+    }
+  ]
+}

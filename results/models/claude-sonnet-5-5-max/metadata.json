@@ -1,0 +1,81 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "claude-sonnet-5-5-max",
+  "display_name": "Claude Sonnet 5.5",
+  "model_id": "claude-sonnet-5-5",
+  "family": "Anthropic",
+  "effort": "max",
+  "provider": "Anthropic",
+  "harness": "anthropic-messages-api",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "Direct Anthropic Messages API with signed continuations.",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 20,
+    "won_all_3_levels": 11,
+    "winning_draws": 46,
+    "pass_at_3": 0.4,
+    "pass_at_1": 0.306667,
+    "draw_wins": [
+      15,
+      15,
+      16
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "abstained": 1,
+      "not_solved": 103,
+      "solved": 46
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 38419666,
+      "output_records": 150,
+      "output_total": 34208861,
+      "output_mean": 228059.1,
+      "output_median": 208542.0,
+      "output_p90": 358038.1,
+      "output_max": 543127,
+      "thinking_records": 149,
+      "thinking_total": 33994907,
+      "thinking_mean": 228153.7,
+      "thinking_median": 208256,
+      "thinking_max": 542357,
+      "cached_total": 0,
+      "cache_write_total": 0
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 242318.72,
+      "wall_median_seconds": 1458.31,
+      "wall_p90_seconds": 2474.45,
+      "wall_max_seconds": 4452.02
+    },
+    "cost": {
+      "records": 150,
+      "total_usd": 418.927942
+    },
+    "moves": {
+      "winning_moves_median": 136.5,
+      "winning_moves_min": 64,
+      "winning_moves_max": 429,
+      "total_executed_moves": 13915
+    },
+    "continuations": {
+      "continued_draws": 148,
+      "total_rounds": 359
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "gpt-5.6-luna-max",
+  "display_name": "GPT-5.6 Luna",
+  "model_id": "gpt-5.6-luna",
+  "family": "OpenAI",
+  "effort": "max",
+  "provider": "OpenAI",
+  "harness": "codex-cli",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "Uses the fixed Codex continuation run for the 91 output-capped draws.",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 7,
+    "won_all_3_levels": 0,
+    "winning_draws": 10,
+    "pass_at_3": 0.14,
+    "pass_at_1": 0.066667,
+    "draw_wins": [
+      2,
+      5,
+      3
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 140,
+      "solved": 10
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 20736652,
+      "output_records": 150,
+      "output_total": 26518543,
+      "output_mean": 176790.3,
+      "output_median": 159705.0,
+      "output_p90": 324416.0,
+      "output_max": 433855,
+      "thinking_records": 150,
+      "thinking_total": 26483753,
+      "thinking_mean": 176558.4,
+      "thinking_median": 159513.0,
+      "thinking_max": 433469,
+      "cached_total": 548906,
+      "cache_write_total": 0
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 491231.46,
+      "wall_median_seconds": 2900.42,
+      "wall_p90_seconds": 5904.68,
+      "wall_max_seconds": 7869.72
+    },
+    "cost": {
+      "records": 0,
+      "total_usd": null
+    },
+    "moves": {
+      "winning_moves_median": 138.0,
+      "winning_moves_min": 105,
+      "winning_moves_max": 208,
+      "total_executed_moves": 16596
+    },
+    "continuations": {
+      "continued_draws": 88,
+      "total_rounds": 532
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "mistral-5-nano-max",
+  "display_name": "Mistral 5 Nano",
+  "model_id": "mistralai/mistral-5-nano",
+  "family": "Mistral",
+  "effort": "max",
+  "provider": "OpenRouter (mistral/zdr)",
+  "harness": "openrouter-api",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "291level draw 2 verified via native replay as a level_transformed failure.",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 5,
+    "won_all_3_levels": 1,
+    "winning_draws": 9,
+    "pass_at_3": 0.1,
+    "pass_at_1": 0.06,
+    "draw_wins": [
+      4,
+      3,
+      2
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 141,
+      "solved": 9
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 1152590,
+      "output_records": 150,
+      "output_total": 19103983,
+      "output_mean": 127359.9,
+      "output_median": 117223.0,
+      "output_p90": 186056.7,
+      "output_max": 301529,
+      "thinking_records": 150,
+      "thinking_total": 19088101,
+      "thinking_mean": 127254.0,
+      "thinking_median": 117061.0,
+      "thinking_max": 301505,
+      "cached_total": 437760,
+      "cache_write_total": null
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 53978.06,
+      "wall_median_seconds": 336.15,
+      "wall_p90_seconds": 514.15,
+      "wall_max_seconds": 994.74
+    },
+    "cost": {
+      "records": 150,
+      "total_usd": 2.905862
+    },
+    "moves": {
+      "winning_moves_median": 129,
+      "winning_moves_min": 60,
+      "winning_moves_max": 198,
+      "total_executed_moves": 7239
+    },
+    "continuations": {
+      "continued_draws": 2,
+      "total_rounds": 152
+    }
+  }
+}

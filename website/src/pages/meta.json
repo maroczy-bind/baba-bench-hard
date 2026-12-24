@@ -1,0 +1,9 @@
+[
+  { "id": "leaderboard", "file": "index.html", "nav": "Leaderboard", "title": "Baba Bench Hard", "description": "A benchmark for long-horizon planning. Models have to solve 50 of the hardest Baba Is You levels in one go, without any tools or feedback." },
+  { "id": "game", "file": "baba-is-you.html", "nav": "The game", "title": "How Baba Is You works", "description": "Two videos and a few small levels that show how Baba Is You works, the start of a level from the benchmark, and why we think that solving the levels is a lot like doing research." },
+  { "id": "cases", "file": "case-studies.html", "nav": "Case studies", "title": "Case studies", "description": "The results we didn't expect: how much DeepSeek Flash improved with two updates, how GPT-6 Sol got worse, and how GLM 5.3 gets stuck." },
+  { "id": "open", "file": "open-weights.html", "nav": "Open weights", "title": "Open weights", "description": "How far behind the closed models the open-weights ones are on Baba Bench Hard, and how much they get out of their size." },
+  { "id": "effort", "file": "effort-and-cost.html", "nav": "Effort and cost", "title": "Effort and cost", "description": "How the effort level changes the score, the token usage and the cost on Baba Bench Hard." },
+  { "id": "compare", "file": "compare.html", "nav": "Compare", "title": "Compare models", "description": "Compare models on all 50 puzzles, on part of them, or on a single one." },
+  { "id": "method", "file": "method.html", "nav": "Method", "title": "Method", "description": "How we picked the puzzles, how we run the models, and how we calculate the scores and costs." }
+]

@@ -1,0 +1,42 @@
+{
+  "break": {
+    "map": [
+      "BA IS YO .. .. w. .. .. ..",
+      ".. .. .. .. .. w. .. .. ..",
+      ".. .. .. .. .. w. .. f. ..",
+      "b. .. WL IS ST w. .. .. ..",
+      ".. .. .. .. .. w. FL IS WI"
+    ],
+    "answer": "URRDURRRRR"
+  },
+  "make": {
+    "map": [
+      "BA IS YO .. .. .. ..",
+      ".. .. .. .. .. f. ..",
+      ".. b. WI .. .. .. ..",
+      ".. .. .. .. .. .. ..",
+      ".. .. FL IS .. .. .."
+    ],
+    "answer": "RRURDDUUR"
+  },
+  "become": {
+    "map": [
+      "WL IS ST w. .. .. ..",
+      ".. .. .. w. .. f. ..",
+      "BA IS YO w. .. .. ..",
+      "RO .. .. w. r. .. ..",
+      ".. .. b. w. FL IS WI"
+    ],
+    "answer": "LLUUUR"
+  },
+  "turn": {
+    "map": [
+      "BA IS YO .. .. .. ..",
+      ".. .. .. .. .. r. ..",
+      "RO IS .. .. .. .. ..",
+      ".. .. FL .. .. .. ..",
+      "b. .. .. .. FL IS WI"
+    ],
+    "answer": "RRURRRUU"
+  }
+}

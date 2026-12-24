@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "mistral-5-flash-max",
+  "display_name": "Mistral 5 Flash",
+  "model_id": "mistralai/mistral-5-flash",
+  "family": "Mistral",
+  "effort": "max",
+  "provider": "OpenRouter (mistral/zdr)",
+  "harness": "openrouter-api",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 18,
+    "won_all_3_levels": 6,
+    "winning_draws": 34,
+    "pass_at_3": 0.36,
+    "pass_at_1": 0.226667,
+    "draw_wins": [
+      10,
+      12,
+      12
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 116,
+      "solved": 34
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 619581,
+      "output_records": 150,
+      "output_total": 18343134,
+      "output_mean": 122287.6,
+      "output_median": 117681.5,
+      "output_p90": 185473.4,
+      "output_max": 261602,
+      "thinking_records": 150,
+      "thinking_total": 18306960,
+      "thinking_mean": 122046.4,
+      "thinking_median": 117624.0,
+      "thinking_max": 261223,
+      "cached_total": 484864,
+      "cache_write_total": null
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 92426.87,
+      "wall_median_seconds": 574.04,
+      "wall_p90_seconds": 926.43,
+      "wall_max_seconds": 2721.18
+    },
+    "cost": {
+      "records": 150,
+      "total_usd": 5.523146
+    },
+    "moves": {
+      "winning_moves_median": 151.5,
+      "winning_moves_min": 61,
+      "winning_moves_max": 480,
+      "total_executed_moves": 17251
+    },
+    "continuations": {
+      "continued_draws": 0,
+      "total_rounds": 150
+    }
+  }
+}

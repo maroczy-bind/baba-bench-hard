@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "claude-opus-5-6-xhigh",
+  "display_name": "Claude Opus 5.6",
+  "model_id": "claude-opus-5-6",
+  "family": "Anthropic",
+  "effort": "xhigh",
+  "provider": "Anthropic",
+  "harness": "claude-code-cli",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 50,
+    "won_all_3_levels": 44,
+    "winning_draws": 143,
+    "pass_at_3": 1.0,
+    "pass_at_1": 0.953333,
+    "draw_wins": [
+      49,
+      47,
+      47
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 7,
+      "solved": 143
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 1547598,
+      "output_records": 150,
+      "output_total": 5777313,
+      "output_mean": 38515.4,
+      "output_median": 32616.5,
+      "output_p90": 64916.0,
+      "output_max": 177608,
+      "thinking_records": 150,
+      "thinking_total": 5715341,
+      "thinking_mean": 38102.3,
+      "thinking_median": 32026.0,
+      "thinking_max": 177099,
+      "cached_total": 26293,
+      "cache_write_total": 1008885
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 48812.27,
+      "wall_median_seconds": 268.52,
+      "wall_p90_seconds": 559.86,
+      "wall_max_seconds": 1593.17
+    },
+    "cost": {
+      "records": 0,
+      "total_usd": null
+    },
+    "moves": {
+      "winning_moves_median": 159,
+      "winning_moves_min": 62,
+      "winning_moves_max": 419,
+      "total_executed_moves": 26874
+    },
+    "continuations": {
+      "continued_draws": 4,
+      "total_rounds": 154
+    }
+  }
+}

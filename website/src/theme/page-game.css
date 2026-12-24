@@ -1,0 +1,501 @@
+/* Styles only the page about the game needs. */
+
+[data-page="game"] main > section {
+  margin-top: 84px;
+}
+[data-page="game"] main > #watch {
+  margin-top: 40px;
+}
+[data-page="game"] section :is(.lead, .after) {
+  max-width: 78ch;
+}
+.after {
+  margin-top: 26px;
+}
+
+/* A level beside the text about it */
+.beside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 676px);
+  gap: 28px 44px;
+  align-items: center;
+}
+/* A picture of a level, with its text beside it */
+#sunken-temple {
+  scroll-margin-top: 20px;
+  display: grid;
+  grid-template: auto 1fr / minmax(0, 748px) minmax(0, 1fr);
+  gap: 4px 44px;
+}
+#sunken-temple figure {
+  grid-area: 1 / 1 / 3;
+  margin: 0;
+}
+#sunken-temple .stage {
+  max-width: min(742px, var(--most));
+}
+#sunken-temple figcaption {
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--ink-2);
+}
+#sunken-temple p {
+  margin-top: 14px;
+  text-wrap: pretty;
+}
+#short > .beside {
+  margin-top: 28px;
+}
+.beside h3 {
+  font-size: 19px;
+}
+.beside p {
+  margin-top: 14px;
+  text-wrap: pretty;
+}
+.hint.pads {
+  display: none;
+}
+.two-texts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 64px;
+  margin-top: 12px;
+}
+.two-texts p {
+  text-wrap: pretty;
+}
+.two-texts div > p + p {
+  margin-top: 12px;
+}
+
+/* A level */
+.stage {
+  --board: var(--stage);
+  /* A round corner in steps of two pixels, for the buttons and for the frame on a phone */
+  --corner: polygon(0 4px, 2px 4px, 2px 2px, 4px 2px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 2px, calc(100% - 2px) 2px, calc(100% - 2px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 2px) calc(100% - 4px), calc(100% - 2px) calc(100% - 2px), calc(100% - 4px) calc(100% - 2px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 2px), 2px calc(100% - 2px), 2px calc(100% - 4px), 0 calc(100% - 4px));
+  /* Where the height of the window decides how large a level is, the frame isn't wider than it has to be. */
+  --most: calc(max(76svh, 200px) * var(--across) / var(--down) + 10px + var(--beside, 0px));
+  max-width: var(--most);
+  scroll-margin-block: 12px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* The level is as wide as the frame, with 5 pixels of it on every side. A picture has them below as well. */
+.board.stage:not(:has(.board-bar)) {
+  padding: 5px 5px 0;
+}
+.board.stage:not(:has(.stage-bar)) {
+  padding-bottom: 5px;
+}
+.field canvas {
+  /* As wide as the frame, until fit() in field.ts has found a better size. */
+  width: var(--field, 100%);
+  margin-inline: auto;
+}
+/* Not the picture, which nobody can play */
+.field[tabindex] {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.field:focus {
+  outline: none;
+}
+.field:focus-visible canvas {
+  outline: 2px dashed var(--ink);
+  outline-offset: -2px;
+}
+
+/* As wide as the level, but wide enough for the buttons */
+.stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: max(var(--field, 100%), min(100%, 268px));
+  margin-inline: auto;
+  padding: 10px 12px 12px;
+}
+.stage .button {
+  border: 0;
+  border-radius: 0;
+  background: var(--stage-key);
+  clip-path: var(--corner);
+}
+.stage .button:focus-visible {
+  outline-offset: -5px;
+}
+.button.icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 34px;
+  padding: 0;
+}
+.button.icon[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: default;
+}
+.button.icon path {
+  fill: currentColor;
+  shape-rendering: crispEdges;
+}
+.stage-count {
+  margin-left: auto;
+  padding-right: 4px;
+  font-size: var(--text-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink-2);
+}
+.stage:has(.won) .stage-count {
+  color: var(--board-fill);
+}
+.stage-count.lost {
+  color: color-mix(in srgb, var(--board-stuck) 75%, var(--board-ink));
+}
+.pad {
+  display: none;
+}
+@media (hover: hover) {
+  .stage .button:hover:not([aria-disabled="true"]) {
+    background: color-mix(in srgb, var(--stage-key) 84%, var(--board-ink));
+  }
+}
+
+/* The two videos, with their texts below */
+.videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 36px;
+  margin-top: 24px;
+}
+.videos h3 {
+  margin-top: 14px;
+  font-size: 19px;
+}
+.videos p {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+/* Three small levels, with their texts below */
+.trio {
+  display: grid;
+  /* As wide as a level with its frame, when there's room */
+  grid-template-columns: repeat(3, minmax(0, 358px));
+  justify-content: space-between;
+  gap: 32px 28px;
+  margin-top: 40px;
+}
+.trio h3 {
+  margin-top: 16px;
+  font-size: 19px;
+}
+.trio p {
+  margin-top: 6px;
+  font-size: 16px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+/* Many columns */
+.columns .fill {
+  fill: var(--c);
+}
+.columns .column {
+  transition: opacity 0.12s;
+}
+.columns[data-focus] .column:not(.on) {
+  opacity: 0.45;
+}
+
+/* One answer, a small arrow for each move */
+[data-page="game"] main > .one-answer {
+  margin: 44px 0 0;
+}
+.one-answer figcaption {
+  max-width: 78ch;
+  color: var(--ink-2);
+}
+.one-answer .board {
+  margin-top: 14px;
+  padding: 20px;
+}
+.arrows {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(24px, 1fr));
+  justify-items: center;
+}
+.arrows .place {
+  height: 24px;
+}
+.arrows .arrow {
+  margin: 6px;
+}
+
+/* A video keeps its shape and has the frame of a board. */
+.video {
+  padding: 10px;
+  background: var(--board);
+  clip-path: polygon(0 12px, 4px 12px, 4px 4px, 12px 4px, 12px 0, calc(100% - 12px) 0, calc(100% - 12px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 12px, 100% 12px, 100% calc(100% - 12px), calc(100% - 4px) calc(100% - 12px), calc(100% - 4px) calc(100% - 4px), calc(100% - 12px) calc(100% - 4px), calc(100% - 12px) 100%, 12px 100%, 12px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 12px), 0 calc(100% - 12px));
+}
+.video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  /* Black until the video is there, in both themes. */
+  background: #000;
+  color-scheme: normal;
+}
+
+.reading {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px 44px;
+  margin-top: 24px;
+}
+.reading h3 {
+  font-size: 19px;
+}
+.reading li {
+  margin-top: 12px;
+}
+.reading li a {
+  font-weight: 600;
+}
+.reading li span {
+  display: block;
+  margin-top: 1px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+@media (min-width: 761px) {
+  @container board (max-width: 345px) {
+    .trio .play-name {
+      display: none;
+    }
+  }
+  /* The buttons are larger there. */
+  @media (hover: none) {
+    @container board (max-width: 380px) {
+      .trio .play-name {
+        display: none;
+      }
+    }
+  }
+  /* "Nothing is you" needs more room than the number of moves. */
+  .trio .stage-bar:has(.in-words) .play-name {
+    display: none;
+  }
+  .trio .stage-count {
+    white-space: normal;
+    line-height: 1.1;
+    text-align: right;
+  }
+}
+@media (hover: none) {
+  .hint.keys {
+    display: none;
+  }
+  .hint.pads {
+    display: block;
+  }
+  .button.icon {
+    width: 42px;
+    height: 42px;
+  }
+  .pad {
+    display: grid;
+    grid-template-columns: repeat(3, 52px);
+    gap: 6px;
+    justify-content: center;
+    padding-bottom: 14px;
+  }
+  .pad .button {
+    display: grid;
+    place-items: center;
+    height: 46px;
+    padding: 0;
+  }
+  .pad .arrow {
+    width: 24px;
+    height: 24px;
+  }
+  .pad-up {
+    grid-column: 2;
+  }
+  .pad-left {
+    grid-area: 2 / 1;
+  }
+  .pad-down {
+    grid-area: 2 / 2;
+  }
+  .pad-right {
+    grid-area: 2 / 3;
+  }
+}
+/* Phones: the count stands in the free corner beside the arrows. */
+@media (hover: none) and (max-width: 640px) {
+  .stage-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 42px) minmax(0, 1fr);
+    gap: 8px 6px;
+  }
+  .stage-bar .play {
+    width: 100%;
+    padding-inline: 4px;
+  }
+  .stage-count {
+    grid-column: 1 / -1;
+    justify-self: end;
+    height: 24px;
+  }
+  .pad {
+    margin-top: -24px;
+  }
+}
+/* A phone on its side: the arrows beside the level, so that both are on the screen. */
+@media (hover: none) and (orientation: landscape) and (max-height: 520px) {
+  .stage:has(.pad) {
+    --beside: 192px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 168px 12px;
+    column-gap: 12px;
+  }
+  .board.stage:not(:has(.board-bar)) {
+    padding-inline: 0;
+  }
+  .stage > .pad {
+    grid-area: 1 / 2;
+    align-self: center;
+    margin: 0;
+    padding: 0;
+  }
+  .stage > .stage-bar {
+    grid-column: 1;
+  }
+}
+@media (max-width: 1140px) {
+  .beside {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #sunken-temple {
+    display: block;
+  }
+  #sunken-temple figure {
+    margin-block: 22px;
+  }
+  .beside > .stage {
+    width: min(100%, 676px);
+  }
+}
+@media (max-width: 960px) {
+  .reading {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* Each small level beside its text */
+  .trio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .trio article {
+    display: grid;
+    grid-template: auto 1fr / repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+  .trio .stage {
+    grid-row: 1 / 3;
+  }
+  .trio h3 {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 760px) {
+  [data-page="game"] main > section {
+    margin-top: 64px;
+  }
+  .two-texts,
+  .videos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* The text comes first, like everywhere else on the page. */
+  .trio article {
+    display: flex;
+    flex-direction: column;
+  }
+  .trio .stage {
+    order: 1;
+    margin-top: 14px;
+  }
+  .trio h3 {
+    margin-top: 0;
+  }
+}
+/* A phone on its side has no room for a small level beside its text. */
+@media (hover: none) and (orientation: landscape) and (max-height: 520px) {
+  .trio article {
+    display: flex;
+    flex-direction: column;
+  }
+  .trio .stage {
+    order: 1;
+    margin-top: 14px;
+  }
+  .trio h3 {
+    margin-top: 0;
+  }
+}
+@media (max-width: 640px) {
+  /*
+   * So wide that every pixel of a level gets the same number of pixels on the screen, with 4 pixels of the frame on both
+   * sides, even if that's a little wider than the text.
+   */
+  :is(.beside, .trio article, #sunken-temple figure) > .stage {
+    --out: max(100%, min(100vw - 12px, var(--wide)));
+    width: var(--out);
+    margin-inline: calc((100% - var(--out)) / 2);
+    clip-path: var(--corner);
+  }
+  .board.stage:not(:has(.board-bar)) {
+    padding: 4px 0 0;
+  }
+  .board.stage:not(:has(.stage-bar)) {
+    padding-bottom: 4px;
+  }
+  .beside > .stage {
+    --wide: 341px;
+  }
+  .trio .stage {
+    --wide: 356px;
+  }
+  #sunken-temple .stage {
+    --wide: 374px;
+  }
+  .reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) and (min-resolution: 2.5dppx) {
+  .beside > .stage {
+    --wide: 378px;
+  }
+}
+/* The largest phones have room for the next size of the small levels, but not of the others. */
+@media (min-width: 426px) and (max-width: 480px) and (min-resolution: 2.5dppx) {
+  .trio .stage {
+    --wide: 414px;
+  }
+  :is(.beside, #sunken-temple figure) > .stage {
+    --out: var(--wide);
+  }
+}
+@media (max-width: 340px) {
+  .stage-bar .play {
+    font-size: 14px;
+  }
+}

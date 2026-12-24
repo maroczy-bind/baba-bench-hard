@@ -1,0 +1,82 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "minimax-m4-max",
+  "display_name": "MiniMax M4",
+  "model_id": "minimax/minimax-m4",
+  "family": "MiniMax",
+  "effort": "max",
+  "provider": "OpenRouter (fireworks)",
+  "harness": "openrouter-api",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "5 draws affected by integer continuation context guard (see KNOWN_ISSUES.md).",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 10,
+    "won_all_3_levels": 3,
+    "winning_draws": 18,
+    "pass_at_3": 0.2,
+    "pass_at_1": 0.12,
+    "draw_wins": [
+      6,
+      6,
+      6
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "invalid_submission": 1,
+      "length": 5,
+      "not_solved": 126,
+      "solved": 18
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 21877241,
+      "output_records": 150,
+      "output_total": 32720639,
+      "output_mean": 218137.6,
+      "output_median": 158279.5,
+      "output_p90": 544015.7,
+      "output_max": 786432,
+      "thinking_records": 150,
+      "thinking_total": 25771578,
+      "thinking_mean": 171810.5,
+      "thinking_median": 142552.5,
+      "thinking_max": 535378,
+      "cached_total": 4954752,
+      "cache_write_total": null
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 260139.29,
+      "wall_median_seconds": 1452.82,
+      "wall_p90_seconds": 3512.67,
+      "wall_max_seconds": 5351.81
+    },
+    "cost": {
+      "records": 150,
+      "total_usd": 115.21971
+    },
+    "moves": {
+      "winning_moves_median": 150.0,
+      "winning_moves_min": 78,
+      "winning_moves_max": 254,
+      "total_executed_moves": 19937
+    },
+    "continuations": {
+      "continued_draws": 44,
+      "total_rounds": 212
+    }
+  }
+}

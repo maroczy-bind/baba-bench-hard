@@ -1,0 +1,956 @@
+.figure + .figure {
+  margin-top: 84px;
+}
+@media (max-width: 640px) {
+  .figure + .figure {
+    margin-top: 60px;
+  }
+}
+.figure-body {
+  margin-top: 18px;
+}
+.plot {
+  min-width: 0;
+}
+.caption {
+  max-width: 78ch;
+}
+.figure-head + .caption {
+  margin-top: 14px;
+}
+.caption + .figure-body {
+  margin-top: 12px;
+}
+.notes {
+  margin-top: 16px;
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+.notes p {
+  max-width: 78ch;
+  text-wrap: pretty;
+}
+.notes p + p {
+  margin-top: 8px;
+}
+
+/* Dots and lines */
+svg.xy {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  font: 400 var(--text-tick) var(--font);
+  touch-action: pan-y;
+}
+.xy text {
+  fill: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.xy .end {
+  text-anchor: end;
+}
+.xy .mid {
+  text-anchor: middle;
+}
+.xy .axis-name {
+  fill: var(--ink);
+  font-weight: 600;
+}
+.grid line {
+  stroke: var(--grid);
+}
+.grid .tick-mark {
+  stroke: var(--ghost);
+}
+.grid .span {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  fill: none;
+}
+/* The outline keeps the label readable where it crosses a grid line. */
+.xy .span-label {
+  fill: var(--ink);
+  font-weight: 650;
+  font-size: var(--text-ui);
+  stroke: var(--surface);
+  stroke-width: 6;
+  paint-order: stroke;
+}
+.xy .line {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  transition: opacity 0.18s;
+}
+.xy .line.dashed {
+  stroke-dasharray: 2 5;
+}
+.xy .line.ghost {
+  stroke: none;
+}
+.xy .dot {
+  fill: var(--c);
+  stroke: var(--surface);
+  stroke-width: 2;
+  paint-order: stroke;
+  transition: opacity 0.18s;
+}
+.xy .dot.hollow {
+  fill: var(--surface);
+  stroke: var(--c);
+  stroke-width: 2.5;
+}
+.xy .dot.ghost {
+  fill: var(--ghost);
+}
+/* Greyed a little: the color still says whose it is. */
+.xy .dot.muted {
+  fill: color-mix(in oklab, var(--c) var(--muted), var(--ghost));
+}
+.xy .dot.hollow.muted {
+  fill: var(--surface);
+  stroke: color-mix(in oklab, var(--c) var(--muted), var(--ghost));
+}
+.xy .line.muted {
+  stroke: color-mix(in oklab, var(--c) var(--muted), var(--ghost));
+  stroke-width: 1.5;
+}
+.xy .dot.enter {
+  opacity: 0;
+}
+.xy .dot.active {
+  stroke: var(--ink);
+}
+/* A character in place of a dot. Its circle is a ring that shows only when it means something. */
+.xy .dot.cast-dot {
+  fill: none;
+  stroke: none;
+  stroke-width: 1.5;
+}
+.xy .dot.cast-dot.hollow {
+  stroke: var(--ink-2);
+  stroke-dasharray: 3 3;
+}
+.xy .dot.cast-dot.active {
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-dasharray: none;
+}
+.xy .mascot {
+  image-rendering: pixelated;
+}
+.xy .labels svg {
+  transition: opacity 0.18s;
+  pointer-events: none;
+}
+.xy .labels text {
+  fill: var(--ink);
+  stroke: var(--surface);
+  stroke-width: 4;
+  paint-order: stroke;
+  stroke-linejoin: round;
+  transition: opacity 0.18s;
+  pointer-events: none;
+}
+.xy .labels .muted {
+  fill: var(--ink-2);
+}
+/* Where some names are greyed, the others stand out by weight too. */
+.xy .labels:has(.muted) text:not(.muted) {
+  font-weight: 650;
+}
+.xy .dot.muted.on:not(.hollow) {
+  fill: var(--c);
+}
+.xy :is(.line, .dot.hollow).muted.on {
+  stroke: var(--c);
+}
+.xy .labels .muted.on {
+  fill: var(--ink);
+}
+.leaders line {
+  stroke: var(--neutral);
+}
+.xy[data-focus] :is(.line, .dot, .labels > *, .leaders line):not(.on) {
+  opacity: 0.3;
+}
+.xy[data-focus] .line.on {
+  stroke-width: 3;
+}
+.axis-title {
+  font-size: var(--text-tick);
+  font-weight: 600;
+}
+
+/* One row per item */
+/* --value is the length of the longest value, set by the renderer. */
+.row-chart {
+  --label: 214px;
+  --tail: calc(var(--value) + 10px);
+}
+.row-chart .axis-title {
+  margin-left: var(--label);
+}
+.row-axis {
+  margin-left: var(--label);
+  padding-right: var(--tail);
+}
+.row-axis-plot {
+  position: relative;
+  height: 24px;
+  font-size: var(--text-tick);
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.row-axis-plot span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.row-axis-plot span:first-child {
+  transform: none;
+}
+.row {
+  display: grid;
+  grid-template-columns: var(--label) minmax(0, 1fr);
+  align-items: center;
+  min-height: 34px;
+  padding-right: var(--tail);
+}
+.row:has(small) {
+  min-height: 46px;
+}
+.row-label {
+  padding-right: 14px;
+  font-size: var(--text-ui);
+  line-height: 1.25;
+}
+.row-label small {
+  display: block;
+  font-size: var(--text-tick);
+}
+.row-label.with-cast > span {
+  min-width: 0;
+}
+.row-plot {
+  position: relative;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.row-grid {
+  position: absolute;
+  inset-block: 0;
+  border-left: 1px solid var(--grid);
+}
+.bar {
+  display: flex;
+  gap: 2px;
+  height: 16px;
+  position: relative;
+  min-width: 2px;
+}
+.bar .fill {
+  height: 100%;
+  min-width: 0;
+}
+.bar .fill:last-child {
+  border-radius: 0 4px 4px 0;
+}
+.fill {
+  background: var(--c);
+}
+.fill.mid {
+  background: color-mix(in srgb, var(--c) 55%, var(--surface));
+}
+.fill.light {
+  background: color-mix(in srgb, var(--c) 24%, var(--surface));
+}
+.fill.hatch {
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--c) 75%, var(--surface)) 0 2px, transparent 2px 5px);
+}
+.fill.outline {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--c);
+}
+.row-value {
+  position: absolute;
+  padding-left: 8px;
+  font-weight: 650;
+  font-size: var(--text-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.stem {
+  position: absolute;
+  height: 2px;
+  background: color-mix(in srgb, var(--c) 40%, var(--surface));
+}
+.row-dot {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  margin-left: -6.5px;
+  border-radius: 50%;
+  background: var(--c);
+  outline: 2px solid var(--surface);
+}
+.row-dot + .row-value {
+  padding-left: 14px;
+}
+@media (hover: hover) {
+  .row:hover .row-label > span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+.row {
+  --under: var(--surface);
+  touch-action: manipulation;
+}
+/* The one whose details are open, for a finger that can't see what it covers */
+@media (hover: none) {
+  .row.active {
+    --under: var(--wash);
+    background: var(--under);
+  }
+}
+/* Grid lines stop before a number and go on after it. */
+.row-value {
+  isolation: isolate;
+}
+.row-value::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -5px 0 5px;
+  background: var(--under);
+}
+.row-chart[data-focus] .row:not(.on) {
+  opacity: 0.3;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-bottom: 14px;
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.legend i {
+  width: 16px;
+  height: 12px;
+  border-radius: 2px;
+}
+.legend .cast {
+  width: 24px;
+  height: 24px;
+  margin: -4px 0;
+  border-radius: 0;
+}
+.legend i.line {
+  height: 3px;
+  background: var(--c);
+}
+.legend i.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--c);
+}
+@media (max-width: 640px) {
+  .legend {
+    column-gap: 11px;
+    font-size: 14px;
+  }
+  .legend li {
+    gap: 6px;
+  }
+  .row-chart {
+    --label: 0px;
+  }
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 5px;
+  }
+  /* A label has its line to itself here, so it can run on above the value. */
+  .row-label {
+    margin-right: calc(-1 * var(--tail));
+    padding-right: 0;
+  }
+  .row-label small {
+    display: inline;
+    margin-left: 8px;
+  }
+  .row-plot {
+    height: 22px;
+  }
+}
+
+/* Tries won, one block each */
+.win-grid {
+  --label: 214px;
+}
+.win-row {
+  display: grid;
+  grid-template-columns: var(--label) minmax(0, 1fr);
+  align-items: center;
+}
+.win-row + .win-row {
+  margin-top: 10px;
+}
+.cells {
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 40px));
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 3px 1px;
+}
+.pickable .cell {
+  cursor: pointer;
+}
+.cell i {
+  height: 9px;
+  background: color-mix(in srgb, var(--ghost) 55%, var(--surface));
+}
+.cell i.on {
+  background: var(--c, var(--ink-2));
+}
+.cell.active {
+  background: var(--ghost);
+}
+.cell:focus-visible {
+  outline-offset: 0;
+}
+.win-ticks {
+  margin: 6px 0 0 var(--label);
+  font-size: var(--text-tick);
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.win-ticks span {
+  display: flex;
+  justify-content: center;
+}
+.win-ticks span:first-child {
+  justify-content: flex-start;
+}
+.win-ticks span:last-child {
+  justify-content: flex-end;
+}
+.win-rows {
+  touch-action: pan-y;
+}
+.win-grid .legend .cell {
+  width: 16px;
+  gap: 1px;
+  padding: 0;
+  cursor: default;
+}
+.win-grid .legend i {
+  width: 100%;
+  height: 4px;
+  border-radius: 0;
+}
+.win-grid[data-focus] .win-row:not(.on) {
+  opacity: 0.3;
+}
+
+@media (max-width: 760px) {
+  .win-grid {
+    --label: 0px;
+  }
+  .win-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .win-row .row-label small {
+    display: inline;
+    margin-left: 8px;
+  }
+}
+
+/* Small charts side by side */
+.panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 26px 28px;
+  margin-top: 14px;
+}
+.panel {
+  min-width: 0;
+}
+.panel-plot {
+  margin-top: 6px;
+}
+
+/* Tables */
+.table-view {
+  margin-top: 20px;
+}
+.table-view summary {
+  cursor: pointer;
+  width: fit-content;
+  color: var(--accent);
+  font-size: var(--text-ui);
+}
+@media (hover: hover) {
+  .table-view summary:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+.table {
+  margin-top: 12px;
+}
+.table-key {
+  margin-bottom: 8px;
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+.table-scroll {
+  overflow-x: auto;
+}
+/* More columns wait beyond the right edge. */
+.table-scroll[data-more] {
+  mask-image: linear-gradient(to left, transparent, var(--ink) 20px);
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: var(--text-ui);
+}
+th,
+td {
+  padding: 6px 12px 6px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--grid);
+  white-space: nowrap;
+}
+thead th {
+  border-color: var(--rule);
+  color: var(--ink-2);
+  font-weight: 500;
+  font-size: var(--text-small);
+  vertical-align: bottom;
+}
+tbody th {
+  font-weight: 600;
+}
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+td.num,
+th.num {
+  padding: 6px 0 6px 18px;
+}
+td.num + td:not(.num),
+th.num + th:not(.num) {
+  padding-left: 30px;
+}
+thead button {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-weight: inherit;
+  text-align: inherit;
+}
+thead [aria-sort] button {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (hover: hover) {
+  thead button:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+[aria-sort="descending"] button::after {
+  content: "\00a0↓";
+}
+[aria-sort="ascending"] button::after {
+  content: "\00a0↑";
+}
+@media (hover: hover) {
+  tbody tr:hover {
+    background: var(--wash);
+  }
+}
+.key {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c);
+  margin-right: 8px;
+}
+.model {
+  display: inline-flex;
+  vertical-align: middle;
+  align-items: center;
+  gap: 8px;
+}
+.score {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.score .bar {
+  width: 124px;
+  height: 12px;
+  background: var(--wash);
+}
+.score .bar .fill:last-child {
+  border-radius: 0;
+}
+.score b {
+  width: 1.6em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.tap-hint {
+  display: none;
+  margin-top: 6px;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+@media (hover: none) {
+  .tap-hint {
+    display: block;
+  }
+}
+/* The button for the rows of a long table that phones don't show at first */
+.unfold {
+  display: none;
+}
+.fold > .unfold:not([hidden]) {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+}
+.fold:not(.unfolded) tbody tr:nth-child(n + 9) {
+  display: none;
+}
+/* On phones the first column stays in view while the others scroll, and numbers stand in for bars. */
+@media (max-width: 640px) {
+  .table :is(thead, tbody) th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 132px;
+    white-space: normal;
+    background: var(--surface);
+  }
+  /* Other columns pass under its edge. */
+  .table-scroll[data-before] th:first-child::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 100%;
+    width: 14px;
+    background: linear-gradient(to right, var(--surface), transparent);
+  }
+  .table-view .table:not(.stack) :is(thead, tbody) th:first-child {
+    min-width: 0;
+    padding-right: 4px;
+  }
+  /* Room for the names, in a table with few columns and in one that scrolls anyway */
+  :is(#home-reliability, #leaderboard) .table-view .table :is(thead, tbody) th:first-child {
+    min-width: 114px;
+  }
+  .table-view .table:not(.stack) .cast {
+    display: none;
+  }
+  .table-view :is(tbody th, th .button) {
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  .table-view th .button {
+    margin-block: -4px;
+    white-space: normal;
+    text-align: left;
+  }
+  .table-view thead th {
+    line-height: 1.25;
+    white-space: normal;
+  }
+  .table-view thead th.num {
+    max-width: 88px;
+  }
+  .model small {
+    display: block;
+  }
+  :is(td, th).num {
+    padding-left: 9px;
+  }
+  :is(td, th).num + :is(td, th):not(.num) {
+    padding-left: 12px;
+  }
+  .table:has(.score) .table-key,
+  .score .bar {
+    display: none;
+  }
+  .score b {
+    width: auto;
+  }
+}
+
+/* Many columns in little room: every row is a list of names and numbers. The script sets the class. */
+.stack :is(table, tbody) {
+  display: block;
+}
+.stack thead {
+  display: none;
+}
+.stack .table-scroll {
+  overflow: visible;
+  mask-image: none;
+}
+.stack tr {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 14px;
+  padding: 14px 0 16px;
+  border-top: 1px solid var(--rule);
+}
+@media (min-width: 768px) {
+  .stack tr {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.stack tbody tr:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.stack tbody th:first-child {
+  position: static;
+  grid-column: 1 / -1;
+  padding: 0 0 4px;
+  border: 0;
+  font-size: var(--text-body);
+}
+.stack .model small {
+  display: inline;
+}
+.stack tbody td {
+  display: block;
+  padding: 0;
+  border: 0;
+  text-align: left;
+  font-weight: 600;
+}
+.stack td.num + td:not(.num) {
+  padding: 0;
+}
+.stack td::before {
+  content: attr(data-label);
+  display: block;
+  font-size: var(--text-tick);
+  font-weight: 400;
+  white-space: normal;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+
+/* Tooltip */
+.tip {
+  position: fixed;
+  z-index: 30;
+  left: 0;
+  top: 0;
+  max-width: 300px;
+  padding: 11px 14px 12px;
+  background: var(--surface);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+}
+.tip[data-on] {
+  opacity: 1;
+  visibility: visible;
+}
+.tip-title {
+  display: block;
+  font-size: var(--text-ui);
+  margin-bottom: 5px;
+}
+.tip-title.with-cast {
+  display: flex;
+}
+.tip dl {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 2px 16px;
+}
+.tip dt {
+  color: var(--ink-2);
+}
+.tip dd {
+  text-align: right;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.tip p {
+  margin-top: 6px;
+  color: var(--ink-2);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+/* Leaderboard: the graph, with the list of models beside it */
+.with-aside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 34px;
+}
+.picker {
+  font-size: var(--text-ui);
+}
+.picker-all {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.picker-all span {
+  margin-left: auto;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+.picker h3 {
+  font-size: var(--text-small);
+  font-weight: 500;
+  color: var(--ink-2);
+  margin: 9px 0 1px;
+}
+.picker-groups > div:first-child h3 {
+  margin-top: 0;
+}
+.pick {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 1px 0;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.pick input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.pick input + i {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 2px solid var(--c);
+  background: var(--c);
+  flex: none;
+}
+.pick input:not(:checked) + i {
+  background: none;
+  border-color: var(--ghost);
+}
+.pick input:not(:checked) ~ :is(span, b) {
+  color: var(--ink-2);
+}
+.pick input:focus-visible + i {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.pick b {
+  margin-left: auto;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+@media (hover: hover) {
+  .pick:hover span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+@media (max-width: 960px) {
+  .with-aside {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .picker-groups {
+    columns: 4 170px;
+    column-gap: 28px;
+  }
+  .picker-groups > div {
+    break-inside: avoid;
+    padding-bottom: 14px;
+  }
+  .picker h3 {
+    margin-top: 0;
+  }
+}
+@media (max-width: 640px) {
+  .picker-groups {
+    display: block;
+    columns: 2;
+    column-gap: 18px;
+  }
+  .picker-groups > div {
+    break-inside: avoid;
+    padding-bottom: 12px;
+  }
+}
+@media (pointer: coarse) {
+  .pick {
+    gap: 7px;
+    padding-block: 8px;
+  }
+  /* A larger place to tap, without moving anything. */
+  thead button {
+    position: relative;
+  }
+  thead button::before {
+    content: "";
+    position: absolute;
+    inset: -12px -6px;
+  }
+  /* Or the table would be wider than its place. */
+  thead th:last-child button::before {
+    right: 0;
+  }
+}
+/* The four kinds of solved puzzles fit on one line, and so does every name in the list of models. */
+@media (max-width: 374px) {
+  .with-aside .pick {
+    font-size: 14.5px;
+  }
+  .legend {
+    column-gap: 8px;
+    font-size: 13px;
+  }
+  .legend li {
+    gap: 4px;
+  }
+}
+@media (max-width: 340px) {
+  .legend {
+    column-gap: 6px;
+    font-size: 12px;
+  }
+}

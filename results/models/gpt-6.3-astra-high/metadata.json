@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "gpt-6.3-astra-high",
+  "display_name": "GPT-6.3 Astra",
+  "model_id": "gpt-6.3-astra",
+  "family": "OpenAI",
+  "effort": "high",
+  "provider": "OpenAI",
+  "harness": "codex-cli",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 38,
+    "won_all_3_levels": 14,
+    "winning_draws": 79,
+    "pass_at_3": 0.76,
+    "pass_at_1": 0.526667,
+    "draw_wins": [
+      21,
+      30,
+      28
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 71,
+      "solved": 79
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 881796,
+      "output_records": 150,
+      "output_total": 1600833,
+      "output_mean": 10672.2,
+      "output_median": 9640.0,
+      "output_p90": 18178.0,
+      "output_max": 38388,
+      "thinking_records": 150,
+      "thinking_total": 1537886,
+      "thinking_mean": 10252.6,
+      "thinking_median": 9259.0,
+      "thinking_max": 37685,
+      "cached_total": 164371,
+      "cache_write_total": 0
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 54470.4,
+      "wall_median_seconds": 302.4,
+      "wall_p90_seconds": 668.54,
+      "wall_max_seconds": 926.5
+    },
+    "cost": {
+      "records": 0,
+      "total_usd": null
+    },
+    "moves": {
+      "winning_moves_median": 179,
+      "winning_moves_min": 62,
+      "winning_moves_max": 423,
+      "total_executed_moves": 30468
+    },
+    "continuations": {
+      "continued_draws": 0,
+      "total_rounds": 150
+    }
+  }
+}

@@ -1,0 +1,114 @@
+/* Every color, text size and typeface on the site. Restyling starts here; nothing below this file names one. */
+:root {
+  color-scheme: light;
+  --font: "Hanken Grotesk", "Hanken Arial", "Hanken Roboto", system-ui, sans-serif;
+  --text-tick: 13.5px;
+  --text-small: 14.5px;
+  --text-ui: 15.5px;
+  --text-body: 17px;
+  --text-lead: 19px;
+  --text-section: clamp(20px, 1.4vw + 14px, 22px);
+  --text-title: clamp(25px, 2.3vw, 29px);
+  --text-page: clamp(30px, 3.6vw, 44px);
+
+  --surface: #e9e0c5;
+  --wash: #dcd1b0;
+  --rule: #c8bc98;
+  --grid: #d9cfb1;
+  --ink: #18261d;
+  --ink-2: #4c5847;
+  --ghost: #b3ac98;
+  --neutral: #777460;
+  /* How much of its color a greyed dot keeps. */
+  --muted: 46%;
+  --accent: #27633a;
+  --closed: #4b3a2a;
+  --open: #3f7f2f;
+  /* An answer that repeats one move over and over. */
+  --stuck: #c8430f;
+
+  /* One hue per lab. On the page's beige, every color for a line or dot has a contrast of at least 3 to 1. */
+  --lab-anthropic: #bb4510;
+  --lab-openai: #00805e;
+  --lab-deepseek: #2a5fce;
+  --lab-google: #946300;
+  --lab-moonshot: #7f44c4;
+  --lab-z-ai: #5a7a0a;
+  --lab-minimax: #c03069;
+  --lab-mistral: #00759a;
+
+  /* Shades within a lab. A family without its own shade uses the lab's. */
+  --family-sonnet: #b8622e;
+  --family-fable: #7d2d0c;
+  --family-haiku: #90674e;
+  --family-astra: #005244;
+  --family-terra: #3f8a7e;
+  --family-luna: #65796d;
+  --family-gemini-carbon: #6f4c00;
+  --family-mistral-nano: #2c809b;
+
+  /* The scoreboard on the home page. */
+  --font-score: "Londrina Solid", var(--font);
+  --board: #25452f;
+  --board-ink: #f4e9cf;
+  --board-ink-2: #c3ccac;
+  --board-fill: #b9d56c;
+  --board-stuck: #ff7a3c;
+
+  /* The frame around a level, its buttons, and the arrows of the moves. What is in the level has its colors in src/art/colors.ts. */
+  --stage: #1b3d34;
+  --stage-key: #2b5549;
+  --arrow: #ffe36e;
+  --arrow-across: #fffaf0;
+
+  --shadow: 0 6px 24px rgb(52 42 20 / 0.2), 0 1px 3px rgb(52 42 20 / 0.18);
+  --page: 1180px;
+  --measure: 66ch;
+}
+@media (max-width: 640px) {
+  :root {
+    --text-tick: 12.5px;
+  }
+}
+
+/* The page's head sets the theme: the reader's choice, or else the system's. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #12161d;
+  --wash: #1c222c;
+  --rule: #2c3440;
+  --grid: #232a35;
+  --ink: #edf1f7;
+  --ink-2: #a8b3c2;
+  --ghost: #3f4a59;
+  --neutral: #8b97a7;
+  --muted: 36%;
+  --accent: #8ea6ff;
+  --closed: #d5ddeb;
+  --open: #ff9d8f;
+  --stuck: #ff8a70;
+  --lab-anthropic: #e07a45;
+  --lab-openai: #26a586;
+  --lab-deepseek: #5a8df0;
+  --lab-google: #c4922a;
+  --lab-moonshot: #a87ae8;
+  --lab-z-ai: #8aa838;
+  --lab-minimax: #e0648f;
+  --lab-mistral: #2ea6c6;
+  --family-sonnet: #eea77f;
+  --family-fable: #c25a28;
+  --family-haiku: #a98a78;
+  --family-astra: #5fd0b3;
+  --family-terra: #1c7a64;
+  --family-luna: #4b7f72;
+  --family-gemini-carbon: #dcb25a;
+  --family-mistral-nano: #7cc9de;
+  --board: #2d2836;
+  --board-ink: #f7e3d0;
+  --board-ink-2: #c9b7b0;
+  --board-fill: #ff9d4d;
+  --board-stuck: #ff6f86;
+  --stage: #2a2440;
+  --stage-key: #413860;
+  --shadow: 0 8px 28px rgb(0 0 0 / 0.5), 0 0 0 1px #2c3440;
+}

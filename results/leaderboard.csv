@@ -1,0 +1,50 @@
+rank,slug,display_name,model_id,family,effort,provider,harness,solved_levels,levels_total,pass_at_3_pct,winning_draws,observed_draws,pass_at_1_pct,won_all_3_levels,disposition,output_tokens_median,output_tokens_total,thinking_tokens_total,wall_median_seconds,wall_sum_hours,cost_total_usd,continued_draws,safety_blocks,length_failures
+1,claude-opus-5-6-max,Claude Opus 5.6,claude-opus-5-6,Anthropic,max,Anthropic,claude-code-cli,50,50,100.0,147,150,98.0,48,final,85112.0,13925773,13868684,631.49,29.86,,28,0,0
+2,gemini-4-neon-xhigh,Gemini 4 Neon,gemini-4-neon,Google,xhigh,Google,antigravity-cli,50,50,100.0,144,150,96.0,45,final,94813.5,16220179,16148497,586.65,35.81,,33,0,0
+3,claude-opus-5-6-xhigh,Claude Opus 5.6,claude-opus-5-6,Anthropic,xhigh,Anthropic,claude-code-cli,50,50,100.0,143,150,95.33,44,final,32616.5,5777313,5715341,268.52,13.56,,4,0,0
+4,gpt-6.3-astra-max,GPT-6.3 Astra,gpt-6.3-astra,OpenAI,max,OpenAI,codex-cli,50,50,100.0,137,150,91.33,38,final,16893.0,2636653,2573522,486.65,53.38,,0,0,0
+5,claude-fable-5-2-max,Claude Fable 5.2,claude-fable-5-2,Anthropic,max,Anthropic,claude-code-cli,49,50,98.0,135,150,90.0,40,final,138029.0,26259450,26203361,1382.95,73.54,,125,0,0
+6,claude-opus-5-6-high,Claude Opus 5.6,claude-opus-5-6,Anthropic,high,Anthropic,claude-code-cli,49,50,98.0,131,150,87.33,38,final,22398.0,4082727,4002766,197.29,10.11,,1,0,0
+7,gpt-6.2-sol-max,GPT-6.2 Sol,gpt-6.2-sol,OpenAI,max,OpenAI,codex-cli,48,50,96.0,128,150,85.33,36,final,28245.0,4835463,4766338,726.5,135.63,,0,0,0
+8,gemini-4-carbon-high,Gemini 4 Carbon,gemini-4-carbon,Google,high,Google,antigravity-cli,47,50,94.0,123,150,82.0,34,final,88158.5,16149739,16082658,752.75,46.8,,33,5,0
+9,gpt-6.3-astra-xhigh,GPT-6.3 Astra,gpt-6.3-astra,OpenAI,xhigh,OpenAI,codex-cli,46,50,92.0,128,150,85.33,37,final,13210.5,2206575,2143482,304.6,15.0,,0,0,0
+10,claude-sonnet-5-6-max,Claude Sonnet 5.6,claude-sonnet-5-6,Anthropic,max,Anthropic,claude-code-cli,45,50,90.0,119,150,79.33,33,final,129969.5,19528495,19475555,848.93,34.47,,84,0,0
+11,gpt-6.1-sol-max,GPT-6.1 Sol,gpt-6.1-sol,OpenAI,max,OpenAI,codex-cli,45,50,90.0,110,150,73.33,27,final,32931.0,6289986,6227027,702.65,38.44,,55,0,0
+12,claude-opus-5-6-medium,Claude Opus 5.6,claude-opus-5-6,Anthropic,medium,Anthropic,claude-code-cli,44,50,88.0,119,150,79.33,33,final,19446.5,3170928,3085816,172.57,8.04,,0,0,0
+13,claude-opus-5-6-low,Claude Opus 5.6,claude-opus-5-6,Anthropic,low,Anthropic,claude-code-cli,44,50,88.0,110,150,73.33,31,final,16425.5,2810626,2727614,146.67,7.16,,0,0,0
+14,gpt-6-astra-max,GPT-6 Astra,gpt-6-astra,OpenAI,max,OpenAI,codex-cli,43,50,86.0,109,150,72.67,29,final,27987.5,4960621,4898571,1288.1,66.38,,0,0,0
+15,claude-opus-5-5-max,Claude Opus 5.5,claude-opus-5-5,Anthropic,max,Anthropic,anthropic-messages-api,39,50,78.0,101,150,67.33,28,final,166559.5,27857103,27789209,1417.84,67.53,668.883304,132,0,0
+16,gpt-6.3-astra-high,GPT-6.3 Astra,gpt-6.3-astra,OpenAI,high,OpenAI,codex-cli,38,50,76.0,79,150,52.67,14,final,9640.0,1600833,1537886,302.4,15.13,,0,0,0
+17,gpt-5.6-sol-max,GPT-5.6 Sol,gpt-5.6-sol,OpenAI,max,OpenAI,codex-cli,38,50,76.0,75,150,50.0,12,final,79141,14980089,14917754,1855.45,102.02,,0,0,1
+18,gpt-6.2-sol-xhigh,GPT-6.2 Sol,gpt-6.2-sol,OpenAI,xhigh,OpenAI,codex-cli,36,50,72.0,79,150,52.67,15,final,16785.0,2611383,2548394,339.85,14.69,,0,0,0
+19,gpt-6.2-sol-high,GPT-6.2 Sol,gpt-6.2-sol,OpenAI,high,OpenAI,codex-cli,36,50,72.0,73,150,48.67,12,final,15212.5,2459184,2399501,346.25,16.46,,0,0,0
+20,kimi-k3.1-pro-max,Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,Moonshot,max,"OpenRouter (moonshotai/mxfp4, doubleword/mxfp4)",openrouter-api,28,50,56.0,56,150,37.33,9,final,86782.0,13875690,13829000,2375.61,129.79,138.520511,0,0,0
+21,gpt-6-astra-high,GPT-6 Astra,gpt-6-astra,OpenAI,high,OpenAI,codex-cli,27,50,54.0,45,150,30.0,5,final,11343.0,1943716,1891891,390.1,18.63,,0,0,0
+22,gpt-5.6-terra-max,GPT-5.6 Terra,gpt-5.6-terra,OpenAI,max,OpenAI,codex-cli,21,50,42.0,35,150,23.33,3,final,124781.5,22827884,22772807,3001.1,153.82,,80,0,0
+23,claude-sonnet-5-5-max,Claude Sonnet 5.5,claude-sonnet-5-5,Anthropic,max,Anthropic,anthropic-messages-api,20,50,40.0,46,150,30.67,11,final,208542.0,34208861,33994907,1458.31,67.31,418.927942,148,0,0
+24,deepseek-v4.1-flash-1214-max,DeepSeek V4.1 Flash (1214),deepseek/deepseek-v4.1-flash-1214,DeepSeek,max,OpenRouter (modal/fast),openrouter-api,20,50,40.0,37,150,24.67,5,final,144765.0,21177835,21119551,355.04,15.99,21.221972,0,0,0
+25,mistral-5-flash-max,Mistral 5 Flash,mistralai/mistral-5-flash,Mistral,max,OpenRouter (mistral/zdr),openrouter-api,18,50,36.0,34,150,22.67,6,final,117681.5,18343134,18306960,574.04,25.67,5.523146,0,0,0
+26,claude-opus-5-max,Claude Opus 5,claude-opus-5,Anthropic,max,Anthropic,claude-code-cli,16,50,32.0,27,150,18.0,3,final,135655.5,23843371,23803115,1727.14,83.6,,132,0,0
+27,gpt-6.1-sol-high,GPT-6.1 Sol,gpt-6.1-sol,OpenAI,high,OpenAI,codex-cli,14,50,28.0,25,150,16.67,4,final,10482.0,1674903,1632139,271.99,11.53,,1,0,0
+28,gpt-6.2-sol-medium,GPT-6.2 Sol,gpt-6.2-sol,OpenAI,medium,OpenAI,codex-cli,13,50,26.0,16,150,10.67,0,final,7081.0,1100363,1062897,146.15,6.29,,0,0,0
+29,minimax-m4-max,MiniMax M4,minimax/minimax-m4,MiniMax,max,OpenRouter (fireworks),openrouter-api,10,50,20.0,18,150,12.0,3,final,158279.5,32720639,25771578,1452.82,72.26,115.21971,44,0,5
+30,deepseek-v4.1-flash-1017-max,DeepSeek V4.1 Flash (1017),deepseek/deepseek-v4.1-flash-1017,DeepSeek,max,OpenRouter (inference-net/fp8),openrouter-api,9,50,18.0,14,150,9.33,1,final,156916.5,22126929,22092787,2090.56,112.36,11.759098,68,0,0
+31,gpt-6.3-astra-medium,GPT-6.3 Astra,gpt-6.3-astra,OpenAI,medium,OpenAI,codex-cli,9,50,18.0,9,150,6.0,0,final,3785.5,595683,550087,131.3,5.72,,0,0,0
+32,gpt-6-sol-max,GPT-6 Sol,gpt-6-sol,OpenAI,max,OpenAI,codex-cli,8,50,16.0,13,150,8.67,2,final,27118,4218345,4197109,495.35,21.91,,0,0,1
+33,gpt-5.6-luna-max,GPT-5.6 Luna,gpt-5.6-luna,OpenAI,max,OpenAI,codex-cli,7,50,14.0,10,150,6.67,0,final,159705.0,26518543,26483753,2900.42,136.45,,88,0,0
+34,glm-5.4-max,GLM 5.4,z-ai/glm-5.4,Z.ai,max,OpenRouter (modal),openrouter-api,6,50,12.0,12,150,8.0,2,final,102259.0,22018813,21764411,448.24,22.53,104.900151,14,0,4
+35,gpt-5.6-sol-high,GPT-5.6 Sol,gpt-5.6-sol,OpenAI,high,OpenAI,codex-cli,6,50,12.0,9,150,6.0,0,final,24731.0,3979510,3951616,449.65,20.09,,0,0,0
+36,mistral-5-nano-max,Mistral 5 Nano,mistralai/mistral-5-nano,Mistral,max,OpenRouter (mistral/zdr),openrouter-api,5,50,10.0,9,150,6.0,1,final,117223.0,19103983,19088101,336.15,14.99,2.905862,2,0,0
+37,gpt-6.2-sol-low,GPT-6.2 Sol,gpt-6.2-sol,OpenAI,low,OpenAI,codex-cli,2,50,4.0,3,150,2.0,0,final,2601.0,415308,394869,56.75,2.51,,0,0,0
+38,deepseek-v4.1-flash-0910-max,DeepSeek V4.1 Flash (0910),deepseek/deepseek-v4.1-flash,DeepSeek,max,OpenRouter (inference-net/fp8),openrouter-api,2,50,4.0,2,150,1.33,0,final,130241.5,36450012,32380143,675.66,41.98,23.153734,32,0,26
+38,glm-5.3-max,GLM 5.3,z-ai/glm-5.3,Z.ai,max,Z.ai Coding Plan (OpenCode),opencode-cli,2,50,4.0,2,150,1.33,0,final,188893.0,29344678,29207930,1650.54,68.5,,92,0,0
+38,gpt-6.3-astra-low,GPT-6.3 Astra,gpt-6.3-astra,OpenAI,low,OpenAI,codex-cli,2,50,4.0,2,150,1.33,0,final,1274.5,204767,177513,56.65,2.49,,0,0,0
+38,inkling-2-small-max,Inkling 2 Small,thinkingmachines/inkling-2-small,Thinking Machines,max,OpenRouter (cloudflare),openrouter-api,2,50,4.0,2,150,1.33,0,final,236251.0,34984420,28747233,1295.88,57.8,20.1351,63,0,0
+42,claude-haiku-4-5-max,Claude Haiku 4.5,claude-haiku-4-5-20251001,Anthropic,max,Anthropic,claude-code-cli,0,50,0.0,0,150,0.0,0,final,46397.0,7027662,6956455,324.41,13.59,,6,0,0
+42,gpt-5.6-luna-high,GPT-5.6 Luna,gpt-5.6-luna,OpenAI,high,OpenAI,codex-cli,0,50,0.0,0,150,0.0,0,final,26972.5,3811599,3798015,490.55,23.29,,0,0,6
+42,gpt-5.6-terra-high,GPT-5.6 Terra,gpt-5.6-terra,OpenAI,high,OpenAI,codex-cli,0,50,0.0,0,150,0.0,0,final,21147.0,3136718,3121018,511.15,21.16,,0,0,0
+42,gpt-6-luna-high,GPT-6 Luna,gpt-6-luna,OpenAI,high,OpenAI,codex-cli,0,50,0.0,0,150,0.0,0,final,2427.5,357734,349722,47.9,3.27,,0,0,2
+42,gpt-6-luna-max,GPT-6 Luna,gpt-6-luna,OpenAI,max,OpenAI,codex-cli,0,50,0.0,0,150,0.0,0,final,37356.5,7171833,7161017,676.25,36.2,,6,0,0
+42,gpt-6-sol-high,GPT-6 Sol,gpt-6-sol,OpenAI,high,OpenAI,codex-cli,0,50,0.0,0,150,0.0,0,final,6369.0,982100,971968,120.45,5.08,,0,0,0
+42,intellect-4-max,Intellect-4,prime-intellect/intellect-4,Prime Intellect,max,OpenRouter (primeintellect/mxfp8),openrouter-api,0,50,0.0,0,150,0.0,0,final,190125.5,55616405,45256044,1165.94,79.9,28.286584,113,0,22
+42,qwen4-35b-a3b-xhigh,Qwen4 35B A3B,qwen/qwen4-35b-a3b,Qwen,xhigh,OpenRouter (primeintellect/fp8),openrouter-api,0,50,0.0,0,150,0.0,0,final,75303.0,11075329,11066577,347.01,14.87,4.475131,112,0,0

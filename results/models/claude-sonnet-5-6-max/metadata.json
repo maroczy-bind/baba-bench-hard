@@ -1,0 +1,80 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "claude-sonnet-5-6-max",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "display_name": "Claude Sonnet 5.6",
+  "model_id": "claude-sonnet-5-6",
+  "family": "Anthropic",
+  "effort": "max",
+  "provider": "Anthropic",
+  "harness": "claude-code-cli",
+  "temperature": "default",
+  "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 45,
+    "won_all_3_levels": 33,
+    "winning_draws": 119,
+    "pass_at_3": 0.9,
+    "pass_at_1": 0.793333,
+    "draw_wins": [
+      39,
+      40,
+      40
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 31,
+      "solved": 119
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 13403395,
+      "output_records": 150,
+      "output_total": 19528495,
+      "output_mean": 130190.0,
+      "output_median": 129969.5,
+      "output_p90": 199007.4,
+      "output_max": 354543,
+      "thinking_records": 150,
+      "thinking_total": 19475555,
+      "thinking_mean": 129837.0,
+      "thinking_median": 129890.5,
+      "thinking_max": 354244,
+      "cached_total": 615010,
+      "cache_write_total": 1009335
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 124099.58,
+      "wall_median_seconds": 848.93,
+      "wall_p90_seconds": 1274.92,
+      "wall_max_seconds": 2382.39
+    },
+    "cost": {
+      "records": 0,
+      "total_usd": null
+    },
+    "moves": {
+      "winning_moves_median": 142,
+      "winning_moves_min": 44,
+      "winning_moves_max": 461,
+      "total_executed_moves": 21628
+    },
+    "continuations": {
+      "continued_draws": 84,
+      "total_rounds": 238
+    }
+  }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.runtime/
+build/
+dist/
+# Prompts contain the levels of the game, and the models' reasoning in runs/ often repeats parts of them.
+/prompts/
+/runs/
+extracted_prompts/
+replay_output/
+*.env
+.DS_Store
+node_modules/

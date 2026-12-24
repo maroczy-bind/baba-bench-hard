@@ -1,0 +1,273 @@
+/* The texts of the home page, and the case studies */
+.about {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 64px;
+  margin-top: 72px;
+}
+.about h2 {
+  max-width: 26ch;
+}
+.about p {
+  margin-top: 12px;
+  text-wrap: pretty;
+}
+
+/* Rules as blocks with words on them */
+.rules {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+.rules li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+/* The test, step by step */
+.steps-list {
+  counter-reset: step;
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.steps-list li {
+  text-wrap: pretty;
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 12px;
+}
+.steps-list li::before {
+  content: counter(step);
+  font: 900 29px/1 var(--font-score);
+  color: var(--accent);
+}
+
+/* Case studies in short: the text beside the scores */
+.about + .figure,
+.figure + .cases,
+.cases + .about {
+  margin-top: 84px;
+}
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  gap: 20px 44px;
+  align-items: start;
+  margin-top: 30px;
+}
+.case + .case {
+  margin-top: 56px;
+}
+/* Little room: the key may run on above the gap before the next column. */
+@container board (min-width: 480px) {
+  .case .blocks-key {
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 0;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .case .blocks-key span {
+    gap: 4px;
+  }
+}
+.case-text h3 {
+  font-size: var(--text-section);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.case-text p {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.case-text a {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+/* The end of a stuck answer, as the model wrote it */
+.stuck-quote {
+  margin: 0;
+  padding: 14px 14px 22px 0;
+}
+.stuck-quote blockquote {
+  margin: 0;
+  padding: 14px 18px;
+  background: color-mix(in srgb, black 24%, var(--board));
+  font: 500 15px/1.65 ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+.stuck-quote :is(blockquote span:not(.loop), figcaption) {
+  color: var(--ink-2);
+  font-family: var(--font);
+}
+.stuck-quote .loop {
+  color: var(--stuck);
+}
+.stuck-quote b {
+  font: 700 19px/1.3 var(--font);
+}
+.stuck-quote figcaption {
+  margin-top: 8px;
+  font-size: var(--text-small);
+}
+
+@container board (max-width: 680px) {
+  .stuck-quote {
+    padding: 14px 0 6px;
+  }
+}
+
+/* Case studies in full */
+.study + .study {
+  margin-top: 96px;
+  padding-top: 64px;
+  border-top: 1px solid var(--rule);
+}
+.head + .study {
+  margin-top: 60px;
+}
+.study-head {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 16px 14px;
+  align-items: center;
+  margin-bottom: 26px;
+}
+.study-head h2 {
+  max-width: none;
+}
+.study-head > div {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 64px;
+}
+.study-head p {
+  text-wrap: pretty;
+}
+.study .figure {
+  margin-top: 56px;
+}
+.study-note {
+  max-width: var(--measure);
+  margin-top: 44px;
+}
+.study-note h3 {
+  font-size: var(--text-section);
+}
+.study-note p {
+  margin-top: 8px;
+  text-wrap: pretty;
+}
+
+/* Stuck answers, one per line */
+.stuck-board {
+  margin-top: 20px;
+}
+.stuck-board :is(tbody th, tbody td) {
+  height: 36px;
+}
+.stuck-board tbody .big {
+  font-size: 23px;
+}
+.stuck-board :is(th, td):nth-child(2) {
+  width: 62%;
+}
+.puzzle-name {
+  font-weight: 600;
+}
+.answer {
+  display: flex;
+  gap: 2px;
+  min-width: 260px;
+}
+.answer i {
+  height: 20px;
+  border-radius: 3px;
+}
+/* Longer than there is room for. */
+.answer .cut {
+  mask-image: linear-gradient(105deg, #000 48%, transparent 48% 52%, #000 52%);
+}
+.answer .loop {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: var(--board);
+  font: 800 13px/1 var(--font);
+}
+.blocks-key .swatch {
+  width: 18px;
+  height: 12px;
+  border-radius: 3px;
+}
+:is(.swatch, .answer *).own {
+  background: color-mix(in srgb, var(--board-ink) 38%, var(--board));
+}
+:is(.swatch, .answer *).loop {
+  background: var(--stuck);
+}
+
+@media (max-width: 960px) {
+  .case {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 52px;
+  }
+  .study-head > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .study-note .table :is(thead, tbody) th:first-child {
+    min-width: 0;
+  }
+  .study-note .model {
+    white-space: nowrap;
+  }
+  .study-note .table :is(th, td) {
+    padding-right: 8px;
+  }
+  .study-note .table :is(th, td).num {
+    padding-inline: 8px 0;
+  }
+  .rules li {
+    gap: 16px;
+  }
+  .about + .figure,
+  .figure + .cases,
+  .cases + .about {
+    margin-top: 60px;
+  }
+  .study + .study {
+    margin-top: 56px;
+    padding-top: 48px;
+  }
+  .head + .study {
+    margin-top: 36px;
+  }
+  .study .figure {
+    margin-top: 48px;
+  }
+  .stuck-quote blockquote {
+    padding: 12px 14px;
+  }
+}
+@media (max-width: 350px) {
+  .study-note .cast {
+    display: none;
+  }
+}

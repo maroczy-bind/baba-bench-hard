@@ -1,0 +1,26 @@
+/* Styles only the open weights page needs. */
+/* Notes that are too long for one table line. */
+.long-cell {
+  display: block;
+  white-space: normal;
+  min-width: 34ch;
+  max-width: 56ch;
+}
+.stack td:has(.long-cell) {
+  display: block;
+  grid-column: 1 / -1;
+  margin-top: 4px;
+  font-weight: 400;
+}
+.stack td:has(.long-cell:empty) {
+  display: none;
+}
+.stack .long-cell {
+  min-width: 0;
+}
+/* Five columns: on phones the longer names take two lines. */
+@media (max-width: 640px) {
+  #open-gap :is(th, td) {
+    padding-right: 0;
+  }
+}

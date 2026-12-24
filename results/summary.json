@@ -1,0 +1,4007 @@
+{
+  "schema": "biy-hard50-results/1",
+  "benchmark_id": "baba-hard50-v1",
+  "generated_at": "2026-12-24T19:54:52.108115+00:00",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "action_limit": 1000,
+  "samples_per_level": 3,
+  "level_count": 50,
+  "roster_sha256": "29f85905c79a1f6aecaf728f136670418fb88b0f506fb62b5de0c4daf07814e0",
+  "scoring_policy": {
+    "safety_blocks": "failure",
+    "length_cutoffs": "failure",
+    "abstentions": "failure",
+    "invalid_submissions": "failure",
+    "level_transformations": "failure"
+  },
+  "model_count": 49,
+  "total_draws": 7350,
+  "models": [
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-6-max",
+      "display_name": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 50,
+        "won_all_3_levels": 48,
+        "winning_draws": 147,
+        "pass_at_3": 1.0,
+        "pass_at_1": 0.98,
+        "draw_wins": [
+          49,
+          48,
+          50
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 3,
+          "solved": 147
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 5308643,
+          "output_records": 150,
+          "output_total": 13925773,
+          "output_mean": 92838.5,
+          "output_median": 85112.0,
+          "output_p90": 146360.3,
+          "output_max": 323471,
+          "thinking_records": 150,
+          "thinking_total": 13868684,
+          "thinking_mean": 92457.9,
+          "thinking_median": 84798.0,
+          "thinking_max": 322899,
+          "cached_total": 203252,
+          "cache_write_total": 1008135
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 107507.7,
+          "wall_median_seconds": 631.49,
+          "wall_p90_seconds": 1146.09,
+          "wall_max_seconds": 2586.36
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 148,
+          "winning_moves_min": 58,
+          "winning_moves_max": 417,
+          "total_executed_moves": 25547
+        },
+        "continuations": {
+          "continued_draws": 28,
+          "total_rounds": 180
+        }
+      },
+      "rank": 1
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gemini-4-neon-xhigh",
+      "display_name": "Gemini 4 Neon",
+      "model_id": "gemini-4-neon",
+      "family": "Google",
+      "effort": "xhigh",
+      "provider": "Google",
+      "harness": "antigravity-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Antigravity CLI (tools disabled); 34 draws that were missing at first were run later.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 50,
+        "won_all_3_levels": 45,
+        "winning_draws": 144,
+        "pass_at_3": 1.0,
+        "pass_at_1": 0.96,
+        "draw_wins": [
+          47,
+          48,
+          49
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 6,
+          "solved": 144
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 10905292,
+          "output_records": 150,
+          "output_total": 16220179,
+          "output_mean": 108134.5,
+          "output_median": 94813.5,
+          "output_p90": 183787.5,
+          "output_max": 425627,
+          "thinking_records": 150,
+          "thinking_total": 16148497,
+          "thinking_mean": 107656.6,
+          "thinking_median": 94207.0,
+          "thinking_max": 425363,
+          "cached_total": 3554260,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 128915.32,
+          "wall_median_seconds": 586.65,
+          "wall_p90_seconds": 1147.65,
+          "wall_max_seconds": 9783.43
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 193.5,
+          "winning_moves_min": 71,
+          "winning_moves_max": 612,
+          "total_executed_moves": 35429
+        },
+        "continuations": {
+          "continued_draws": 33,
+          "total_rounds": 226
+        }
+      },
+      "rank": 2
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-6-xhigh",
+      "display_name": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "family": "Anthropic",
+      "effort": "xhigh",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 50,
+        "won_all_3_levels": 44,
+        "winning_draws": 143,
+        "pass_at_3": 1.0,
+        "pass_at_1": 0.953333,
+        "draw_wins": [
+          49,
+          47,
+          47
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 7,
+          "solved": 143
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1547598,
+          "output_records": 150,
+          "output_total": 5777313,
+          "output_mean": 38515.4,
+          "output_median": 32616.5,
+          "output_p90": 64916.0,
+          "output_max": 177608,
+          "thinking_records": 150,
+          "thinking_total": 5715341,
+          "thinking_mean": 38102.3,
+          "thinking_median": 32026.0,
+          "thinking_max": 177099,
+          "cached_total": 26293,
+          "cache_write_total": 1008885
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 48812.27,
+          "wall_median_seconds": 268.52,
+          "wall_p90_seconds": 559.86,
+          "wall_max_seconds": 1593.17
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 159,
+          "winning_moves_min": 62,
+          "winning_moves_max": 419,
+          "total_executed_moves": 26874
+        },
+        "continuations": {
+          "continued_draws": 4,
+          "total_rounds": 154
+        }
+      },
+      "rank": 3
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.3-astra-max",
+      "display_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; n1level uses draws 0-2 of the 5-draw retest.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 50,
+        "won_all_3_levels": 38,
+        "winning_draws": 137,
+        "pass_at_3": 1.0,
+        "pass_at_1": 0.913333,
+        "draw_wins": [
+          44,
+          46,
+          47
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 13,
+          "solved": 137
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1282018,
+          "output_records": 150,
+          "output_total": 2636653,
+          "output_mean": 17577.7,
+          "output_median": 16893.0,
+          "output_p90": 29879.5,
+          "output_max": 40662,
+          "thinking_records": 150,
+          "thinking_total": 2573522,
+          "thinking_mean": 17156.8,
+          "thinking_median": 16381.5,
+          "thinking_max": 40149,
+          "cached_total": 324361,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 192163.5,
+          "wall_median_seconds": 486.65,
+          "wall_p90_seconds": 1122.72,
+          "wall_max_seconds": 11875.8
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 172,
+          "winning_moves_min": 67,
+          "winning_moves_max": 448,
+          "total_executed_moves": 29970
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 4
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-fable-5-2-max",
+      "display_name": "Claude Fable 5.2",
+      "model_id": "claude-fable-5-2",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 49,
+        "won_all_3_levels": 40,
+        "winning_draws": 135,
+        "pass_at_3": 0.98,
+        "pass_at_1": 0.9,
+        "draw_wins": [
+          46,
+          42,
+          47
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 15,
+          "solved": 135
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 26908504,
+          "output_records": 150,
+          "output_total": 26259450,
+          "output_mean": 175063,
+          "output_median": 138029.0,
+          "output_p90": 274391.2,
+          "output_max": 430974,
+          "thinking_records": 150,
+          "thinking_total": 26203361,
+          "thinking_mean": 174689.1,
+          "thinking_median": 137563.5,
+          "thinking_max": 430285,
+          "cached_total": 1080664,
+          "cache_write_total": 989795
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 264727.7,
+          "wall_median_seconds": 1382.95,
+          "wall_p90_seconds": 2882.67,
+          "wall_max_seconds": 4495.16
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 143,
+          "winning_moves_min": 56,
+          "winning_moves_max": 402,
+          "total_executed_moves": 24259
+        },
+        "continuations": {
+          "continued_draws": 125,
+          "total_rounds": 307
+        }
+      },
+      "rank": 5
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-6-high",
+      "display_name": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "family": "Anthropic",
+      "effort": "high",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 49,
+        "won_all_3_levels": 38,
+        "winning_draws": 131,
+        "pass_at_3": 0.98,
+        "pass_at_1": 0.873333,
+        "draw_wins": [
+          43,
+          43,
+          45
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 19,
+          "solved": 131
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1143692,
+          "output_records": 150,
+          "output_total": 4082727,
+          "output_mean": 27218.2,
+          "output_median": 22398.0,
+          "output_p90": 47108.6,
+          "output_max": 131159,
+          "thinking_records": 150,
+          "thinking_total": 4002766,
+          "thinking_mean": 26685.1,
+          "thinking_median": 21725.5,
+          "thinking_max": 130923,
+          "cached_total": 6927,
+          "cache_write_total": 1008435
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 36407.69,
+          "wall_median_seconds": 197.29,
+          "wall_p90_seconds": 422.04,
+          "wall_max_seconds": 1232.76
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 155,
+          "winning_moves_min": 54,
+          "winning_moves_max": 429,
+          "total_executed_moves": 25394
+        },
+        "continuations": {
+          "continued_draws": 1,
+          "total_rounds": 151
+        }
+      },
+      "rank": 6
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.2-sol-max",
+      "display_name": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 48,
+        "won_all_3_levels": 36,
+        "winning_draws": 128,
+        "pass_at_3": 0.96,
+        "pass_at_1": 0.853333,
+        "draw_wins": [
+          43,
+          44,
+          41
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 22,
+          "solved": 128
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 2598992,
+          "output_records": 150,
+          "output_total": 4835463,
+          "output_mean": 32236.4,
+          "output_median": 28245.0,
+          "output_p90": 58066.4,
+          "output_max": 93937,
+          "thinking_records": 150,
+          "thinking_total": 4766338,
+          "thinking_mean": 31775.6,
+          "thinking_median": 27894.5,
+          "thinking_max": 93610,
+          "cached_total": 181262,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 488281.7,
+          "wall_median_seconds": 726.5,
+          "wall_p90_seconds": 11119.61,
+          "wall_max_seconds": 12639.2
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 180.0,
+          "winning_moves_min": 67,
+          "winning_moves_max": 624,
+          "total_executed_moves": 30962
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 7
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gemini-4-carbon-high",
+      "display_name": "Gemini 4 Carbon",
+      "model_id": "gemini-4-carbon",
+      "family": "Google",
+      "effort": "high",
+      "provider": "Google",
+      "harness": "antigravity-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Antigravity CLI (tools disabled); 34 draws that were missing at first were run later; 5 safety blocks scored as failures.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 47,
+        "won_all_3_levels": 34,
+        "winning_draws": 123,
+        "pass_at_3": 0.94,
+        "pass_at_1": 0.82,
+        "draw_wins": [
+          40,
+          39,
+          44
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 22,
+          "provider_safety": 5,
+          "solved": 123
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 9125727,
+          "output_records": 150,
+          "output_total": 16149739,
+          "output_mean": 107664.9,
+          "output_median": 88158.5,
+          "output_p90": 178519.2,
+          "output_max": 327628,
+          "thinking_records": 150,
+          "thinking_total": 16082658,
+          "thinking_mean": 107217.7,
+          "thinking_median": 87743.5,
+          "thinking_max": 327256,
+          "cached_total": 1908624,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 168493.88,
+          "wall_median_seconds": 752.75,
+          "wall_p90_seconds": 1566.76,
+          "wall_max_seconds": 9856.95
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 203,
+          "winning_moves_min": 56,
+          "winning_moves_max": 508,
+          "total_executed_moves": 33225
+        },
+        "continuations": {
+          "continued_draws": 33,
+          "total_rounds": 218
+        }
+      },
+      "rank": 8
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.3-astra-xhigh",
+      "display_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "family": "OpenAI",
+      "effort": "xhigh",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 46,
+        "won_all_3_levels": 37,
+        "winning_draws": 128,
+        "pass_at_3": 0.92,
+        "pass_at_1": 0.853333,
+        "draw_wins": [
+          45,
+          39,
+          44
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 22,
+          "solved": 128
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 642835,
+          "output_records": 150,
+          "output_total": 2206575,
+          "output_mean": 14710.5,
+          "output_median": 13210.5,
+          "output_p90": 27144.1,
+          "output_max": 35492,
+          "thinking_records": 150,
+          "thinking_total": 2143482,
+          "thinking_mean": 14289.9,
+          "thinking_median": 12706.0,
+          "thinking_max": 34790,
+          "cached_total": 9493,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 53998.1,
+          "wall_median_seconds": 304.6,
+          "wall_p90_seconds": 727.85,
+          "wall_max_seconds": 998.7
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 177.0,
+          "winning_moves_min": 73,
+          "winning_moves_max": 626,
+          "total_executed_moves": 30093
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 9
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-sonnet-5-6-max",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "display_name": "Claude Sonnet 5.6",
+      "model_id": "claude-sonnet-5-6",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 45,
+        "won_all_3_levels": 33,
+        "winning_draws": 119,
+        "pass_at_3": 0.9,
+        "pass_at_1": 0.793333,
+        "draw_wins": [
+          39,
+          40,
+          40
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 31,
+          "solved": 119
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 13403395,
+          "output_records": 150,
+          "output_total": 19528495,
+          "output_mean": 130190.0,
+          "output_median": 129969.5,
+          "output_p90": 199007.4,
+          "output_max": 354543,
+          "thinking_records": 150,
+          "thinking_total": 19475555,
+          "thinking_mean": 129837.0,
+          "thinking_median": 129890.5,
+          "thinking_max": 354244,
+          "cached_total": 615010,
+          "cache_write_total": 1009335
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 124099.58,
+          "wall_median_seconds": 848.93,
+          "wall_p90_seconds": 1274.92,
+          "wall_max_seconds": 2382.39
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 142,
+          "winning_moves_min": 44,
+          "winning_moves_max": 461,
+          "total_executed_moves": 21628
+        },
+        "continuations": {
+          "continued_draws": 84,
+          "total_rounds": 238
+        }
+      },
+      "rank": 10
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.1-sol-max",
+      "display_name": "GPT-6.1 Sol",
+      "model_id": "gpt-6.1-sol",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI with empty-input thread resumption.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 45,
+        "won_all_3_levels": 27,
+        "winning_draws": 110,
+        "pass_at_3": 0.9,
+        "pass_at_1": 0.733333,
+        "draw_wins": [
+          36,
+          36,
+          38
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 40,
+          "solved": 110
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 3298807,
+          "output_records": 150,
+          "output_total": 6289986,
+          "output_mean": 41933.2,
+          "output_median": 32931.0,
+          "output_p90": 75464.4,
+          "output_max": 141185,
+          "thinking_records": 150,
+          "thinking_total": 6227027,
+          "thinking_mean": 41513.5,
+          "thinking_median": 32523.0,
+          "thinking_max": 140375,
+          "cached_total": 243302,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 138391.72,
+          "wall_median_seconds": 702.65,
+          "wall_p90_seconds": 1708.5,
+          "wall_max_seconds": 3265.42
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 169.5,
+          "winning_moves_min": 68,
+          "winning_moves_max": 518,
+          "total_executed_moves": 29801
+        },
+        "continuations": {
+          "continued_draws": 55,
+          "total_rounds": 221
+        }
+      },
+      "rank": 11
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-6-medium",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "display_name": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "family": "Anthropic",
+      "effort": "medium",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 44,
+        "won_all_3_levels": 33,
+        "winning_draws": 119,
+        "pass_at_3": 0.88,
+        "pass_at_1": 0.793333,
+        "draw_wins": [
+          41,
+          40,
+          38
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 31,
+          "solved": 119
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1008885,
+          "output_records": 150,
+          "output_total": 3170928,
+          "output_mean": 21139.5,
+          "output_median": 19446.5,
+          "output_p90": 35635.8,
+          "output_max": 69814,
+          "thinking_records": 150,
+          "thinking_total": 3085816,
+          "thinking_mean": 20572.1,
+          "thinking_median": 18640.5,
+          "thinking_max": 69730,
+          "cached_total": 0,
+          "cache_write_total": 1008585
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 28933.47,
+          "wall_median_seconds": 172.57,
+          "wall_p90_seconds": 329.3,
+          "wall_max_seconds": 679.33
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 154,
+          "winning_moves_min": 64,
+          "winning_moves_max": 469,
+          "total_executed_moves": 25276
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 12
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-6-low",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "display_name": "Claude Opus 5.6",
+      "model_id": "claude-opus-5-6",
+      "family": "Anthropic",
+      "effort": "low",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 44,
+        "won_all_3_levels": 31,
+        "winning_draws": 110,
+        "pass_at_3": 0.88,
+        "pass_at_1": 0.733333,
+        "draw_wins": [
+          35,
+          39,
+          36
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 40,
+          "solved": 110
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1008735,
+          "output_records": 150,
+          "output_total": 2810626,
+          "output_mean": 18737.5,
+          "output_median": 16425.5,
+          "output_p90": 32968.8,
+          "output_max": 71642,
+          "thinking_records": 150,
+          "thinking_total": 2727614,
+          "thinking_mean": 18184.1,
+          "thinking_median": 15834.0,
+          "thinking_max": 71339,
+          "cached_total": 0,
+          "cache_write_total": 1008435
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 25772.88,
+          "wall_median_seconds": 146.67,
+          "wall_p90_seconds": 302.44,
+          "wall_max_seconds": 704.49
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 154.5,
+          "winning_moves_min": 58,
+          "winning_moves_max": 427,
+          "total_executed_moves": 24043
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 13
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-astra-max",
+      "display_name": "GPT-6 Astra",
+      "model_id": "gpt-6-astra",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; 292level draw 0 and 291level draw 2 verified via native replay as level_transformed failures.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 43,
+        "won_all_3_levels": 29,
+        "winning_draws": 109,
+        "pass_at_3": 0.86,
+        "pass_at_1": 0.726667,
+        "draw_wins": [
+          35,
+          36,
+          38
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 41,
+          "solved": 109
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1390545,
+          "output_records": 150,
+          "output_total": 4960621,
+          "output_mean": 33070.8,
+          "output_median": 27987.5,
+          "output_p90": 58754.4,
+          "output_max": 95923,
+          "thinking_records": 150,
+          "thinking_total": 4898571,
+          "thinking_mean": 32657.1,
+          "thinking_median": 27560.0,
+          "thinking_max": 95208,
+          "cached_total": 404096,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 238980.1,
+          "wall_median_seconds": 1288.1,
+          "wall_p90_seconds": 2881.15,
+          "wall_max_seconds": 5496.2
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 159,
+          "winning_moves_min": 71,
+          "winning_moves_max": 502,
+          "total_executed_moves": 28951
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 14
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-5-max",
+      "display_name": "Claude Opus 5.5",
+      "model_id": "claude-opus-5-5",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "anthropic-messages-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Direct Anthropic Messages API with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 39,
+        "won_all_3_levels": 28,
+        "winning_draws": 101,
+        "pass_at_3": 0.78,
+        "pass_at_1": 0.673333,
+        "draw_wins": [
+          32,
+          36,
+          33
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 1,
+          "not_solved": 48,
+          "solved": 101
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 27935311,
+          "output_records": 150,
+          "output_total": 27857103,
+          "output_mean": 185714.0,
+          "output_median": 166559.5,
+          "output_p90": 279492.9,
+          "output_max": 431160,
+          "thinking_records": 150,
+          "thinking_total": 27789209,
+          "thinking_mean": 185261.4,
+          "thinking_median": 166334.5,
+          "thinking_max": 430785,
+          "cached_total": 0,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 243096.46,
+          "wall_median_seconds": 1417.84,
+          "wall_p90_seconds": 2451.46,
+          "wall_max_seconds": 3717.27
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 668.883304
+        },
+        "moves": {
+          "winning_moves_median": 138,
+          "winning_moves_min": 48,
+          "winning_moves_max": 418,
+          "total_executed_moves": 19817
+        },
+        "continuations": {
+          "continued_draws": 132,
+          "total_rounds": 316
+        }
+      },
+      "rank": 15
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.3-astra-high",
+      "display_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 38,
+        "won_all_3_levels": 14,
+        "winning_draws": 79,
+        "pass_at_3": 0.76,
+        "pass_at_1": 0.526667,
+        "draw_wins": [
+          21,
+          30,
+          28
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 71,
+          "solved": 79
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 881796,
+          "output_records": 150,
+          "output_total": 1600833,
+          "output_mean": 10672.2,
+          "output_median": 9640.0,
+          "output_p90": 18178.0,
+          "output_max": 38388,
+          "thinking_records": 150,
+          "thinking_total": 1537886,
+          "thinking_mean": 10252.6,
+          "thinking_median": 9259.0,
+          "thinking_max": 37685,
+          "cached_total": 164371,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 54470.4,
+          "wall_median_seconds": 302.4,
+          "wall_p90_seconds": 668.54,
+          "wall_max_seconds": 926.5
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 179,
+          "winning_moves_min": 62,
+          "winning_moves_max": 423,
+          "total_executed_moves": 30468
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 16
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-sol-max",
+      "display_name": "GPT-5.6 Sol",
+      "model_id": "gpt-5.6-sol",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; n1level draw 1 hit an unresumed max_output_tokens cap (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 38,
+        "won_all_3_levels": 12,
+        "winning_draws": 75,
+        "pass_at_3": 0.76,
+        "pass_at_1": 0.5,
+        "draw_wins": [
+          29,
+          23,
+          23
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "length": 1,
+          "not_solved": 74,
+          "solved": 75
+        },
+        "tokens": {
+          "input_records": 149,
+          "input_total": 8472675,
+          "output_records": 149,
+          "output_total": 14980089,
+          "output_mean": 100537.5,
+          "output_median": 79141,
+          "output_p90": 184378.8,
+          "output_max": 341477,
+          "thinking_records": 149,
+          "thinking_total": 14917754,
+          "thinking_mean": 100119.2,
+          "thinking_median": 78821,
+          "thinking_max": 340323,
+          "cached_total": 2556800,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 367287.7,
+          "wall_median_seconds": 1855.45,
+          "wall_p90_seconds": 4885.51,
+          "wall_max_seconds": 9017.1
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 189,
+          "winning_moves_min": 85,
+          "winning_moves_max": 649,
+          "total_executed_moves": 30318
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 17
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.2-sol-xhigh",
+      "display_name": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "family": "OpenAI",
+      "effort": "xhigh",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 36,
+        "won_all_3_levels": 15,
+        "winning_draws": 79,
+        "pass_at_3": 0.72,
+        "pass_at_1": 0.526667,
+        "draw_wins": [
+          25,
+          29,
+          25
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 71,
+          "solved": 79
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 2611383,
+          "output_mean": 17409.2,
+          "output_median": 16785.0,
+          "output_p90": 26886.8,
+          "output_max": 38333,
+          "thinking_records": 150,
+          "thinking_total": 2548394,
+          "thinking_mean": 16989.3,
+          "thinking_median": 16334.5,
+          "thinking_max": 38026,
+          "cached_total": 12032,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 52869.9,
+          "wall_median_seconds": 339.85,
+          "wall_p90_seconds": 541.66,
+          "wall_max_seconds": 771.3
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 163,
+          "winning_moves_min": 65,
+          "winning_moves_max": 543,
+          "total_executed_moves": 28726
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 18
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.2-sol-high",
+      "display_name": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 36,
+        "won_all_3_levels": 12,
+        "winning_draws": 73,
+        "pass_at_3": 0.72,
+        "pass_at_1": 0.486667,
+        "draw_wins": [
+          23,
+          21,
+          29
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 77,
+          "solved": 73
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 988096,
+          "output_records": 150,
+          "output_total": 2459184,
+          "output_mean": 16394.6,
+          "output_median": 15212.5,
+          "output_p90": 27380.2,
+          "output_max": 46468,
+          "thinking_records": 150,
+          "thinking_total": 2399501,
+          "thinking_mean": 15996.7,
+          "thinking_median": 14684.5,
+          "thinking_max": 46185,
+          "cached_total": 116893,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 59248.4,
+          "wall_median_seconds": 346.25,
+          "wall_p90_seconds": 753.56,
+          "wall_max_seconds": 1059.3
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 164,
+          "winning_moves_min": 67,
+          "winning_moves_max": 634,
+          "total_executed_moves": 27250
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 19
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "kimi-k3.1-pro-max",
+      "display_name": "Kimi K3.1 Pro",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "family": "Moonshot",
+      "effort": "max",
+      "provider": "OpenRouter (moonshotai/mxfp4, doubleword/mxfp4)",
+      "harness": "openrouter-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 28,
+        "won_all_3_levels": 9,
+        "winning_draws": 56,
+        "pass_at_3": 0.56,
+        "pass_at_1": 0.373333,
+        "draw_wins": [
+          16,
+          24,
+          16
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 94,
+          "solved": 56
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 618948,
+          "output_records": 150,
+          "output_total": 13875690,
+          "output_mean": 92504.6,
+          "output_median": 86782.0,
+          "output_p90": 146201.7,
+          "output_max": 236096,
+          "thinking_records": 150,
+          "thinking_total": 13829000,
+          "thinking_mean": 92193.3,
+          "thinking_median": 86432.5,
+          "thinking_max": 235879,
+          "cached_total": 277760,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 467254.76,
+          "wall_median_seconds": 2375.61,
+          "wall_p90_seconds": 6411.73,
+          "wall_max_seconds": 9682.54
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 138.520511
+        },
+        "moves": {
+          "winning_moves_median": 159.0,
+          "winning_moves_min": 74,
+          "winning_moves_max": 462,
+          "total_executed_moves": 21696
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 20
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-astra-high",
+      "display_name": "GPT-6 Astra",
+      "model_id": "gpt-6-astra",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 27,
+        "won_all_3_levels": 5,
+        "winning_draws": 45,
+        "pass_at_3": 0.54,
+        "pass_at_1": 0.3,
+        "draw_wins": [
+          15,
+          17,
+          13
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "invalid_submission": 1,
+          "not_solved": 104,
+          "solved": 45
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 636038,
+          "output_records": 150,
+          "output_total": 1943716,
+          "output_mean": 12958.1,
+          "output_median": 11343.0,
+          "output_p90": 23803.0,
+          "output_max": 38898,
+          "thinking_records": 150,
+          "thinking_total": 1891891,
+          "thinking_mean": 12612.6,
+          "thinking_median": 11001.0,
+          "thinking_max": 38330,
+          "cached_total": 54272,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 67055.8,
+          "wall_median_seconds": 390.1,
+          "wall_p90_seconds": 802.2,
+          "wall_max_seconds": 1285.2
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 155,
+          "winning_moves_min": 75,
+          "winning_moves_max": 419,
+          "total_executed_moves": 24050
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 21
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-terra-max",
+      "display_name": "GPT-5.6 Terra",
+      "model_id": "gpt-5.6-terra",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Uses the fixed Codex continuation run for the 84 output-capped draws.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 21,
+        "won_all_3_levels": 3,
+        "winning_draws": 35,
+        "pass_at_3": 0.42,
+        "pass_at_1": 0.233333,
+        "draw_wins": [
+          11,
+          11,
+          13
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 115,
+          "solved": 35
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 17159481,
+          "output_records": 150,
+          "output_total": 22827884,
+          "output_mean": 152185.9,
+          "output_median": 124781.5,
+          "output_p90": 291707.9,
+          "output_max": 397978,
+          "thinking_records": 150,
+          "thinking_total": 22772807,
+          "thinking_mean": 151818.7,
+          "thinking_median": 124318.0,
+          "thinking_max": 397822,
+          "cached_total": 624909,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 553749.84,
+          "wall_median_seconds": 3001.1,
+          "wall_p90_seconds": 7056.52,
+          "wall_max_seconds": 9638.68
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 154,
+          "winning_moves_min": 86,
+          "winning_moves_max": 308,
+          "total_executed_moves": 26671
+        },
+        "continuations": {
+          "continued_draws": 80,
+          "total_rounds": 544
+        }
+      },
+      "rank": 22
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-sonnet-5-5-max",
+      "display_name": "Claude Sonnet 5.5",
+      "model_id": "claude-sonnet-5-5",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "anthropic-messages-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Direct Anthropic Messages API with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 20,
+        "won_all_3_levels": 11,
+        "winning_draws": 46,
+        "pass_at_3": 0.4,
+        "pass_at_1": 0.306667,
+        "draw_wins": [
+          15,
+          15,
+          16
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 1,
+          "not_solved": 103,
+          "solved": 46
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 38419666,
+          "output_records": 150,
+          "output_total": 34208861,
+          "output_mean": 228059.1,
+          "output_median": 208542.0,
+          "output_p90": 358038.1,
+          "output_max": 543127,
+          "thinking_records": 149,
+          "thinking_total": 33994907,
+          "thinking_mean": 228153.7,
+          "thinking_median": 208256,
+          "thinking_max": 542357,
+          "cached_total": 0,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 242318.72,
+          "wall_median_seconds": 1458.31,
+          "wall_p90_seconds": 2474.45,
+          "wall_max_seconds": 4452.02
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 418.927942
+        },
+        "moves": {
+          "winning_moves_median": 136.5,
+          "winning_moves_min": 64,
+          "winning_moves_max": 429,
+          "total_executed_moves": 13915
+        },
+        "continuations": {
+          "continued_draws": 148,
+          "total_rounds": 359
+        }
+      },
+      "rank": 23
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "deepseek-v4.1-flash-1214-max",
+      "display_name": "DeepSeek V4.1 Flash (1214)",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "family": "DeepSeek",
+      "effort": "max",
+      "provider": "OpenRouter (modal/fast)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 20,
+        "won_all_3_levels": 5,
+        "winning_draws": 37,
+        "pass_at_3": 0.4,
+        "pass_at_1": 0.246667,
+        "draw_wins": [
+          12,
+          12,
+          13
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 1,
+          "invalid_submission": 1,
+          "not_solved": 111,
+          "solved": 37
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 630012,
+          "output_records": 150,
+          "output_total": 21177835,
+          "output_mean": 141185.6,
+          "output_median": 144765.0,
+          "output_p90": 215574.3,
+          "output_max": 279804,
+          "thinking_records": 150,
+          "thinking_total": 21119551,
+          "thinking_mean": 140797.0,
+          "thinking_median": 144174.0,
+          "thinking_max": 278943,
+          "cached_total": 462720,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 57561.12,
+          "wall_median_seconds": 355.04,
+          "wall_p90_seconds": 649.5,
+          "wall_max_seconds": 779.56
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 21.221972
+        },
+        "moves": {
+          "winning_moves_median": 172,
+          "winning_moves_min": 75,
+          "winning_moves_max": 497,
+          "total_executed_moves": 24271
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 24
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "mistral-5-flash-max",
+      "display_name": "Mistral 5 Flash",
+      "model_id": "mistralai/mistral-5-flash",
+      "family": "Mistral",
+      "effort": "max",
+      "provider": "OpenRouter (mistral/zdr)",
+      "harness": "openrouter-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 18,
+        "won_all_3_levels": 6,
+        "winning_draws": 34,
+        "pass_at_3": 0.36,
+        "pass_at_1": 0.226667,
+        "draw_wins": [
+          10,
+          12,
+          12
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 116,
+          "solved": 34
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 619581,
+          "output_records": 150,
+          "output_total": 18343134,
+          "output_mean": 122287.6,
+          "output_median": 117681.5,
+          "output_p90": 185473.4,
+          "output_max": 261602,
+          "thinking_records": 150,
+          "thinking_total": 18306960,
+          "thinking_mean": 122046.4,
+          "thinking_median": 117624.0,
+          "thinking_max": 261223,
+          "cached_total": 484864,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 92426.87,
+          "wall_median_seconds": 574.04,
+          "wall_p90_seconds": 926.43,
+          "wall_max_seconds": 2721.18
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 5.523146
+        },
+        "moves": {
+          "winning_moves_median": 151.5,
+          "winning_moves_min": 61,
+          "winning_moves_max": 480,
+          "total_executed_moves": 17251
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 25
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-opus-5-max",
+      "display_name": "Claude Opus 5",
+      "model_id": "claude-opus-5",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 16,
+        "won_all_3_levels": 3,
+        "winning_draws": 27,
+        "pass_at_3": 0.32,
+        "pass_at_1": 0.18,
+        "draw_wins": [
+          9,
+          10,
+          8
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "invalid_submission": 5,
+          "not_solved": 118,
+          "solved": 27
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 22203218,
+          "output_records": 150,
+          "output_total": 23843371,
+          "output_mean": 158955.8,
+          "output_median": 135655.5,
+          "output_p90": 249519.2,
+          "output_max": 373203,
+          "thinking_records": 150,
+          "thinking_total": 23803115,
+          "thinking_mean": 158687.4,
+          "thinking_median": 135458.0,
+          "thinking_max": 373083,
+          "cached_total": 973682,
+          "cache_write_total": 1000839
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 300964.02,
+          "wall_median_seconds": 1727.14,
+          "wall_p90_seconds": 3147.3,
+          "wall_max_seconds": 4687.95
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 125,
+          "winning_moves_min": 70,
+          "winning_moves_max": 334,
+          "total_executed_moves": 12869
+        },
+        "continuations": {
+          "continued_draws": 132,
+          "total_rounds": 295
+        }
+      },
+      "rank": 26
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.1-sol-high",
+      "display_name": "GPT-6.1 Sol",
+      "model_id": "gpt-6.1-sol",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI with empty-input thread resumption.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 14,
+        "won_all_3_levels": 4,
+        "winning_draws": 25,
+        "pass_at_3": 0.28,
+        "pass_at_1": 0.166667,
+        "draw_wins": [
+          10,
+          6,
+          9
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "invalid_submission": 1,
+          "not_solved": 124,
+          "solved": 25
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 621295,
+          "output_records": 150,
+          "output_total": 1674903,
+          "output_mean": 11166.0,
+          "output_median": 10482.0,
+          "output_p90": 15770.4,
+          "output_max": 26156,
+          "thinking_records": 150,
+          "thinking_total": 1632139,
+          "thinking_mean": 10880.9,
+          "thinking_median": 10288.0,
+          "thinking_max": 25783,
+          "cached_total": 20240,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 41499.71,
+          "wall_median_seconds": 271.99,
+          "wall_p90_seconds": 386.9,
+          "wall_max_seconds": 582.15
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 146,
+          "winning_moves_min": 72,
+          "winning_moves_max": 267,
+          "total_executed_moves": 19319
+        },
+        "continuations": {
+          "continued_draws": 1,
+          "total_rounds": 151
+        }
+      },
+      "rank": 27
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.2-sol-medium",
+      "display_name": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "family": "OpenAI",
+      "effort": "medium",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 13,
+        "won_all_3_levels": 0,
+        "winning_draws": 16,
+        "pass_at_3": 0.26,
+        "pass_at_1": 0.106667,
+        "draw_wins": [
+          6,
+          6,
+          4
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 134,
+          "solved": 16
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 1100363,
+          "output_mean": 7335.8,
+          "output_median": 7081.0,
+          "output_p90": 11659.7,
+          "output_max": 15877,
+          "thinking_records": 150,
+          "thinking_total": 1062897,
+          "thinking_mean": 7086.0,
+          "thinking_median": 6829.0,
+          "thinking_max": 15207,
+          "cached_total": 4352,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 22646.4,
+          "wall_median_seconds": 146.15,
+          "wall_p90_seconds": 237.55,
+          "wall_max_seconds": 321.5
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 136.0,
+          "winning_moves_min": 75,
+          "winning_moves_max": 269,
+          "total_executed_moves": 17466
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 28
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "minimax-m4-max",
+      "display_name": "MiniMax M4",
+      "model_id": "minimax/minimax-m4",
+      "family": "MiniMax",
+      "effort": "max",
+      "provider": "OpenRouter (fireworks)",
+      "harness": "openrouter-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "5 draws affected by integer continuation context guard (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 10,
+        "won_all_3_levels": 3,
+        "winning_draws": 18,
+        "pass_at_3": 0.2,
+        "pass_at_1": 0.12,
+        "draw_wins": [
+          6,
+          6,
+          6
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "invalid_submission": 1,
+          "length": 5,
+          "not_solved": 126,
+          "solved": 18
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 21877241,
+          "output_records": 150,
+          "output_total": 32720639,
+          "output_mean": 218137.6,
+          "output_median": 158279.5,
+          "output_p90": 544015.7,
+          "output_max": 786432,
+          "thinking_records": 150,
+          "thinking_total": 25771578,
+          "thinking_mean": 171810.5,
+          "thinking_median": 142552.5,
+          "thinking_max": 535378,
+          "cached_total": 4954752,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 260139.29,
+          "wall_median_seconds": 1452.82,
+          "wall_p90_seconds": 3512.67,
+          "wall_max_seconds": 5351.81
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 115.21971
+        },
+        "moves": {
+          "winning_moves_median": 150.0,
+          "winning_moves_min": 78,
+          "winning_moves_max": 254,
+          "total_executed_moves": 19937
+        },
+        "continuations": {
+          "continued_draws": 44,
+          "total_rounds": 212
+        }
+      },
+      "rank": 29
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "deepseek-v4.1-flash-1017-max",
+      "display_name": "DeepSeek V4.1 Flash (1017)",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "family": "DeepSeek",
+      "effort": "max",
+      "provider": "OpenRouter (inference-net/fp8)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "291level draw 0 verified via native replay as a level_transformed failure.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 9,
+        "won_all_3_levels": 1,
+        "winning_draws": 14,
+        "pass_at_3": 0.18,
+        "pass_at_1": 0.093333,
+        "draw_wins": [
+          5,
+          2,
+          7
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 1,
+          "not_solved": 135,
+          "solved": 14
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 9192377,
+          "output_records": 150,
+          "output_total": 22126929,
+          "output_mean": 147512.9,
+          "output_median": 156916.5,
+          "output_p90": 191336.8,
+          "output_max": 242406,
+          "thinking_records": 150,
+          "thinking_total": 22092787,
+          "thinking_mean": 147285.2,
+          "thinking_median": 156697.5,
+          "thinking_max": 242010,
+          "cached_total": 551296,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 404483.84,
+          "wall_median_seconds": 2090.56,
+          "wall_p90_seconds": 5800.77,
+          "wall_max_seconds": 8256.26
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 11.759098
+        },
+        "moves": {
+          "winning_moves_median": 138.0,
+          "winning_moves_min": 86,
+          "winning_moves_max": 283,
+          "total_executed_moves": 15898
+        },
+        "continuations": {
+          "continued_draws": 68,
+          "total_rounds": 219
+        }
+      },
+      "rank": 30
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.3-astra-medium",
+      "display_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "family": "OpenAI",
+      "effort": "medium",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 9,
+        "won_all_3_levels": 0,
+        "winning_draws": 9,
+        "pass_at_3": 0.18,
+        "pass_at_1": 0.06,
+        "draw_wins": [
+          2,
+          4,
+          3
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 141,
+          "solved": 9
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 595683,
+          "output_mean": 3971.2,
+          "output_median": 3785.5,
+          "output_p90": 6312.2,
+          "output_max": 14466,
+          "thinking_records": 150,
+          "thinking_total": 550087,
+          "thinking_mean": 3667.2,
+          "thinking_median": 3541.5,
+          "thinking_max": 13718,
+          "cached_total": 3968,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 20578.5,
+          "wall_median_seconds": 131.3,
+          "wall_p90_seconds": 223.71,
+          "wall_max_seconds": 437.5
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 113,
+          "winning_moves_min": 53,
+          "winning_moves_max": 192,
+          "total_executed_moves": 22027
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 31
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-sol-max",
+      "display_name": "GPT-6 Sol",
+      "model_id": "gpt-6-sol",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; 260level draw 1 hit an unresumed max_output_tokens cap (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 8,
+        "won_all_3_levels": 2,
+        "winning_draws": 13,
+        "pass_at_3": 0.16,
+        "pass_at_1": 0.086667,
+        "draw_wins": [
+          7,
+          3,
+          3
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "length": 1,
+          "not_solved": 136,
+          "solved": 13
+        },
+        "tokens": {
+          "input_records": 149,
+          "input_total": 607693,
+          "output_records": 149,
+          "output_total": 4218345,
+          "output_mean": 28311.0,
+          "output_median": 27118,
+          "output_p90": 37772.4,
+          "output_max": 58903,
+          "thinking_records": 149,
+          "thinking_total": 4197109,
+          "thinking_mean": 28168.5,
+          "thinking_median": 27019,
+          "thinking_max": 58671,
+          "cached_total": 91392,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 78873.6,
+          "wall_median_seconds": 495.35,
+          "wall_p90_seconds": 685.97,
+          "wall_max_seconds": 2307.6
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 127,
+          "winning_moves_min": 65,
+          "winning_moves_max": 211,
+          "total_executed_moves": 9787
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 32
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-luna-max",
+      "display_name": "GPT-5.6 Luna",
+      "model_id": "gpt-5.6-luna",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Uses the fixed Codex continuation run for the 91 output-capped draws.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 7,
+        "won_all_3_levels": 0,
+        "winning_draws": 10,
+        "pass_at_3": 0.14,
+        "pass_at_1": 0.066667,
+        "draw_wins": [
+          2,
+          5,
+          3
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 140,
+          "solved": 10
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 20736652,
+          "output_records": 150,
+          "output_total": 26518543,
+          "output_mean": 176790.3,
+          "output_median": 159705.0,
+          "output_p90": 324416.0,
+          "output_max": 433855,
+          "thinking_records": 150,
+          "thinking_total": 26483753,
+          "thinking_mean": 176558.4,
+          "thinking_median": 159513.0,
+          "thinking_max": 433469,
+          "cached_total": 548906,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 491231.46,
+          "wall_median_seconds": 2900.42,
+          "wall_p90_seconds": 5904.68,
+          "wall_max_seconds": 7869.72
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 138.0,
+          "winning_moves_min": 105,
+          "winning_moves_max": 208,
+          "total_executed_moves": 16596
+        },
+        "continuations": {
+          "continued_draws": 88,
+          "total_rounds": 532
+        }
+      },
+      "rank": 33
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "glm-5.4-max",
+      "display_name": "GLM 5.4",
+      "model_id": "z-ai/glm-5.4",
+      "family": "Z.ai",
+      "effort": "max",
+      "provider": "OpenRouter (modal)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "4 draws affected by integer continuation context guard (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 6,
+        "won_all_3_levels": 2,
+        "winning_draws": 12,
+        "pass_at_3": 0.12,
+        "pass_at_1": 0.08,
+        "draw_wins": [
+          2,
+          6,
+          4
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "invalid_submission": 2,
+          "length": 4,
+          "not_solved": 132,
+          "solved": 12
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 6040476,
+          "output_records": 150,
+          "output_total": 22018813,
+          "output_mean": 146792.1,
+          "output_median": 102259.0,
+          "output_p90": 303834.7,
+          "output_max": 768000,
+          "thinking_records": 150,
+          "thinking_total": 21764411,
+          "thinking_mean": 145096.1,
+          "thinking_median": 101751.0,
+          "thinking_max": 768000,
+          "cached_total": 385344,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 81099.81,
+          "wall_median_seconds": 448.24,
+          "wall_p90_seconds": 905.18,
+          "wall_max_seconds": 2006.09
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 104.900151
+        },
+        "moves": {
+          "winning_moves_median": 154.5,
+          "winning_moves_min": 85,
+          "winning_moves_max": 222,
+          "total_executed_moves": 12989
+        },
+        "continuations": {
+          "continued_draws": 14,
+          "total_rounds": 164
+        }
+      },
+      "rank": 34
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-sol-high",
+      "display_name": "GPT-5.6 Sol",
+      "model_id": "gpt-5.6-sol",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 6,
+        "won_all_3_levels": 0,
+        "winning_draws": 9,
+        "pass_at_3": 0.12,
+        "pass_at_1": 0.06,
+        "draw_wins": [
+          5,
+          2,
+          2
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 141,
+          "solved": 9
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 649785,
+          "output_records": 150,
+          "output_total": 3979510,
+          "output_mean": 26530.1,
+          "output_median": 24731.0,
+          "output_p90": 40239.4,
+          "output_max": 68164,
+          "thinking_records": 150,
+          "thinking_total": 3951616,
+          "thinking_mean": 26344.1,
+          "thinking_median": 24561.0,
+          "thinking_max": 67944,
+          "cached_total": 95712,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 72326.9,
+          "wall_median_seconds": 449.65,
+          "wall_p90_seconds": 729.05,
+          "wall_max_seconds": 1231.1
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 125,
+          "winning_moves_min": 69,
+          "winning_moves_max": 289,
+          "total_executed_moves": 13195
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 35
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "mistral-5-nano-max",
+      "display_name": "Mistral 5 Nano",
+      "model_id": "mistralai/mistral-5-nano",
+      "family": "Mistral",
+      "effort": "max",
+      "provider": "OpenRouter (mistral/zdr)",
+      "harness": "openrouter-api",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "291level draw 2 verified via native replay as a level_transformed failure.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 5,
+        "won_all_3_levels": 1,
+        "winning_draws": 9,
+        "pass_at_3": 0.1,
+        "pass_at_1": 0.06,
+        "draw_wins": [
+          4,
+          3,
+          2
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 141,
+          "solved": 9
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1152590,
+          "output_records": 150,
+          "output_total": 19103983,
+          "output_mean": 127359.9,
+          "output_median": 117223.0,
+          "output_p90": 186056.7,
+          "output_max": 301529,
+          "thinking_records": 150,
+          "thinking_total": 19088101,
+          "thinking_mean": 127254.0,
+          "thinking_median": 117061.0,
+          "thinking_max": 301505,
+          "cached_total": 437760,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 53978.06,
+          "wall_median_seconds": 336.15,
+          "wall_p90_seconds": 514.15,
+          "wall_max_seconds": 994.74
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 2.905862
+        },
+        "moves": {
+          "winning_moves_median": 129,
+          "winning_moves_min": 60,
+          "winning_moves_max": 198,
+          "total_executed_moves": 7239
+        },
+        "continuations": {
+          "continued_draws": 2,
+          "total_rounds": 152
+        }
+      },
+      "rank": 36
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.2-sol-low",
+      "display_name": "GPT-6.2 Sol",
+      "model_id": "gpt-6.2-sol",
+      "family": "OpenAI",
+      "effort": "low",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 2,
+        "won_all_3_levels": 0,
+        "winning_draws": 3,
+        "pass_at_3": 0.04,
+        "pass_at_1": 0.02,
+        "draw_wins": [
+          1,
+          0,
+          2
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 147,
+          "solved": 3
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 415308,
+          "output_mean": 2768.7,
+          "output_median": 2601.0,
+          "output_p90": 4519.7,
+          "output_max": 8113,
+          "thinking_records": 150,
+          "thinking_total": 394869,
+          "thinking_mean": 2632.5,
+          "thinking_median": 2455.5,
+          "thinking_max": 7953,
+          "cached_total": 5376,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 9047.9,
+          "wall_median_seconds": 56.75,
+          "wall_p90_seconds": 95.12,
+          "wall_max_seconds": 166.3
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 143,
+          "winning_moves_min": 119,
+          "winning_moves_max": 166,
+          "total_executed_moves": 9453
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 37
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "deepseek-v4.1-flash-0910-max",
+      "display_name": "DeepSeek V4.1 Flash (0910)",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "family": "DeepSeek",
+      "effort": "max",
+      "provider": "OpenRouter (inference-net/fp8)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "26 draws affected by integer continuation context guard (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 2,
+        "won_all_3_levels": 0,
+        "winning_draws": 2,
+        "pass_at_3": 0.04,
+        "pass_at_1": 0.013333,
+        "draw_wins": [
+          1,
+          1,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "length": 26,
+          "not_solved": 122,
+          "solved": 2
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 13050941,
+          "output_records": 150,
+          "output_total": 36450012,
+          "output_mean": 243000.1,
+          "output_median": 130241.5,
+          "output_p90": 768000.0,
+          "output_max": 768000,
+          "thinking_records": 150,
+          "thinking_total": 32380143,
+          "thinking_mean": 215867.6,
+          "thinking_median": 129594.5,
+          "thinking_max": 768000,
+          "cached_total": 637056,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 151119.13,
+          "wall_median_seconds": 675.66,
+          "wall_p90_seconds": 2567.84,
+          "wall_max_seconds": 2930.82
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 23.153734
+        },
+        "moves": {
+          "winning_moves_median": 151.0,
+          "winning_moves_min": 148,
+          "winning_moves_max": 154,
+          "total_executed_moves": 7928
+        },
+        "continuations": {
+          "continued_draws": 32,
+          "total_rounds": 182
+        }
+      },
+      "rank": 38
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "glm-5.3-max",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "display_name": "GLM 5.3",
+      "model_id": "z-ai/glm-5.3",
+      "family": "Z.ai",
+      "effort": "max",
+      "provider": "Z.ai Coding Plan (OpenCode)",
+      "harness": "opencode-cli",
+      "temperature": "default",
+      "notes": "OpenCode 2.4.2 on Z.ai Coding Plan (tools disabled, compaction disabled) with full-context session continuations; 49 retained puzzles + 3 fresh n1level draws. On n1level draw 2, client reported 203,719 output tokens in 1 round above the 131,072 requested cap.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 2,
+        "won_all_3_levels": 0,
+        "winning_draws": 2,
+        "pass_at_3": 0.04,
+        "pass_at_1": 0.013333,
+        "draw_wins": [
+          0,
+          1,
+          1
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 2,
+          "invalid_submission": 53,
+          "not_solved": 93,
+          "solved": 2
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 14768297,
+          "output_records": 150,
+          "output_total": 29344678,
+          "output_mean": 195631.2,
+          "output_median": 188893.0,
+          "output_p90": 274827.5,
+          "output_max": 436563,
+          "thinking_records": 150,
+          "thinking_total": 29207930,
+          "thinking_mean": 194719.5,
+          "thinking_median": 187615.5,
+          "thinking_max": 430804,
+          "cached_total": 806656,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 246607.38,
+          "wall_median_seconds": 1650.54,
+          "wall_p90_seconds": 2393.71,
+          "wall_max_seconds": 3319.7
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 148.5,
+          "winning_moves_min": 133,
+          "winning_moves_max": 164,
+          "total_executed_moves": 8112
+        },
+        "continuations": {
+          "continued_draws": 92,
+          "total_rounds": 248
+        }
+      },
+      "rank": 38
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6.3-astra-low",
+      "display_name": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "family": "OpenAI",
+      "effort": "low",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 2,
+        "won_all_3_levels": 0,
+        "winning_draws": 2,
+        "pass_at_3": 0.04,
+        "pass_at_1": 0.013333,
+        "draw_wins": [
+          2,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 148,
+          "solved": 2
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 204767,
+          "output_mean": 1365.1,
+          "output_median": 1274.5,
+          "output_p90": 2124.4,
+          "output_max": 3376,
+          "thinking_records": 150,
+          "thinking_total": 177513,
+          "thinking_mean": 1183.4,
+          "thinking_median": 1093.0,
+          "thinking_max": 3034,
+          "cached_total": 0,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 8957.2,
+          "wall_median_seconds": 56.65,
+          "wall_p90_seconds": 88.4,
+          "wall_max_seconds": 136.9
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": 167.0,
+          "winning_moves_min": 121,
+          "winning_moves_max": 213,
+          "total_executed_moves": 12877
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 38
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "inkling-2-small-max",
+      "display_name": "Inkling 2 Small",
+      "model_id": "thinkingmachines/inkling-2-small",
+      "family": "Thinking Machines",
+      "effort": "max",
+      "provider": "OpenRouter (cloudflare)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 2,
+        "won_all_3_levels": 0,
+        "winning_draws": 2,
+        "pass_at_3": 0.04,
+        "pass_at_1": 0.013333,
+        "draw_wins": [
+          0,
+          0,
+          2
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 148,
+          "solved": 2
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 18513425,
+          "output_records": 150,
+          "output_total": 34984420,
+          "output_mean": 233229.5,
+          "output_median": 236251.0,
+          "output_p90": 349854.1,
+          "output_max": 578795,
+          "thinking_records": 150,
+          "thinking_total": 28747233,
+          "thinking_mean": 191648.2,
+          "thinking_median": 195550.5,
+          "thinking_max": 523024,
+          "cached_total": 1117696,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 208095.42,
+          "wall_median_seconds": 1295.88,
+          "wall_p90_seconds": 2359.97,
+          "wall_max_seconds": 4298.2
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 20.1351
+        },
+        "moves": {
+          "winning_moves_median": 102.5,
+          "winning_moves_min": 79,
+          "winning_moves_max": 126,
+          "total_executed_moves": 8511
+        },
+        "continuations": {
+          "continued_draws": 63,
+          "total_rounds": 215
+        }
+      },
+      "rank": 38
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "claude-haiku-4-5-max",
+      "display_name": "Claude Haiku 4.5",
+      "model_id": "claude-haiku-4-5-20251001",
+      "family": "Anthropic",
+      "effort": "max",
+      "provider": "Anthropic",
+      "harness": "claude-code-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Evaluated via Claude Code CLI (tools disabled; 63,999 thinking budget per turn) with signed continuations.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 150
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1170065,
+          "output_records": 150,
+          "output_total": 7027662,
+          "output_mean": 46851.1,
+          "output_median": 46397.0,
+          "output_p90": 59646.0,
+          "output_max": 71438,
+          "thinking_records": 150,
+          "thinking_total": 6956455,
+          "thinking_mean": 46376.4,
+          "thinking_median": 45882.0,
+          "thinking_max": 70999,
+          "cached_total": 25328,
+          "cache_write_total": 696683
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 48906.54,
+          "wall_median_seconds": 324.41,
+          "wall_p90_seconds": 404.36,
+          "wall_max_seconds": 488.26
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 4053
+        },
+        "continuations": {
+          "continued_draws": 6,
+          "total_rounds": 156
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-luna-high",
+      "display_name": "GPT-5.6 Luna",
+      "model_id": "gpt-5.6-luna",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; 6 draws hit unresumed max_output_tokens caps (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "length": 6,
+          "not_solved": 144
+        },
+        "tokens": {
+          "input_records": 144,
+          "input_total": 622357,
+          "output_records": 144,
+          "output_total": 3811599,
+          "output_mean": 26469.4,
+          "output_median": 26972.5,
+          "output_p90": 34389.8,
+          "output_max": 40745,
+          "thinking_records": 144,
+          "thinking_total": 3798015,
+          "thinking_mean": 26375.1,
+          "thinking_median": 26849.5,
+          "thinking_max": 40493,
+          "cached_total": 4528,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 83848.5,
+          "wall_median_seconds": 490.55,
+          "wall_p90_seconds": 691.83,
+          "wall_max_seconds": 2307.8
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 6073
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-5.6-terra-high",
+      "display_name": "GPT-5.6 Terra",
+      "model_id": "gpt-5.6-terra",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 150
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 3136718,
+          "output_mean": 20911.5,
+          "output_median": 21147.0,
+          "output_p90": 29085.7,
+          "output_max": 42403,
+          "thinking_records": 150,
+          "thinking_total": 3121018,
+          "thinking_mean": 20806.8,
+          "thinking_median": 21045.5,
+          "thinking_max": 41895,
+          "cached_total": 23387,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 76162.6,
+          "wall_median_seconds": 511.15,
+          "wall_p90_seconds": 701.62,
+          "wall_max_seconds": 1024.0
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 7045
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-luna-high",
+      "display_name": "GPT-6 Luna",
+      "model_id": "gpt-6-luna",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Codex CLI; 2 draws hit unresumed max_output_tokens caps (see KNOWN_ISSUES.md).",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "length": 2,
+          "not_solved": 148
+        },
+        "tokens": {
+          "input_records": 148,
+          "input_total": 602694,
+          "output_records": 148,
+          "output_total": 357734,
+          "output_mean": 2417.1,
+          "output_median": 2427.5,
+          "output_p90": 3132.1,
+          "output_max": 4124,
+          "thinking_records": 148,
+          "thinking_total": 349722,
+          "thinking_mean": 2363.0,
+          "thinking_median": 2363.0,
+          "thinking_max": 4062,
+          "cached_total": 21504,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 11760.5,
+          "wall_median_seconds": 47.9,
+          "wall_p90_seconds": 62.24,
+          "wall_max_seconds": 2323.9
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 3266
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-luna-max",
+      "display_name": "GPT-6 Luna",
+      "model_id": "gpt-6-luna",
+      "family": "OpenAI",
+      "effort": "max",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "Uses the fixed Codex continuation run for the 9 output-capped draws.",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 150
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 1461416,
+          "output_records": 150,
+          "output_total": 7171833,
+          "output_mean": 47812.2,
+          "output_median": 37356.5,
+          "output_p90": 90558.9,
+          "output_max": 198898,
+          "thinking_records": 150,
+          "thinking_total": 7161017,
+          "thinking_mean": 47740.1,
+          "thinking_median": 37265.5,
+          "thinking_max": 198594,
+          "cached_total": 59232,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 130322.15,
+          "wall_median_seconds": 676.25,
+          "wall_p90_seconds": 1634.14,
+          "wall_max_seconds": 3633.97
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 4659
+        },
+        "continuations": {
+          "continued_draws": 6,
+          "total_rounds": 161
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "gpt-6-sol-high",
+      "display_name": "GPT-6 Sol",
+      "model_id": "gpt-6-sol",
+      "family": "OpenAI",
+      "effort": "high",
+      "provider": "OpenAI",
+      "harness": "codex-cli",
+      "temperature": "default",
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "not_solved": 150
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 610935,
+          "output_records": 150,
+          "output_total": 982100,
+          "output_mean": 6547.3,
+          "output_median": 6369.0,
+          "output_p90": 9054.9,
+          "output_max": 14067,
+          "thinking_records": 150,
+          "thinking_total": 971968,
+          "thinking_mean": 6479.8,
+          "thinking_median": 6306.0,
+          "thinking_max": 13747,
+          "cached_total": 111616,
+          "cache_write_total": 0
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 18294.9,
+          "wall_median_seconds": 120.45,
+          "wall_p90_seconds": 166.7,
+          "wall_max_seconds": 257.1
+        },
+        "cost": {
+          "records": 0,
+          "total_usd": null
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 4300
+        },
+        "continuations": {
+          "continued_draws": 0,
+          "total_rounds": 150
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "intellect-4-max",
+      "display_name": "Intellect-4",
+      "model_id": "prime-intellect/intellect-4",
+      "family": "Prime Intellect",
+      "effort": "max",
+      "provider": "OpenRouter (primeintellect/mxfp8)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 3,
+          "invalid_submission": 21,
+          "length": 22,
+          "not_solved": 104
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 167799564,
+          "output_records": 150,
+          "output_total": 55616405,
+          "output_mean": 370776.0,
+          "output_median": 190125.5,
+          "output_p90": 1042521.3,
+          "output_max": 1045026,
+          "thinking_records": 150,
+          "thinking_total": 45256044,
+          "thinking_mean": 301707.0,
+          "thinking_median": 189998.5,
+          "thinking_max": 1045026,
+          "cached_total": 119332608,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 287646.26,
+          "wall_median_seconds": 1165.94,
+          "wall_p90_seconds": 4205.74,
+          "wall_max_seconds": 5408.96
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 28.286584
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 3115
+        },
+        "continuations": {
+          "continued_draws": 113,
+          "total_rounds": 532
+        }
+      },
+      "rank": 42
+    },
+    {
+      "schema": "biy-hard50-model-metadata/1",
+      "slug": "qwen4-35b-a3b-xhigh",
+      "display_name": "Qwen4 35B A3B",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "family": "Qwen",
+      "effort": "xhigh",
+      "provider": "OpenRouter (primeintellect/fp8)",
+      "harness": "openrouter-api",
+      "temperature": 1.0,
+      "prompt_template_version": "biy-mode1-open-loop/5",
+      "evaluator_id12": "91d239e7781c",
+      "reference_game_version": "481d",
+      "reasoning_included": false,
+      "notes": "",
+      "metrics": {
+        "levels_total": 50,
+        "scheduled_draws": 150,
+        "observed_draws": 150,
+        "missing_draws": 0,
+        "solved_levels": 0,
+        "won_all_3_levels": 0,
+        "winning_draws": 0,
+        "pass_at_3": 0.0,
+        "pass_at_1": 0.0,
+        "draw_wins": [
+          0,
+          0,
+          0
+        ],
+        "draw_observed": [
+          50,
+          50,
+          50
+        ],
+        "disposition": "final",
+        "outcomes": {
+          "abstained": 1,
+          "invalid_submission": 2,
+          "not_solved": 147
+        },
+        "tokens": {
+          "input_records": 150,
+          "input_total": 8735462,
+          "output_records": 150,
+          "output_total": 11075329,
+          "output_mean": 73835.5,
+          "output_median": 75303.0,
+          "output_p90": 95417.3,
+          "output_max": 144453,
+          "thinking_records": 150,
+          "thinking_total": 11066577,
+          "thinking_mean": 73777.2,
+          "thinking_median": 75210.0,
+          "thinking_max": 144410,
+          "cached_total": 633600,
+          "cache_write_total": null
+        },
+        "timing": {
+          "records": 150,
+          "wall_sum_seconds": 53525.69,
+          "wall_median_seconds": 347.01,
+          "wall_p90_seconds": 496.71,
+          "wall_max_seconds": 777.79
+        },
+        "cost": {
+          "records": 150,
+          "total_usd": 4.475131
+        },
+        "moves": {
+          "winning_moves_median": null,
+          "winning_moves_min": null,
+          "winning_moves_max": null,
+          "total_executed_moves": 3606
+        },
+        "continuations": {
+          "continued_draws": 112,
+          "total_rounds": 264
+        }
+      },
+      "rank": 42
+    }
+  ]
+}

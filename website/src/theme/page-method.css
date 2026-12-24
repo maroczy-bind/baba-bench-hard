@@ -1,0 +1,152 @@
+/* Styles only the method page needs. */
+
+/* Section titles sit beside the text on wide screens, so the page can be scanned by them. */
+.method section {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  column-gap: 48px;
+}
+.method section + section {
+  margin-top: 48px;
+}
+.method h2,
+.method h2:first-child {
+  margin: 0;
+  font-size: var(--text-section);
+}
+/* Lines up the first line of text with the title. */
+.method section > div {
+  padding-top: 1px;
+}
+.method strong {
+  font-weight: 650;
+}
+.method ul {
+  margin: 0;
+}
+.method p + ul {
+  margin-top: 10px;
+}
+.method li + li {
+  margin-top: 10px;
+}
+.model-facts {
+  margin-top: 84px;
+}
+.model-facts > p {
+  max-width: var(--measure);
+  margin-top: 8px;
+  color: var(--ink-2);
+}
+.model-facts .board {
+  margin-top: 26px;
+}
+.model-facts .board :is(tbody th, tbody td) {
+  height: auto;
+  padding-block: 7px;
+}
+.model-facts table {
+  font-size: var(--text-small);
+}
+.second {
+  display: block;
+  padding-left: 32px;
+  font-size: var(--text-tick);
+}
+td .second {
+  padding: 0;
+}
+.model-facts :is(th, td) {
+  vertical-align: top;
+}
+.model-facts :is(th, td):not(.num) {
+  padding-right: 10px;
+}
+.model-facts .num {
+  padding-left: 9px;
+}
+.model-facts .num + :is(th, td):not(.num) {
+  padding-left: 16px;
+  padding-right: 0;
+}
+.model-facts thead th {
+  vertical-align: bottom;
+}
+.model-facts :is(.license, .service, .sources) {
+  display: block;
+  white-space: normal;
+}
+.model-facts .license {
+  width: 124px;
+}
+.model-facts .service {
+  width: 126px;
+}
+.model-facts .sources {
+  width: 146px;
+}
+.model-facts dl {
+  max-width: 78ch;
+  margin-top: 12px;
+  font-size: var(--text-ui);
+}
+.model-facts dt {
+  font-weight: 600;
+}
+.model-facts dd {
+  color: var(--ink-2);
+}
+.model-facts dd + dt {
+  margin-top: 10px;
+}
+@media (max-width: 900px) {
+  .method section {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .model-facts {
+    margin-top: 60px;
+  }
+}
+/* Too little room for the table: each model is a list of its facts, side by side. LISTED_BELOW in method.ts decides when. */
+.model-facts .stack tr {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 18px;
+  padding: 16px 0;
+  border-color: color-mix(in srgb, var(--board-ink) 20%, transparent);
+}
+.model-facts .stack tbody tr:first-child {
+  padding-top: 6px;
+  border-top: 0;
+}
+.model-facts .stack tbody tr:last-child {
+  border-bottom: 0;
+}
+.model-facts .board .stack :is(th, td) {
+  display: block;
+  height: auto;
+  padding: 0;
+  text-align: left;
+  white-space: normal;
+}
+.model-facts .board .stack tbody th:first-child {
+  grid-column: 1 / -1;
+}
+.model-facts .board .stack td {
+  font-size: var(--text-ui);
+  font-weight: 500;
+  color: var(--ink);
+}
+.model-facts .stack :is(.license, .service, .sources) {
+  width: auto;
+}
+.model-facts .stack td:last-child {
+  grid-column: 1 / -1;
+}
+@media (max-width: 767px) {
+  .model-facts .stack tr {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

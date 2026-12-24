@@ -1,0 +1,82 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "glm-5.4-max",
+  "display_name": "GLM 5.4",
+  "model_id": "z-ai/glm-5.4",
+  "family": "Z.ai",
+  "effort": "max",
+  "provider": "OpenRouter (modal)",
+  "harness": "openrouter-api",
+  "temperature": 1.0,
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "4 draws affected by integer continuation context guard (see KNOWN_ISSUES.md).",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 6,
+    "won_all_3_levels": 2,
+    "winning_draws": 12,
+    "pass_at_3": 0.12,
+    "pass_at_1": 0.08,
+    "draw_wins": [
+      2,
+      6,
+      4
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "invalid_submission": 2,
+      "length": 4,
+      "not_solved": 132,
+      "solved": 12
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 6040476,
+      "output_records": 150,
+      "output_total": 22018813,
+      "output_mean": 146792.1,
+      "output_median": 102259.0,
+      "output_p90": 303834.7,
+      "output_max": 768000,
+      "thinking_records": 150,
+      "thinking_total": 21764411,
+      "thinking_mean": 145096.1,
+      "thinking_median": 101751.0,
+      "thinking_max": 768000,
+      "cached_total": 385344,
+      "cache_write_total": null
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 81099.81,
+      "wall_median_seconds": 448.24,
+      "wall_p90_seconds": 905.18,
+      "wall_max_seconds": 2006.09
+    },
+    "cost": {
+      "records": 150,
+      "total_usd": 104.900151
+    },
+    "moves": {
+      "winning_moves_median": 154.5,
+      "winning_moves_min": 85,
+      "winning_moves_max": 222,
+      "total_executed_moves": 12989
+    },
+    "continuations": {
+      "continued_draws": 14,
+      "total_rounds": 164
+    }
+  }
+}

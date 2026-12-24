@@ -1,0 +1,37 @@
+"""Configuration constants for Baba Bench Hard v1."""
+
+from __future__ import annotations
+
+BENCHMARK_ID = "baba-hard50-v1"
+HARD50_WORLD = "baba"
+HARD50_LEVEL_COUNT = 50
+SAMPLES_PER_LEVEL = 3
+
+REFERENCE_GAME_VERSION = "481d"
+REFERENCE_ARCHIVE_SHA256 = (
+    "97f8c56c95736eb7194b2348a71d77a645b5f7276d1ae78c8b344ee627efaef6"
+)
+
+PROMPT_TEMPLATE_V5 = "biy-mode1-open-loop/5"
+OBSERVATION_SCHEMA_V3 = "biy-solver-observation/3"
+OBSERVATION_RENDERER_V4 = "biy-rows/4"
+MECHANICS_REFERENCE_V2 = "biy-mechanics-reference/2"
+
+ACTION_LIMIT = 1000
+ACTION_PARSER_VERSION = "biy-action-parser/2"
+NATIVE_REPLAY_BACKEND = "biy-native-replay/4"
+HARNESS_NAME = "biy-bench"
+HARNESS_VERSION = "0.1.0"
+
+# Engine pacing (identical to the production Baba Bench Hard v1 evaluator identity).
+REPLAY_SETTLE_FRAMES_AFTER_STEP = 6
+REPLAY_POLL_EVERY_FRAMES = 2
+SETTLE_FRAMES_AFTER_STEP = REPLAY_SETTLE_FRAMES_AFTER_STEP
+POLL_EVERY_FRAMES = REPLAY_POLL_EVERY_FRAMES
+REPLAY_FIXTURE_MODE = "load"
+REPLAY_FIXTURE_MODES: tuple[str, ...] = ("load",)
+
+REPLAY_COMMAND_TIMEOUT_S = 60.0
+REPLAY_STARTUP_TIMEOUT_S = 60.0
+REPLAY_MAX_ATTEMPTS = 3
+REPLAY_RECYCLE_EVERY = 50

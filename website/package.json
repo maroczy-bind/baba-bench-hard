@@ -1,0 +1,20 @@
+{
+  "name": "hard50-website",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "data": "python3 -B scripts/build_data.py",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
+    "build": "npm run data && npm run check && node scripts/build.mjs",
+    "serve": "python3 -B scripts/serve.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/londrina-solid": "^5.3.1",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

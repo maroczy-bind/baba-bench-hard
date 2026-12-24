@@ -1,0 +1,79 @@
+{
+  "schema": "biy-hard50-model-metadata/1",
+  "slug": "gpt-6-sol-high",
+  "display_name": "GPT-6 Sol",
+  "model_id": "gpt-6-sol",
+  "family": "OpenAI",
+  "effort": "high",
+  "provider": "OpenAI",
+  "harness": "codex-cli",
+  "temperature": "default",
+  "prompt_template_version": "biy-mode1-open-loop/5",
+  "evaluator_id12": "91d239e7781c",
+  "reference_game_version": "481d",
+  "reasoning_included": false,
+  "notes": "",
+  "metrics": {
+    "levels_total": 50,
+    "scheduled_draws": 150,
+    "observed_draws": 150,
+    "missing_draws": 0,
+    "solved_levels": 0,
+    "won_all_3_levels": 0,
+    "winning_draws": 0,
+    "pass_at_3": 0.0,
+    "pass_at_1": 0.0,
+    "draw_wins": [
+      0,
+      0,
+      0
+    ],
+    "draw_observed": [
+      50,
+      50,
+      50
+    ],
+    "disposition": "final",
+    "outcomes": {
+      "not_solved": 150
+    },
+    "tokens": {
+      "input_records": 150,
+      "input_total": 610935,
+      "output_records": 150,
+      "output_total": 982100,
+      "output_mean": 6547.3,
+      "output_median": 6369.0,
+      "output_p90": 9054.9,
+      "output_max": 14067,
+      "thinking_records": 150,
+      "thinking_total": 971968,
+      "thinking_mean": 6479.8,
+      "thinking_median": 6306.0,
+      "thinking_max": 13747,
+      "cached_total": 111616,
+      "cache_write_total": 0
+    },
+    "timing": {
+      "records": 150,
+      "wall_sum_seconds": 18294.9,
+      "wall_median_seconds": 120.45,
+      "wall_p90_seconds": 166.7,
+      "wall_max_seconds": 257.1
+    },
+    "cost": {
+      "records": 0,
+      "total_usd": null
+    },
+    "moves": {
+      "winning_moves_median": null,
+      "winning_moves_min": null,
+      "winning_moves_max": null,
+      "total_executed_moves": 4300
+    },
+    "continuations": {
+      "continued_draws": 0,
+      "total_rounds": 150
+    }
+  }
+}

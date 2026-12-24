@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biy-hard50"
+version = "0.1.0"
+description = "Baba Bench Hard v1 — clean-room level extractor, prompt builder, native evaluator, and results"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/maroczy-bind/baba-bench-hard"
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8",
+]
+
+[project.scripts]
+biy-hard50 = "biy_hard50.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+biy_hard50 = [
+    "game_mod/*.lua",
+    "data/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
