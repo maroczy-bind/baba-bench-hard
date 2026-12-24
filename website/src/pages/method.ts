@@ -2,7 +2,7 @@ import { benchmark } from "../data/store.ts";
 import { EFFORTS, MAX_MOVES, type Benchmark, type Model, type Run } from "../data/schema.ts";
 import { endings, rows, type Ending } from "../datasets/index.ts";
 import { keepNames } from "../figures/names.ts";
-import { ENDINGS, gameLink, modelCell, priceNotes, sizeOf, weightsLabel } from "../figures/parts.ts";
+import { ENDINGS, gameLink, modelCell, priceNotes, sizeOf, stoppedNote, weightsLabel } from "../figures/parts.ts";
 import { REPOSITORY } from "../site.ts";
 import { h } from "../ui/dom.ts";
 import { capital, count, day, list, params, plural, whole, word } from "../ui/format.ts";
@@ -71,6 +71,7 @@ function sections(data: Benchmark): [title: string, body: Node[]][] {
   const highest = rows(data);
   const top = EFFORTS.at(-1)!;
   const below = highest.filter((r) => r.run.effort !== top);
+  const cutShort = stoppedNote(rows(data, "all", "all"));
   const severalLevels = data.models.filter((m) => data.runs.filter((r) => r.model === m.id).length > 1).length;
   const uncounted = sum(data.runs.map((r) => r.tokens.filter((t) => t === null).length));
   const pending = data.models.filter((m) => m.weights === "pending").map((m) => m.name);
@@ -150,6 +151,7 @@ function sections(data: Benchmark): [title: string, body: Node[]][] {
           point("Different programs", programs(data)),
           point("Few tries", `${word(data.tries)} tries per puzzle is still a small sample, so a difference of one or two puzzles could just be luck.`),
           point("The rules text", BY_HAND.rules),
+          cutShort && point("Unfinished attempts", cutShort),
         ),
       ],
     ],

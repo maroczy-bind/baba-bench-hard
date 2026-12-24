@@ -2,10 +2,10 @@ import { costAxis, countAxis, timeAxis, tokenAxis } from "../charts/axes.ts";
 import type { Axis, Point, Series, XYShape } from "../charts/shapes.ts";
 import { effortRank, families, frontier, isOpen, leftBehind, records, rows, type Row } from "../datasets/index.ts";
 import { benchmark } from "../data/store.ts";
-import { board, boardRows, fromLink, linkText, type BoardView } from "../figures/board.ts";
+import { board, fromLink, linkText, type BoardView } from "../figures/board.ts";
 import { figure, parts } from "../figures/figure.ts";
 import { keepNames } from "../figures/names.ts";
-import { columnsFor, gameLink, pendingNote, runTip, stoppedNote } from "../figures/parts.ts";
+import { columnsFor, gameLink, pendingNote, runTip } from "../figures/parts.ts";
 import { wordsFor } from "../figures/presentation.ts";
 import { familyColor } from "../theme/color.ts";
 import { choice, toggle } from "../ui/controls.ts";
@@ -134,8 +134,6 @@ export function render(): Node[] {
       off.length > MAX_NAMED ? `${off.length} of the ${inList().size} model families are hidden. You can add them back from the list.` : off.length ? `${list(off.map((f) => f.name))} ${plural(off.length, "is", "are")} hidden, but you can add ${plural(off.length, "it", "them")} back from the list.` : null,
       names.length ? `${list(names)} ${plural(names.length, "isn't", "aren't")} in the graph because ${plural(names.length, "it", "they")} didn't solve any puzzles.` : null,
       pendingNote(shown(), words.provisional),
-      // Not twice in the same words.
-      stoppedNote(shown()) === stoppedInTable() ? null : stoppedNote(shown()),
     ];
   }
 
@@ -153,13 +151,6 @@ export function render(): Node[] {
   const scores = board(data, boardView(), ({ weights, effort, latest, without }) =>
     state.set({ ...(weights && { table: weights }), ...(effort && { level: effort }), ...(latest !== undefined && { latest: latest ? "on" : "off" }), ...(without && { pick: linkText(without, modelIds) }) }),
   );
-  const stoppedInTable = () => stoppedNote(boardRows(data, boardView()).list);
-  const stopped = h("p");
-  function syncStopped() {
-    const text = stoppedInTable();
-    stopped.textContent = text && keepNames(text);
-    stopped.hidden = !text;
-  }
 
   const everyRun = rows(data, "all", "all");
   /** The main thing to see, for each thing the score can be plotted against. */
@@ -183,7 +174,6 @@ export function render(): Node[] {
   });
   state.onChange((v) => {
     scores.show(boardView());
-    syncStopped();
     controls[0].sync(v.up);
     controls[1].sync(v.across);
     controls[2].sync(v.models);
@@ -195,8 +185,7 @@ export function render(): Node[] {
   });
   line.el.hidden = state.value.across !== "cost";
   chooser.sync(inList(), hidden());
-  syncStopped();
-  return [head, scores.el, h("div", { class: "notes" }, stopped), ...parts(() => about(data), () => fig.el, () => reliability(data), () => caseStudies(data), () => why())];
+  return [head, scores.el, ...parts(() => about(data), () => fig.el, () => reliability(data), () => caseStudies(data), () => why())];
 }
 
 /** What a high score takes, and what a perfect one does, in money or tokens. */
