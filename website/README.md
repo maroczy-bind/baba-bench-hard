@@ -40,6 +40,6 @@ Needs Python 3.11+ and Node 22.12+. `npm run build` lists every result note in `
 | A family's character | its row in `src/theme/cast.png`, listed in `src/theme/cast.ts`; a family without one gets a colored square |
 | Whether a graph shows the models' characters | `cast` in the figure's `look` in `src/figures/presentation.ts`: in place of the dots, or in front of the names |
 | Facts on the Method page that no dataset holds | `BY_HAND` in `src/pages/method.ts` |
-| Link to the public repository | `src/site.ts` |
+| Links to the public repository and the author's X account | `src/site.ts` |
 
 A new renderer for dots and lines gets tooltips, touch, arrow keys and spoken details from `explore()` in `src/charts/explore.ts`, and measures text with `textWidth()` in `src/charts/text.ts`.

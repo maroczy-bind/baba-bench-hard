@@ -167,6 +167,30 @@ main,
   font-weight: 650;
   border-color: var(--ink);
 }
+.site-tools {
+  display: flex;
+  align-items: center;
+}
+/* The icons are centered on the line, and the text sits on the same line as the page names. */
+.site-tools .theme-switch {
+  align-self: baseline;
+  margin-left: 10px;
+}
+.logo-link {
+  padding: 5px 8px;
+  color: var(--ink-2);
+}
+.logo-link svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+@media (hover: hover) {
+  .logo-link:hover {
+    color: var(--ink);
+  }
+}
 .theme-switch {
   border: 0;
   background: none;
@@ -499,6 +523,9 @@ small {
   .choice {
     gap: 7px;
   }
+}
+/* Below this width the page names get a line of their own. */
+@media (max-width: 1140px) {
   .site-head {
     gap: 8px 20px;
   }
@@ -507,7 +534,7 @@ small {
     width: 100%;
     gap: 4px 20px;
   }
-  .theme-switch {
+  .site-tools {
     margin-left: auto;
   }
 }
@@ -644,10 +671,21 @@ small {
     padding-block: 8px;
   }
   .theme-switch {
-    padding: 8px 0 8px 16px;
+    padding: 8px 0;
+  }
+  .logo-link {
+    padding: 11px 10px;
   }
   summary {
     padding-block: 8px;
+  }
+}
+@media (max-width: 350px) {
+  .site-head {
+    column-gap: 8px;
+  }
+  .logo-link {
+    padding-inline: 6px;
   }
 }
 button,
@@ -666,7 +704,7 @@ button {
   :is(.button, .dropdown):not(.quiet):active:not([aria-disabled="true"], :disabled) {
     background: color-mix(in srgb, var(--ink) 20%, transparent);
   }
-  :is(.button.quiet, .theme-switch, .pick, .puzzle-pick, summary, .choice label, thead button):active {
+  :is(.button.quiet, .theme-switch, .logo-link, .pick, .puzzle-pick, summary, .choice label, thead button):active {
     opacity: 0.6;
   }
 }
