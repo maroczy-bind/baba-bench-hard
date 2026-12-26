@@ -83,14 +83,14 @@ Thin wrapper scripts under `scripts/` (`extract_prompts.py`, `run_openrouter.py`
 
 ---
 
-## Included Results (49 Completed Conditions, 7,350 Draws)
+## Included Results (50 Completed Conditions, 7,500 Draws)
 
-All 49 completed Baba Bench Hard v1 model conditions are published under [`results/`](results/):
+All 50 completed Baba Bench Hard v1 model conditions are published under [`results/`](results/):
 
-- [`results/leaderboard.csv`](results/leaderboard.csv) — flat leaderboard across all 49 models (ranked by `pass@3`, then `pass@1`, then `won_all_3_levels`).
+- [`results/leaderboard.csv`](results/leaderboard.csv) — flat leaderboard across all 50 models (ranked by `pass@3`, then `pass@1`, then `won_all_3_levels`).
 - [`results/summary.json`](results/summary.json) — complete machine-readable leaderboard with token, timing, cost, move, continuation, and outcome aggregates.
-- [`results/matrix.csv`](results/matrix.csv) — 49 × 50 per-level outcome matrix (`W`/`L`/`T`/`S`/`A`/`I`).
-- [`results/levels.json`](results/levels.json) — per-puzzle solve rates and winning move-count distributions across all 49 models.
+- [`results/matrix.csv`](results/matrix.csv) — 50 × 50 per-level outcome matrix (`W`/`L`/`T`/`S`/`A`/`I`).
+- [`results/levels.json`](results/levels.json) — per-puzzle solve rates and winning move-count distributions across all 50 models.
 - [`results/models/<slug>/`](results/models/) — per-model `metadata.json` and `draws.json` (150 draws each, containing all draw-level metadata and raw model answers; see [`results/SCHEMA.md`](results/SCHEMA.md)).
 
 ### Top 15 Leaderboard Snapshot
@@ -115,7 +115,7 @@ All 49 completed Baba Bench Hard v1 model conditions are published under [`resul
 
 \* Codex CLI output and thinking tokens on multi-segment/resumed draws include prior committed reasoning tokens recovered from `input_tokens - base_prompt_tokens` (raw final-segment counts are preserved in `draws.json`). See [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md#5-codex-cli-token-usage-recovery-on-multi-segment--resumed-draws).
 
-See [`results/leaderboard.csv`](results/leaderboard.csv) for all 49 models.
+See [`results/leaderboard.csv`](results/leaderboard.csv) for all 50 models.
 
 ---
 
@@ -149,7 +149,7 @@ The Python package, the command, file names and schema ids use the benchmark's e
 data/hard50_v1.json       # Copyright-free Baba Bench Hard roster + Version 481d reference digests
 src/biy_hard50/           # Extractor, /5 prompt builder, native bridge & replay evaluator, OpenRouter client, results tooling
 scripts/                  # Standalone CLI wrappers
-results/                  # Unified leaderboard, level summaries, and 49 per-model results directories
+results/                  # Unified leaderboard, level summaries, and 50 per-model results directories
 tests/                    # Copyright-free unit, parser, and export-hygiene tests
 website/                  # The public website and its tests, built from results/ and data/
 docs/openrouter.md        # How to test a model through OpenRouter

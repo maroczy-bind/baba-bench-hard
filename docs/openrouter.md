@@ -42,13 +42,14 @@ biy-hard50 run-openrouter --model mistralai/mistral-5-nano --output ./runs/mistr
 
 This asks the model nothing, so it's free and works without a key. It shows the prices and the context length, and warns you if the model doesn't exist or doesn't support the effort level.
 
-Prices alone don't say much, because models think for very different lengths of time. These are our own full runs (50 levels, 3 tries each):
+Prices alone don't say much, because models think for very different lengths of time. This is what OpenRouter charged us for full runs (50 levels, 3 tries each). Mistral's models were half price at the time:
 
 | Model | Cost | Longest answer |
 |:---|---:|---:|
 | Mistral 5 Nano | $3 | 17 min |
 | Mistral 5 Flash | $6 | 45 min |
 | DeepSeek V4.1 Flash (1214) | $21 | 13 min |
+| Kimi K3.2 Flash | $31 | 45 min |
 | GLM 5.4 | $105 | 33 min |
 | Kimi K3.1 Pro | $139 | 161 min |
 
@@ -105,8 +106,8 @@ Without `--game`, or with `--skip-replay`, you get the answers but no verdicts. 
 ## Settings for a fair comparison
 
 - **Effort:** we ran every model at the highest effort level it has, which is `max` by default here. Some models stop at `xhigh`.
-- **Provider:** OpenRouter can send each question to a different host, and hosts can run different versions of a model. We picked one for each model (two for Kimi), for example with `--provider modal/fast`.
-- **Temperature:** 1.0 for most of our runs (`--temperature 1.0`), and the provider's default for Kimi, MiniMax and Mistral.
+- **Provider:** OpenRouter can send each question to a different host, and hosts can run different versions of a model. We picked one for each model (two for Kimi K3.1 Pro), for example with `--provider modal/fast`.
+- **Temperature:** 1.0 for most of our runs (`--temperature 1.0`), and the provider's default for Kimi K3.1 Pro, MiniMax and Mistral.
 - **Long answers:** when a model reaches its output limit, it's asked to go on where it stopped, until its context is full. That's the default (`--continue-on-length context`). In three of our runs, 35 answers stopped too early because of a fault in our setup ([details](../KNOWN_ISSUES.md)).
 
 The effort, provider and temperature of every published run are in its `metadata.json`.

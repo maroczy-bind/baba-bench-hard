@@ -327,6 +327,10 @@ svg.xy {
   inset: 0 -5px 0 5px;
   background: var(--under);
 }
+/* Starts after the dot, which would lose its edge otherwise. */
+.row-dot + .row-value::before {
+  left: 9px;
+}
 .row-chart[data-focus] .row:not(.on) {
   opacity: 0.3;
 }

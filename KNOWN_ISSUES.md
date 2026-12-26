@@ -32,7 +32,7 @@ The `codex-continuation-v1` replacement campaign already resolved all 184 affect
 
 ## 2. Prompt `/5` Mechanics Reference Notes (Scheduled for `/6`)
 
-All 49 exported models were evaluated with the frozen `biy-mode1-open-loop/5` prompt template (`biy-mechanics-reference/2`). A revised `/6` prompt template is in preparation and will clarify the following edge-case mechanics that are omitted or brief in `/5`:
+All 50 exported models were evaluated with the frozen `biy-mode1-open-loop/5` prompt template (`biy-mechanics-reference/2`). A revised `/6` prompt template is in preparation and will clarify the following edge-case mechanics that are omitted or brief in `/5`:
 
 - `327level` (*Whoa*): `CURSOR IS SELECT` and `COMPLETED` cursor-selection interaction.
 - `299level` (*Hidden Path*): `LEVEL IS SHIFT` whole-grid shifting behavior.
@@ -40,7 +40,7 @@ All 49 exported models were evaluated with the frozen `biy-mode1-open-loop/5` pr
 - `293level` (*Huh?*): `LONELY` prefix condition gating.
 - Concise additional notes on `SWAP`, `WEAK`, `EMPTY`, `FALL`, and `WRITE` edge cases.
 
-This repository's extractor intentionally reproduces `/5` byte-for-byte so new runs remain directly comparable to the 49 published models until `/6` is finalized.
+This repository's extractor intentionally reproduces `/5` byte-for-byte so new runs remain directly comparable to the 50 published models until `/6` is finalized.
 
 ---
 
@@ -52,7 +52,7 @@ To make evaluation across frontier models practical, several models were evaluat
 - **Codex CLI** (24 OpenAI conditions: `gpt-6.3-astra-*`, `gpt-6.2-sol-*`, `gpt-6.1-sol-*`, `gpt-6-astra-*`, `gpt-6-sol-*`, `gpt-6-luna-*`, `gpt-5.6-sol-*`, `gpt-5.6-terra-*`, `gpt-5.6-luna-*`): ran in Codex CLI with tools disabled.
 - **Antigravity CLI** (2 Google conditions: `gemini-4-neon-xhigh`, `gemini-4-carbon-high`): ran in Antigravity CLI with tools disabled. Five `gemini-4-carbon-high` draws returned provider safety blocks and are scored as failures (`provider_safety`) under the uniform Baba Bench Hard policy.
 - **OpenCode CLI** (1 Z.ai condition: `glm-5.3-max`): ran in OpenCode 2.4.2 on the Z.ai Coding Plan with tools and compaction disabled.
-- **Direct APIs** (13 models): `claude-opus-5-5-max` and `claude-sonnet-5-5-max` ran on the direct Anthropic Messages API; the 11 open-weight models ran via OpenRouter.
+- **Direct APIs** (14 models): `claude-opus-5-5-max` and `claude-sonnet-5-5-max` ran on the direct Anthropic Messages API; the 12 other models ran via OpenRouter.
 
 ---
 

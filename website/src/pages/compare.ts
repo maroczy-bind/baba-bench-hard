@@ -150,7 +150,7 @@ export function render(): Node[] {
   function drawSummary() {
     const { shared, list } = summaryRows();
     const who = list.length === 1 ? "it" : everyModel(list.length);
-    summaryLead.textContent = keepNames(`${costSentence(list)} That includes the failed attempts. Reliability is how often a model wins the puzzles it solved, and the tokens and cost per attempt are averages.`);
+    summaryLead.textContent = keepNames(`${costSentence(list)} Reliability is how often a model wins the puzzles it solved, and the tokens and cost per attempt are averages.`);
     summaryTable.update({ rows: list });
     const { from, to } = range();
     const lengths = shared
@@ -283,6 +283,7 @@ export function render(): Node[] {
   ];
 }
 
+const ALL_ATTEMPTS = "That includes the failed attempts.";
 /** The lowest cost per solve among the chosen models. */
 function costSentence(picked: Row[]): string {
   const names = runNames(picked);
@@ -290,10 +291,10 @@ function costSentence(picked: Row[]): string {
   const paid = costs.filter((c) => c !== null);
   if (!paid.length) return `${picked.length === 1 ? `${names[0]} wins no attempt here` : picked.length === 2 ? "Neither model wins an attempt here" : "None of these models wins an attempt here"}, so there is no cost per solve.`;
   const lowest = money(Math.min(...paid));
-  if (picked.length === 1) return `One solve costs ${names[0]} ${lowest}.`;
-  if (paid.length === 1) return `Only ${names[costs.findIndex((c) => c !== null)]} wins any attempt here. One solve costs ${lowest}.`;
+  if (picked.length === 1) return `One solve costs ${names[0]} ${lowest}. ${ALL_ATTEMPTS}`;
+  if (paid.length === 1) return `Only ${names[costs.findIndex((c) => c !== null)]} wins any attempt here. One solve costs ${lowest}. ${ALL_ATTEMPTS}`;
   const cheapest = names.filter((_, i) => costs[i] !== null && money(costs[i]!) === lowest);
-  return `${list(cheapest)} ${plural(cheapest.length, "has", "have")} the lowest cost per solve: ${lowest}.`;
+  return `${list(cheapest)} ${plural(cheapest.length, "has", "have")} the lowest cost per solve: ${lowest}. ${ALL_ATTEMPTS}`;
 }
 
 /** Number some of the columns: all when there are few, else every fifth or tenth, and both ends if they have room. */

@@ -1,6 +1,6 @@
 /** The three case studies: the finding, a short text and the scores. The home page shows this much; the Case studies page adds the details. */
 import { INDEX, RERUN } from "../data/outside.ts";
-import type { Benchmark, Move, Run } from "../data/schema.ts";
+import type { Benchmark, Model, Move, Run } from "../data/schema.ts";
 import { endings, isOpen, rows, solvedSet, versionsOf, type Row } from "../datasets/index.ts";
 import { h } from "../ui/dom.ts";
 import { count, list, percent, plural } from "../ui/format.ts";
@@ -71,7 +71,9 @@ function glm(data: Benchmark): Case {
   const [older, newer] = versions as [Row, Row];
   const n = older.run.stuck.length;
   const most = Math.max(...data.runs.filter((r) => r.model !== older.model.id && r.model !== newer.model.id).map((r) => r.stuck.length));
-  const others = rows(data).filter((r) => isOpen(r.model) && solved(r) > solved(newer) && r.model.paramsTotalB! < newer.model.paramsTotalB!).map((r) => r.model.name);
+  // A model whose size isn't public can't be called smaller.
+  const smaller = (m: Model) => m.paramsTotalB !== null && newer.model.paramsTotalB !== null && m.paramsTotalB < newer.model.paramsTotalB;
+  const others = rows(data).filter((r) => isOpen(r.model) && solved(r) > solved(newer) && smaller(r.model)).map((r) => r.model.name);
   return {
     id: "glm",
     title: `${older.model.name} gets stuck repeating the same move`,

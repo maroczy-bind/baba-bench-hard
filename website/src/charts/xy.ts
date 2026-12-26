@@ -4,7 +4,7 @@ import { explore, type Spot } from "./explore.ts";
 import { placeLabels, spread, type Box, type Placed } from "./labels.ts";
 import { MASCOT, mascot } from "./mascot.ts";
 import type { Chart, Look, Point, Series, XYShape } from "./shapes.ts";
-import { textWidth } from "./text.ts";
+import { fontOf, textWidth } from "./text.ts";
 
 type XY = [x: number, y: number];
 /** A point on the page. Its x and y are where it is now, in pixels, also while it moves. */
@@ -115,7 +115,7 @@ export function xy(host: HTMLElement, first: XYShape, options: { label: string }
       const [x, a, b] = [X(span.x), Y(span.from), Y(span.to)];
       const label = s("text", { class: "span-label end", x: x - 10, y: (a + b) / 2 + 5 }, span.label);
       grid.append(s("path", { class: "span", d: `M${x - 5},${a}H${x + 5}M${x},${a}V${b}M${x - 5},${b}H${x + 5}` }), label);
-      reserved.push([x - 8, Math.min(a, b), x + 8, Math.max(a, b)], [x - 16 - textWidth(span.label, getComputedStyle(label).font), (a + b) / 2 - 18, x, (a + b) / 2 + 14]);
+      reserved.push([x - 8, Math.min(a, b), x + 8, Math.max(a, b)], [x - 16 - textWidth(span.label, fontOf(label)), (a + b) / 2 - 18, x, (a + b) / 2 + 14]);
     }
     if (data.y.label) grid.append(s("text", { x: 0, y: 14, class: "axis-name" }, data.y.label));
     if (data.x.label && !options.compact) grid.append(s("text", { x: width, y: height - 6, class: "axis-name end" }, data.x.label));

@@ -40,6 +40,13 @@ test("GLM 5.3 gets stuck far more often than any other model, always for about 2
   for (const s of stuckIn(older.run, data)) assert.ok(s.times >= 249 && s.times <= 252, s.puzzle);
 });
 
+test("only models with a known size are called smaller than GLM 5.4", () => {
+  const named = (d2: Benchmark) => cases(d2)[2]!.text[0]!;
+  const [, first] = /smaller models like (.*?) and /.exec(named(data))!;
+  const unknown = { ...data, models: data.models.map((m) => (m.name === first ? { ...m, paramsTotalB: null } : m)) };
+  assert.ok(!named(unknown).includes(first!));
+});
+
 test("the quoted answer is word for word in the results", () => {
   const draws = read(`../../results/models/${QUOTE.slug}/draws.json`).draws as { name: string; answer: string }[];
   const loop = `"${QUOTE.move}",`.repeat(QUOTE.times) + `"${QUOTE.move}......${QUOTE.said}"]}`;

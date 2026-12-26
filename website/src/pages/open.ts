@@ -31,14 +31,26 @@ export function render(): Node[] {
 }
 
 function head(data: Benchmark, open: Row[]): HTMLElement {
-  const waiting = open.filter(isPending).map((r) => r.model.name);
   const best = mostSolved(open);
   return h(
     "header",
     { class: "head" },
     h("h1", {}, "Open-weights models"),
-    h("div", {}, h("p", {}, keepNames(`We tested ${open.length} models with open weights, and the best one is ${best.model.name}, with ${solved(best)} of the ${data.puzzles.length} puzzles solved.${waiting.length ? ` The weights of ${list(waiting)} were announced but aren't out yet, so ${plural(waiting.length, "it has", "they have")} ${wordsFor("open-size").provisional} around ${plural(waiting.length, "it", "them")} in the graphs.` : ""}`))),
+    h("div", {}, h("p", {}, keepNames(`We tested ${open.length} models with open weights, and the best one is ${best.model.name}, with ${solved(best)} of the ${data.puzzles.length} puzzles solved. ${waitingSentence(open)}`.trim()))),
   );
+}
+
+/** Which weights aren't out yet, and what marks those models. A model without a public size may not be in any graph here. */
+function waitingSentence(open: Row[]): string {
+  const waiting = open.filter(isPending);
+  if (!waiting.length) return "";
+  const best = records(open, solved);
+  const drawn = waiting.filter((r) => r.model.paramsTotalB !== null || best.includes(r));
+  const names = (some: Row[]) => list(some.map((r) => r.model.name));
+  const ring = `${wordsFor("open-size").provisional} around ${plural(drawn.length, "it", "them")} in the graphs`;
+  const start = `The weights of ${names(waiting)} were announced but aren't out yet`;
+  if (!drawn.length) return `${start}.`;
+  return drawn.length === waiting.length ? `${start}, so ${plural(drawn.length, "it has", "they have")} ${ring}.` : `${start}. That's why ${names(drawn)} ${plural(drawn.length, "has", "have")} ${ring}.`;
 }
 
 /** Best closed and best open score so far. */
@@ -65,6 +77,7 @@ function gap(data: Benchmark): HTMLElement | null {
   });
   // Beside the ends of the lines, so the bracket does not read as part of them.
   const bracketAt = toTime(data.asOf) + 7 * 86_400_000;
+  const dates = timeAxis([...moments.map((m) => toTime(m.setBy.released)), toTime(data.asOf)], "Release date");
   const names = { closed: "Best closed model so far", open: "Best open model so far" };
   const apart = (m: { gap: number }) => (m.gap > 0 ? `${m.gap} ${plural(m.gap, "puzzle")}` : m.gap === 0 ? "nothing" : `${-m.gap} ${plural(-m.gap, "puzzle")} in favor of the open models`);
   const history =
@@ -93,7 +106,8 @@ function gap(data: Benchmark): HTMLElement | null {
           : `The best open model is now ${-today.gap} ${plural(-today.gap, "puzzle")} ahead of the best closed one.`
     }`,
     data: () => ({
-      x: timeAxis([...moments.map((m) => toTime(m.setBy.released)), bracketAt], "Release date"),
+      // The bracket can stand past the last month without adding another one.
+      x: { ...dates, domain: [dates.domain[0], Math.max(dates.domain[1], bracketAt + 2 * 86_400_000)] },
       y: countAxis(total, 10, `Puzzles solved, of ${total}`),
       legend: [{ name: names.closed, color: "var(--closed)", mark: "line" }, { name: names.open, color: "var(--open)", mark: "line" }],
       series: [line("closed", names.closed, closed), line("open", names.open, open)],
@@ -136,6 +150,10 @@ const perSize: Column<Row>[] = [
 ];
 const aboutSize: Column<Row> = { label: "About the parameter count", cell: (r) => h("span", { class: "long-cell" }, r.model.paramsNote ?? "") };
 
+/** Which models a graph about size leaves out. */
+const unsized = (missing: Row[], adjective = "") =>
+  missing.length ? `${list(missing.map((r) => r.model.name))} ${plural(missing.length, "isn't", "aren't")} shown because ${plural(missing.length, "its", "their")} ${adjective}parameter count isn't public.` : null;
+
 type Counted = "total" | "active";
 /** What each model gets out of its parameters, over time. */
 function perParameter(data: Benchmark, open: Row[]): HTMLElement | null {
@@ -170,13 +188,12 @@ function perParameter(data: Benchmark, open: Row[]): HTMLElement | null {
   const notes = () => {
     const holder = record().at(-1)!;
     const best = mostSolved(known());
-    const missing = open.filter((r) => solvedPer100B(r, by()) === null).map((r) => r.model.name);
     const ratio = paramsOf(best) / paramsOf(holder);
     return [
       holder === best
         ? `${holder.model.name} also solves the most puzzles overall, ${solved(holder)} of ${data.puzzles.length}.`
         : `This favors small models. ${holder.model.name} only solves ${solved(holder)} of the ${data.puzzles.length} puzzles, while ${best.model.name} solves ${solved(best)} but has ${times(ratio)} as many ${adjective()}parameters.`,
-      missing.length ? `${list(missing)} ${plural(missing.length, "isn't", "aren't")} shown because ${plural(missing.length, "its", "their")} ${adjective()}parameter count isn't public.` : null,
+      unsized(open.filter((r) => solvedPer100B(r, by()) === null), adjective()),
     ];
   };
   const control = choice("Count", [{ value: "total", label: "All parameters" }, { value: "active", label: "Active only" }], by(), (v) => state.set({ count: v }));
@@ -205,7 +222,7 @@ function perParameter(data: Benchmark, open: Row[]): HTMLElement | null {
         ],
       };
     },
-    table: () => ({ caption: "Puzzles solved per parameter", unit: "models", stack: 1200, rows: [...open].sort((a, b) => value(b) - value(a)), columns: [columns.model, solvedColumn, ...perSize, columns.parameters, activeColumn, columns.released, aboutSize] }),
+    table: () => ({ caption: "Puzzles solved per parameter", unit: "models", stack: 1200, rows: [...open].sort((a, b) => (solvedPer100B(b, by()) ?? -1) - (solvedPer100B(a, by()) ?? -1)), columns: [columns.model, solvedColumn, ...perSize, columns.parameters, activeColumn, columns.released, aboutSize] }),
     notes,
     announce: () => `The line follows the record, ${finding()}`,
   });
@@ -254,6 +271,6 @@ function size(data: Benchmark, open: Row[]): HTMLElement | null {
       ],
     }),
     table: () => ({ caption: "Puzzles solved and model size", unit: "models", stack: 860, rows: [...sized].sort((a, b) => paramsOf(b) - paramsOf(a)), columns: [columns.model, columns.solved, columns.parameters, activeColumn, columns.weights, columns.released] }),
-    notes: [pressNote(sized.map((r) => r.model))],
+    notes: [unsized(open.filter((r) => !sized.includes(r))), pressNote(sized.map((r) => r.model))],
   }).el;
 }

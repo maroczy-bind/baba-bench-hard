@@ -57,4 +57,5 @@ def test_models_carry_the_facts_the_charts_need() -> None:
         if m["weights"] == "closed":
             assert m["paramsTotalB"] is None
         else:
-            assert m["paramsTotalB"]
+            # Only a model whose weights aren't out yet can lack a size, and its note says so.
+            assert m["paramsTotalB"] or (m["weights"] == "pending" and m["paramsNote"]), m["name"]

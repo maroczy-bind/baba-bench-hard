@@ -20,4 +20,7 @@ test("every family has a character inside the picture, and labs never share one"
     labOf.set(row, m.lab);
   }
   assert.equal(castRow("something-new"), null);
+  // A family's own character comes before the one it would share.
+  assert.notEqual(castRow("kimi-flash"), castRow("kimi"));
+  assert.equal(castRow("mistral-nano"), castRow("mistral"));
 });

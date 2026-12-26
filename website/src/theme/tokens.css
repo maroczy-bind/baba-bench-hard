@@ -46,6 +46,7 @@
   --family-luna: #65796d;
   --family-gemini-carbon: #6f4c00;
   --family-mistral-nano: #2c809b;
+  --family-kimi-flash: #56288f;
 
   /* The scoreboard on the home page. */
   --font-score: "Londrina Solid", var(--font);
@@ -103,6 +104,7 @@
   --family-luna: #4b7f72;
   --family-gemini-carbon: #dcb25a;
   --family-mistral-nano: #7cc9de;
+  --family-kimi-flash: #cdb0f7;
   --board: #2d2836;
   --board-ink: #f7e3d0;
   --board-ink-2: #c9b7b0;

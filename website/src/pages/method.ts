@@ -10,13 +10,12 @@ import { folding, table, type Column } from "../ui/table.ts";
 
 /**
  * Facts the results do not hold, taken from README.md, KNOWN_ISSUES.md and the notes in data/models.json.
- * Checked on 2026-12-22. Check them again when one of those files changes.
+ * Checked on 2026-12-26. Check them again when one of those files changes.
  */
 const BY_HAND = {
   game: "Linux version 481d",
   memorized: "Some solutions are online. They're a very small part of the pretraining data, but we cannot rule out that a model has seen one before.",
   rules: "A few very rare rules and rule combinations were not described clearly enough, which might have caused some models to fail some levels. We do not expect this to change the overall results of the benchmark, and a clearer version is in preparation. All of the results in this benchmark use the same prompts to describe each level.",
-  providerPrices: ["Mistral", "Inkling", "Intellect-4", "Qwen"],
   claudeCode: "Claude Code also tells the model its own name and the ID of the level.",
 };
 /** The programs in results/, in words. A new one shows up under its own name until it is added here. */
@@ -130,7 +129,7 @@ function sections(data: Benchmark): [title: string, body: Node[]][] {
       [
         p("We calculate the cost of an attempt from token prices, for the prompt and everything the model writes, so it isn't necessarily what we paid. ", strong("Cost per solve"), " is what all the attempts cost together, including the failed ones, divided by the number of wins."),
         p("Some long answers were cut off and resumed, which sends the earlier thinking to the model again. We don't count that, since it comes from our setup and has nothing to do with the model. We also don't apply discounts for cached input, and some of the prompt lengths are estimated from a similar model."),
-        p(`We use the lab's own prices where they're published. For ${list(BY_HAND.providerPrices)} we use the price of the provider that ran the model. There are more details about some of the prices in the notes under the table below.`),
+        p("We use the lab's own prices, even if the provider that ran the model was cheaper. There are more details about some of the prices in the notes under the table below."),
       ],
     ],
     [

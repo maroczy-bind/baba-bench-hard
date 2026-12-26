@@ -1,8 +1,8 @@
 {
   "schema": "biy-hard50-models/1",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-26",
   "notes": [
-    "Prices are USD per million tokens at the standard tier: the lab's own list price where it publishes one, otherwise the rate of the OpenRouter provider used for our run (Mistral, Inkling, Intellect-4, Qwen). Closed labs do not publish parameter counts.",
+    "Prices are USD per million tokens at the standard tier: the lab's own list price, even where the provider used for our run was cheaper. Closed labs do not publish parameter counts.",
     "weights: released = downloadable; pending = announced, no public download on the as_of date; closed = API only.",
     "family: successive versions of the same model line share a family and are joined by a line in the website charts."
   ],
@@ -550,8 +550,33 @@
       "weights_released": "2026-11-04",
       "sources": [
         "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "https://platform.kimi.ai/docs/pricing/chat",
         "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
         "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/"
+      ]
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "short_name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "family_name": "Kimi Flash",
+      "version": "K3.2",
+      "lab": "Moonshot",
+      "weights": "pending",
+      "released": "2026-12-22",
+      "context_tokens": 1048576,
+      "params_total_b": null,
+      "params_active_b": null,
+      "price_usd_per_mtok": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      "params_note": "The parameter count isn't public yet. Moonshot only describes it as a smaller model.",
+      "sources": [
+        "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
       ]
     },
     {
@@ -572,13 +597,14 @@
         "output": 4.4,
         "cache_read": 0.26
       },
-      "params_note": "As commonly reported for the model; the published tensors add up to 753B.",
+      "params_note": "From Z.ai's model table. The published weights add up to 753B.",
       "license": "GLM-5.3 License",
       "license_note": "Hosting businesses with over $10B in yearly revenue must pass a Z.ai security review.",
-      "weights_released": "2026-08-25",
+      "weights_released": "2026-08-28",
       "result_note": "This run was done entirely on Z.ai's own service. We added it because GLM 5.4's low score surprised us and we wanted to rule out a provider problem. GLM 5.3 scores lower still, so GLM models seem to find this kind of test hard.",
       "sources": [
         "https://huggingface.co/zai-org/GLM-5.3",
+        "https://github.com/zai-org/GLM-5",
         "https://docs.z.ai/guides/overview/pricing",
         "https://openrouter.ai/z-ai/glm-5.3"
       ]
@@ -591,20 +617,25 @@
       "family_name": "GLM",
       "version": "5.4",
       "lab": "Z.ai",
-      "weights": "pending",
+      "weights": "released",
       "released": "2026-11-23",
       "context_tokens": 1048576,
-      "params_total_b": 750,
-      "params_active_b": null,
+      "params_total_b": 744,
+      "params_active_b": 40,
       "price_usd_per_mtok": {
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
       },
-      "params_note": "Approximate, from press coverage. Active count not published.",
+      "params_note": "From Z.ai's model table. The published weights add up to 754B.",
+      "license": "GLM-5.4 License",
+      "license_note": "Companies with over $1B in yearly revenue that host models for others must pass a Z.ai security review.",
+      "weights_released": "2026-12-23",
       "release_note": "Launched on the GLM Coding Plan; pay-as-you-go API followed in early December.",
       "result_note": "GLM 5.4's low score surprised us, so we checked whether the provider was at fault. We re-ran it on Z.ai's own endpoints with one try per puzzle, and it won 3 of 50. That matches our main run, where it won 12 of 150 attempts, or 4 of 50 on average. We also ran GLM 5.3 entirely on Z.ai, and it scored lower still. This looks like a real weakness on this kind of test, not a serving problem.",
       "sources": [
+        "https://huggingface.co/zai-org/GLM-5.4",
+        "https://github.com/zai-org/GLM-5",
         "https://docs.z.ai/guides/overview/pricing",
         "https://openrouter.ai/z-ai/glm-5.4",
         "https://letsdatascience.com/news/zai-launches-glm-54-its-first-loop-transformer-flagship-7b50e4c7"
@@ -628,11 +659,12 @@
         "output": 3.1,
         "cache_read": 0.05
       },
-      "params_note": "From press coverage; no model card published yet.",
+      "params_note": "From MiniMax's announcement. The weights aren't out yet.",
       "sources": [
+        "https://www.minimax.io/blog/m4",
+        "https://github.com/MiniMax-AI/MiniMax-M4",
         "https://platform.minimax.io/docs/guides/pricing-paygo",
-        "https://openrouter.ai/minimax/minimax-m4",
-        "https://braindetox.kr/en/posts/minimax_m4_million_token_multimodal_moe.html"
+        "https://openrouter.ai/minimax/minimax-m4"
       ]
     },
     {
@@ -649,14 +681,15 @@
       "params_total_b": 422.1,
       "params_active_b": 24.1,
       "price_usd_per_mtok": {
-        "input": 0.105,
-        "output": 0.3,
-        "cache_read": 0.0125
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
       },
       "license": "Mistral 5 Ecosystem Open-Weight License",
       "license_note": "Hosting businesses, and companies with over $1B in yearly revenue, need a commercial license.",
       "sources": [
         "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "https://docs.mistral.ai/inference/pricing",
         "https://openrouter.ai/mistralai/mistral-5-flash"
       ]
     },
@@ -674,15 +707,16 @@
       "params_total_b": 95.2,
       "params_active_b": 6.7,
       "price_usd_per_mtok": {
-        "input": 0.052,
-        "output": 0.15,
-        "cache_read": 0.0062
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
       },
       "params_note": "Small enough to serve on a single GPU, according to the model card.",
       "license": "Mistral 5 Ecosystem Open-Weight License",
       "license_note": "Hosting businesses, and companies with over $1B in yearly revenue, need a commercial license.",
       "sources": [
         "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "https://docs.mistral.ai/inference/pricing",
         "https://openrouter.ai/mistralai/mistral-5-nano"
       ]
     },
@@ -700,15 +734,15 @@
       "params_total_b": 594,
       "params_active_b": 17,
       "price_usd_per_mtok": {
-        "input": 0.15,
-        "output": 0.5,
+        "input": 0.3,
+        "output": 1,
         "cache_read": 0.03
       },
       "license": "Apache 2.0",
       "weights_released": "2026-11-12",
-      "price_note": "The price we paid through OpenRouter (Cloudflare). That provider now charges twice as much.",
       "sources": [
         "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+        "https://tinker-docs.thinkingmachines.ai/tinker/models/",
         "https://openrouter.ai/thinkingmachines/inkling-2-small",
         "https://x.com/thinkymachines/status/2120982625582195011"
       ]
@@ -735,6 +769,7 @@
       "params_note": "Post-trained from DeepSeek V4 Flash Base.",
       "sources": [
         "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "https://app.primeintellect.ai/dashboard/inference/serverless",
         "https://openrouter.ai/prime-intellect/intellect-4"
       ]
     },
@@ -760,6 +795,7 @@
       "params_note": "Plus a 20B n-gram embedding and a 2B prediction head, not counted.",
       "sources": [
         "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
         "https://openrouter.ai/qwen/qwen4-35b-a3b"
       ]
     }
